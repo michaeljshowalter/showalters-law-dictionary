@@ -2,11 +2,14 @@
 
 _20 entries. Updated 2026-05-07._
 
+
+> **⚠ Beta — entries on this page are not yet verified.** Every entry below was AI-extracted from a cited published opinion or primary statute and has **not** been confirmed by a human reader. The quotation, citation, and underlying source may all contain errors. **Do not cite an entry to a court without independently confirming the quoted language against the underlying authority.** See the [README](README.md) for the cite-checking workflow.
+
 ---
 
 ## VACATUR
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The act of vacating or setting aside a judgment. “Judicial precedents are presumptively correct and valuable to the legal community as a whole. They are not merely the property of private litigants and should stand unless a court concludes that the public interest would be served by a vacatur.” U.S. Bancorp Mortgage Co. v. Bonner Mall Partnership, 513 U.S. 18, 26 (1994) (holding that mootness by reason of settlement does not justify vacatur of a judgment under review). See also MOOTNESS; APPEAL; JUDGMENT.
 
@@ -14,7 +17,7 @@ The act of vacating or setting aside a judgment. “Judicial precedents are pres
 
 ## VENUE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "Whether venue is 'wrong' or 'improper' [in federal court] is generally governed by 28 U.S.C. § 1391." Atlantic Marine Construction Co. v. United States District Court, 571 U.S. 49, 55 (2013).
 
@@ -26,7 +29,7 @@ _See also FORUM NON CONVENIENS; PERSONAL JURISDICTION; TRANSFER OF VENUE._
 
 ## VENUE (STATUTE)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under 28 U.S.C. § 1391(b), a civil action may be brought in “(1) a judicial district in which any defendant resides, if all defendants are residents of the State in which the district is located; (2) a judicial district in which a substantial part of the events or omissions giving rise to the claim occurred, or a substantial part of property that is the subject of the action is situated; or (3) if there is no district in which an action may otherwise be brought as provided in this section, any judicial district in which any defendant is subject to the court’s personal jurisdiction with respect to such action.” 28 U.S.C. § 1391(b).
 
@@ -34,7 +37,7 @@ Under 28 U.S.C. § 1391(b), a civil action may be brought in “(1) a judicial d
 
 ## VENUE TRANSFER (STATUTE)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under 28 U.S.C. § 1404(a), “[f]or the convenience of parties and witnesses, in the interest of justice, a district court may transfer any civil action to any other district or division where it might have been brought or to any district or division to which all parties have consented.” 28 U.S.C. § 1404(a). See also VENUE; VENUE (STATUTE); FORUM NON CONVENIENS.
 
@@ -42,7 +45,7 @@ Under 28 U.S.C. § 1404(a), “[f]or the convenience of parties and witnesses, i
 
 ## VERDICT IMPEACHMENT EXCEPTIONS
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The narrow circumstances under which juror testimony may be used to impeach a verdict. Federal Rule of Evidence 606(b)(1) establishes the general rule that "[d]uring an inquiry into the validity of a verdict or indictment, a juror may not testify about any statement made or incident that occurred during the jury's deliberations; the effect of anything on that juror's or another juror's vote; or any juror's mental processes concerning the verdict or indictment." Rule 606(b)(2) provides three exceptions: a juror may testify about whether "(A) extraneous prejudicial information was improperly brought to the jury's attention; (B) an outside influence was improperly brought to bear on any juror; or (C) a mistake was made in entering the verdict on the verdict form." In Tanner v. United States, 483 U.S. 107, 117 (1987), the Supreme Court upheld the exclusion of juror testimony about drug and alcohol use during the trial, reasoning that the rule's protections serve to promote "full and frank discussion in the jury room, jurors' willingness to return an unpopular verdict, and the community's trust in a system that relies on the decisions of laypeople."
 
@@ -54,7 +57,7 @@ _See also JUROR; VERDICT; SIXTH AMENDMENT._
 
 ## VESTED RIGHTS
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "When I say that a right is vested in a citizen, I mean, that he has the power to do certain actions; or to possess certain things, according to the law of the land." Calder v. Bull, 3 U.S. (3 Dall.) 386, 394 (1798) (Chase, J.). "No one can have such right before he has acquired a better right to the property, than any other person in the world: a right, therefore, only to recover property cannot be called a perfect and exclusive right." Id.
 
@@ -64,7 +67,7 @@ _See also DUE PROCESS; RETROACTIVITY; EX POST FACTO._
 
 ## VEXATIOUS MULTIPLICATION OF PROCEEDINGS
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The statutory authority for courts to sanction attorneys who unreasonably and vexatiously multiply litigation proceedings. Under 28 U.S.C. § 1927, "[a]ny attorney or other person admitted to conduct cases in any court of the United States or any Territory thereof who so multiplies the proceedings in any case unreasonably and vexatiously may be required by the court to satisfy personally the excess costs, expenses, and attorneys' fees reasonably attributable to such conduct." The statute authorizes fee-shifting against attorneys personally—not against the parties they represent—and requires a finding that the attorney's conduct was both unreasonable and vexatious.
 
@@ -76,7 +79,7 @@ _See also SAFE HARBOR (RULE 11); RULE 11 SANCTIONS; SECTION 1927._
 
 ## VICARIOUS LIABILITY
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "It is well established that traditional vicarious liability rules ordinarily make principals or employers vicariously liable for acts of their agents or employees in the scope of their authority or employment." Meyer v. Holley, 537 U.S. 280, 285 (2003) (citing Burlington Industries, Inc. v. Ellerth, 524 U.S. 742, 756 (1998)). "The principal is liable for the acts and negligence of the agent in the course of his employment, although he did not authorize or did not know of the acts complained of." Id. at 285–86 (quoting New Orleans, M., & C. R. Co. v. Hanning, 82 U.S. (15 Wall.) 649, 657 (1873)).
 
@@ -88,7 +91,7 @@ _See also AGENCY; INDEPENDENT CONTRACTOR; RESPONDEAT SUPERIOR._
 
 ## VICTIM IMPACT
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The Eighth Amendment does not bar the admission of victim impact evidence in the penalty phase of a capital case. Payne v. Tennessee, 501 U.S. 808, 827 (1991). Such evidence "is simply another form or method of informing the sentencing authority about the specific harm caused by the crime in question." Id. "A State may properly conclude that for the jury to assess meaningfully the defendant's moral culpability and blameworthiness, it should have before it at the sentencing phase evidence of the specific harm caused by the defendant." Id.
 
@@ -100,7 +103,7 @@ _See also CAPITAL PUNISHMENT; SENTENCING; EIGHTH AMENDMENT._
 
 ## VIEWPOINT DISCRIMINATION
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "When the government targets not subject matter, but particular views taken by speakers on a subject, the violation of the First Amendment is all the more blatant." Rosenberger v. Rector & Visitors of University of Virginia, 515 U.S. 819, 829 (1995). "Viewpoint discrimination is thus an egregious form of content discrimination. The government must abstain from regulating speech when the specific motivating ideology or the opinion or perspective of the speaker is the rationale for the restriction." Id.
 
@@ -112,7 +115,7 @@ _See also CONTENT-BASED RESTRICTION; PUBLIC FORUM DOCTRINE; FREE SPEECH._
 
 ## VINDICTIVE PROSECUTION
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Due process forbids a prosecutor from penalizing a defendant for exercising a legal right: "vindictiveness against a defendant for having successfully attacked his first conviction must play no part in the sentence he receives after a new trial." North Carolina v. Pearce, 395 U.S. 711, 725 (1969). The Court extended this principle to prosecutorial charging decisions in Blackledge v. Perry, 417 U.S. 21, 28 (1974), holding that "it was not constitutionally permissible for the State to respond to Perry's invocation of his statutory right to appeal by bringing a more serious charge against him prior to the trial de novo." Id. at 28–29.
 
@@ -124,7 +127,7 @@ _See also SELECTIVE PROSECUTION; PROSECUTORIAL DISCRETION; DUE PROCESS._
 
 ## VIOLENT CRIME
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The term “crime of violence” means “an offense that has as an element the use, attempted use, or threatened use of physical force against the person or property of another.” 18 U.S.C. § 16(a).
 
@@ -132,7 +135,7 @@ The term “crime of violence” means “an offense that has as an element the 
 
 ## VITAL STATISTICS RECORD
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A hearsay exception for records of vital statistics such as births, deaths, and marriages. Under Federal Rule of Evidence 803(9), the hearsay rule does not exclude "[a] record of a birth, death, or marriage, if reported to a public office in accordance with a legal duty." The exception rests on two independent guarantees of reliability: the reporter's legal duty to furnish accurate information and the public office's systematic recording and preservation of the data.
 
@@ -144,7 +147,7 @@ _See also FAMILY RECORDS (HEARSAY); PROPERTY RECORDS (HEARSAY); CERTIFIED COPIES
 
 ## VOICE IDENTIFICATION
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A method of authenticating a voice—whether heard firsthand or through mechanical or electronic transmission or recording—by opinion based on hearing the voice at any time under circumstances connecting it with the alleged speaker. Under Federal Rule of Evidence 901(b)(5), a voice may be identified by "[a]n opinion identifying a person's voice—whether heard firsthand or through mechanical or electronic transmission or recording—based on hearing the voice at any time under circumstances connecting it with the alleged speaker." Fed. R. Evid. 901(b)(5). This provision establishes a permissive, low-threshold method of authentication: the witness need only have heard the voice under circumstances that permit a reasonable identification, and the witness need not be an expert.
 
@@ -156,7 +159,7 @@ _See also AUTHENTICATION (GENERAL REQUIREMENT); AUTHENTICATION BY DISTINCTIVE CH
 
 ## VOID FOR VAGUENESS
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “The Government violates [the Due Process Clause] by taking away someone’s life, liberty, or property under a criminal law so vague that it fails to give ordinary people fair notice of the conduct it punishes, or so standardless that it invites arbitrary enforcement.” Johnson v. United States, 576 U.S. 591, 595 (2015).
 
@@ -164,7 +167,7 @@ _AI-verified ✓ — All quoted language verified against the cited primary sour
 
 ## VOIDABLE PREFERENCE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A transfer made by a debtor before filing for bankruptcy that may be avoided by the trustee. Under 11 U.S.C. § 547(b), the trustee may avoid any transfer of an interest of the debtor in property that was (1) made to or for the benefit of a creditor, (2) for or on account of an antecedent debt, (3) made while the debtor was insolvent, (4) made within 90 days before the filing of the petition (or within one year if the creditor was an insider), and (5) that enables the creditor to receive more than it would have received in a Chapter 7 liquidation. 11 U.S.C. § 547(b)(1)–(5). The purpose of the preference-avoidance power is to promote equality of distribution among creditors by preventing a debtor from favoring certain creditors over others on the eve of bankruptcy.
 
@@ -176,7 +179,7 @@ _See also BANKRUPTCY; PREFERENCE; FRAUDULENT TRANSFER._
 
 ## VOIR DIRE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "Voir dire plays a critical function in assuring the criminal defendant that his [constitutional] right to an impartial jury will be honored. Without an adequate voir dire the trial judge's responsibility to remove prospective jurors who will not be able impartially to follow the court's instructions and evaluate the evidence cannot be fulfilled." Morgan v. Illinois, 504 U.S. 719, 729 (1992) (quoting Rosales-Lopez v. United States, 451 U.S. 182, 188 (1981)). "Part of the guarantee of a defendant's right to an impartial jury is an adequate voir dire to identify unqualified jurors." Id.
 
@@ -186,7 +189,7 @@ _See also JUROR; IMPARTIAL JURY; PEREMPTORY CHALLENGE._
 
 ## VOLUNTARY DISMISSAL
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under Federal Rule of Civil Procedure 41(a)(1), "the plaintiff may dismiss an action without a court order by filing: (i) a notice of dismissal before the opposing party serves either an answer or a motion for summary judgment; or (ii) a stipulation of dismissal signed by all parties who have appeared." Fed. R. Civ. P. 41(a)(1)(A). After the right to dismiss by notice has expired, "an action may be dismissed at the plaintiff's request only by court order, on terms that the court considers proper." Fed. R. Civ. P. 41(a)(2).
 
@@ -196,7 +199,7 @@ _See also DISMISSAL; INVOLUNTARY DISMISSAL; TWO-DISMISSAL RULE._
 
 ## VOLUNTARY DISMISSAL (RULE)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under Federal Rule of Civil Procedure 41(a)(1), the plaintiff may dismiss an action without a court order by filing “(i) a notice of dismissal before the opposing party serves either an answer or a motion for summary judgment; or (ii) a stipulation of dismissal signed by all parties who have appeared.” Fed. R. Civ. P. 41(a)(1)(A). “Unless the notice or stipulation states otherwise, the dismissal is without prejudice. But if the plaintiff previously dismissed any federal- or state-court action based on or including the same claim, a notice of dismissal operates as an adjudication on the merits.” Fed. R. Civ. P. 41(a)(1)(B).
 
@@ -206,7 +209,7 @@ _See also VOLUNTARY DISMISSAL; INVOLUNTARY DISMISSAL; DISMISSAL._
 
 ## VOUCHER RULE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "The rule rests on the presumption—without regard to the circumstances of the particular case—that a party who calls a witness 'vouches for his credibility.'" Chambers v. Mississippi, 410 U.S. 284, 296 (1973). The rule's "corollary requirement" is "that the party calling the witness is bound by anything he might say." Id. at 296–97.
 

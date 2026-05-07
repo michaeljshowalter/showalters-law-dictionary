@@ -2,11 +2,14 @@
 
 _30 entries. Updated 2026-05-07._
 
+
+> **⚠ Beta — entries on this page are not yet verified.** Every entry below was AI-extracted from a cited published opinion or primary statute and has **not** been confirmed by a human reader. The quotation, citation, and underlying source may all contain errors. **Do not cite an entry to a court without independently confirming the quoted language against the underlying authority.** See the [README](README.md) for the cite-checking workflow.
+
 ---
 
 ## HABEAS CORPUS
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The writ by which a person in custody attacks the legality of that custody and seeks release. “[T]he essence of habeas corpus is an attack by a person in custody upon the legality of that custody, and . . . the traditional function of the writ is to secure release from illegal custody.” Preiser v. Rodriguez, 411 U.S. 475, 484 (1973). “In short, Congress has determined that habeas corpus is the appropriate remedy for state prisoners attacking the validity of the fact or length of their confinement, and that specific determination must override the general terms of § 1983.” Id. at 490.
 
@@ -16,7 +19,7 @@ The writ by which a person in custody attacks the legality of that custody and s
 
 ## HABEAS CORPUS (STATE CUSTODY)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under 28 U.S.C. § 2254(a), a federal court “shall entertain an application for a writ of habeas corpus in behalf of a person in custody pursuant to the judgment of a State court only on the ground that he is in custody in violation of the Constitution or laws or treaties of the United States.” 28 U.S.C. § 2254(a). Under the Antiterrorism and Effective Death Penalty Act, the application “shall not be granted with respect to any claim that was adjudicated on the merits in State court proceedings unless the adjudication of the claim . . . resulted in a decision that was contrary to, or involved an unreasonable application of, clearly established Federal law, as determined by the Supreme Court of the United States.” 28 U.S.C. § 2254(d)(1).
 
@@ -30,7 +33,7 @@ _See also HABEAS CORPUS; EXHAUSTION; COLLATERAL ATTACK._
 
 ## HABIT EVIDENCE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under Federal Rule of Evidence 406, “evidence of a person’s habit or an organization’s routine practice may be admitted to prove that on a particular occasion the person or organization acted in accordance with the habit or routine practice. The court may admit this evidence regardless of whether it is corroborated or whether there was an eyewitness.” Fed. R. Evid. 406.
 
@@ -44,7 +47,7 @@ _See also CHARACTER EVIDENCE; RELEVANCE; EVIDENCE._
 
 ## HABITUAL OFFENDER
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “States have a valid interest in deterring and segregating habitual criminals.” Ewing v. California, 538 U.S. 11, 25 (2003) (plurality op.) (quoting Parke v. Raley, 506 U.S. 20, 27 (1992)). “The constitutionality of the practice of inflicting severer criminal penalties upon habitual offenders is no longer open to serious challenge.” Id. (quoting Oyler v. Boles, 368 U.S. 448, 451 (1962)).
 
@@ -58,7 +61,7 @@ HABITUAL OFFENDER. “States have a valid interest in deterring and segregating 
 
 ## HARMLESS ERROR
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “Before a federal constitutional error can be held harmless, the court must be able to declare a belief that it was harmless beyond a reasonable doubt.” Chapman v. California, 386 U.S. 18, 24 (1967).
 
@@ -76,7 +79,7 @@ HARMLESS ERROR. “Before a federal constitutional error can be held harmless, t
 
 ## HATE CRIME
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under federal law, “whoever, whether or not acting under color of law, willfully causes bodily injury to any person or, through the use of fire, a firearm, a dangerous weapon, or an explosive or incendiary device, attempts to cause bodily injury to any person, because of the actual or perceived race, color, religion, or national origin of any person” is subject to criminal penalties. 18 U.S.C. § 249(a)(1).
 
@@ -90,7 +93,7 @@ _See also CIVIL RIGHTS; BIAS._
 
 ## HEALTH CARE PROXY
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A health care proxy is a document appointing an agent to make medical decisions on the principal’s behalf when the principal is unable to do so. See also ADVANCE DIRECTIVE; LIVING WILL; POWER OF ATTORNEY.
 
@@ -98,7 +101,7 @@ A health care proxy is a document appointing an agent to make medical decisions 
 
 ## HEARSAY
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Federal Rule of Evidence 801(c) defines hearsay as “a statement that: (1) the declarant does not make while testifying at the current trial or hearing; and (2) a party offers in evidence to prove the truth of the matter asserted in the statement.” Fed. R. Evid. 801(c).
 
@@ -106,7 +109,7 @@ Federal Rule of Evidence 801(c) defines hearsay as “a statement that: (1) the 
 
 ## HEARSAY (DEFINITION)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The two-part definitional analysis under Federal Rule of Evidence 801. The threshold inquiry asks whether an out-of-court utterance qualifies as a “statement,” which Rule 801(a) defines as “a person's oral assertion, written assertion, or nonverbal conduct, if the person intended it as an assertion.” Fed. R. Evid. 801(a). If so, the second inquiry asks whether the statement is offered “to prove the truth of the matter asserted in the statement.” Fed. R. Evid. 801(c)(2). The “truth of the matter asserted” element is the fulcrum of hearsay analysis: the same out-of-court statement may be hearsay or not depending on the purpose for which it is offered. If offered to prove the truth of what was stated, it is hearsay; if offered for another purpose—such as to show the effect on the listener, the declarant's state of mind, or that the statement was made at all—it is not. Hearsay is generally inadmissible unless it falls within an exception under Rules 803, 804, or 807, or is excluded from the definition of hearsay under Rule 801(d). Under Rule 801(d)(1), prior statements of a testifying witness (including prior inconsistent statements under oath, prior consistent statements, and identification testimony) are “not hearsay.” Under Rule 801(d)(2), an opposing party's statements are likewise “not hearsay.”
 
@@ -116,7 +119,7 @@ _See also HEARSAY; ADOPTIVE ADMISSION; AGENT OR EMPLOYEE STATEMENT; AUTHORIZED A
 
 ## HEARSAY EXCEPTION
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Hearsay admitted under a “firmly rooted hearsay exception satisfies the constitutional requirement of reliability because of the weight accorded longstanding judicial and legislative experience in assessing the trustworthiness of certain types of out-of-court statements.” Idaho v. Wright, 497 U.S. 805, 817 (1990). By contrast, hearsay admitted under a residual or catch-all exception “do[es] not share the same tradition of reliability” and must therefore possess “‘particularized guarantees of trustworthiness.’” Id. at 817, 820 (quoting Ohio v. Roberts, 448 U.S. 56, 66 (1980)).
 
@@ -130,7 +133,7 @@ HEARSAY EXCEPTION. Hearsay admitted under a “firmly rooted hearsay exception s
 
 ## HEARSAY WITHIN HEARSAY
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under Federal Rule of Evidence 805, “hearsay within hearsay is not excluded by the rule against hearsay if each part of the combined statements conforms with an exception to the rule.” Fed. R. Evid. 805.
 
@@ -144,7 +147,7 @@ _See also HEARSAY; HEARSAY EXCEPTION; BUSINESS RECORDS EXCEPTION._
 
 ## HECK DOCTRINE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “In order to recover damages for allegedly unconstitutional conviction or imprisonment, or for other harm caused by actions whose unlawfulness would render a conviction or sentence invalid, a § 1983 plaintiff must prove that the conviction or sentence has been reversed on direct appeal, expunged by executive order, declared invalid by a state tribunal authorized to make such determination, or called into question by a federal court’s issuance of a writ of habeas corpus.” Heck v. Humphrey, 512 U.S. 477, 486–87 (1994).
 
@@ -162,7 +165,7 @@ HECK DOCTRINE. “In order to recover damages for allegedly unconstitutional con
 
 ## HEIGHTENED PLEADING
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A pleading standard requiring a plaintiff to allege specific facts with greater particularity than the ordinary notice-pleading standard of Rule 8(a)(2). The principal example in federal practice is Federal Rule of Civil Procedure 9(b), under which “a party must state with particularity the circumstances constituting fraud or mistake.” Fed. R. Civ. P. 9(b). Other heightened-pleading regimes are imposed by statute, see, e.g., Private Securities Litigation Reform Act, 15 U.S.C. § 78u-4(b) (heightened pleading for securities-fraud claims). The Supreme Court has rejected court-imposed heightened pleading outside Rule 9(b) and statutory exceptions. See Leatherman v. Tarrant Cnty. Narcotics Intelligence & Coordination Unit, 507 U.S. 163, 168 (1993).
 
@@ -172,7 +175,7 @@ _See also PLEADING; FRAUD; PARTICULARITY._
 
 ## HEREDITAMENT
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “Property in minerals unsevered from the land . . . is what the law terms a corporeal hereditament, as distinguished from the mere right to work for them, which is an incorporeal hereditament.” United States v. Andres Castillero, 67 U.S. (2 Black) 17, 365 (1863).
 
@@ -186,7 +189,7 @@ HEREDITAMENT. “Property in minerals unsevered from the land . . . is what the 
 
 ## HOBBS ACT
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “Whoever in any way or degree obstructs, delays, or affects commerce or the movement of any article or commodity in commerce, by robbery or extortion or attempts or conspires so to do, or commits or threatens physical violence to any person or property in furtherance of a plan or purpose to do anything in violation of this section shall be fined under this title or imprisoned not more than twenty years, or both.” 18 U.S.C. § 1951(a).
 
@@ -196,7 +199,7 @@ _See also EXTORTION; ROBBERY; RACKETEERING._
 
 ## HOBBS ACT (STATUTE)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The Hobbs Act, 18 U.S.C. § 1951, defines two predicate offenses by which a defendant may obstruct, delay, or affect commerce: robbery and extortion. The Act defines “robbery” as “the unlawful taking or obtaining of personal property from the person or in the presence of another, against his will, by means of actual or threatened force, or violence, or fear of injury, immediate or future, to his person or property, or property in his custody or possession, or the person or property of a relative or member of his family or of anyone in his company at the time of the taking or obtaining.” 18 U.S.C. § 1951(b)(1). The Act defines “extortion” as “the obtaining of property from another, with his consent, induced by wrongful use of actual or threatened force, violence, or fear, or under color of official right.” Id. § 1951(b)(2). “Commerce” is defined broadly to encompass essentially the full reach of Congress's commerce power. Id. § 1951(b)(3).
 
@@ -206,7 +209,7 @@ _See also HOBBS ACT; EXTORTION (HOBBS ACT); ROBBERY._
 
 ## HOLD HARMLESS
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A contractual provision under which one party assumes responsibility for losses, claims, or liabilities that would otherwise fall on another. A hold harmless clause is a form of indemnification: the indemnitor agrees to absorb specified risks of the indemnitee. As with all indemnification provisions, courts construe the language strictly against the party seeking indemnification — the indemnitee. See, e.g., Park Pride Atlanta, Inc. v. City of Atlanta, 246 Ga. App. 689, 692 (2000) (a contract of indemnification “must be construed strictly against the indemnitee”); Mantilla v. NC Mall Assocs., 167 N.J. 262, 272 (2001) (“ambiguous clauses should be construed strictly against the indemnitee”).
 
@@ -216,7 +219,7 @@ _See also INDEMNIFICATION; CONTRACT._
 
 ## HOLDER IN DUE COURSE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “A holder in due course is a holder who has taken the instrument under the following conditions: . . . That at the time it was negotiated to him he had no notice of any infirmity in the instrument or defect in the title of the person negotiating it.” Graham v. White-Phillips Co., 296 U.S. 27, 30 (1935) (quoting Illinois Negotiable Instrument Act § 52). “To constitute notice of an infirmity in the instrument or defect in the title of the person negotiating the same, the person to whom it is negotiated must have had actual knowledge of the infirmity or defect, or knowledge of such facts that his action in taking the instrument amounted to bad faith.” Id. (quoting § 56).
 
@@ -226,7 +229,7 @@ _AI-verified ✓ — All quoted language verified against the cited primary sour
 
 ## HOLLOW THREAT
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A hollow threat is a statement that lacks a present intention or capacity to carry out the threatened act. In contract law, a threat that cannot be carried out does not constitute duress. See also DURESS; THREAT.
 
@@ -234,7 +237,7 @@ A hollow threat is a statement that lacks a present intention or capacity to car
 
 ## HOME RULE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The constitutional or statutory delegation of authority from a state to its municipalities (or other local units) to legislate on local matters without specific state-level authorization for each act. Home-rule jurisdictions reverse the default rule of Dillon's Rule, under which municipalities may exercise only powers expressly conferred by the state. Illinois's home-rule provision is illustrative: a home-rule unit “may exercise any power and perform any function pertaining to its government and affairs including, but not limited to, the power to regulate for the protection of the public health, safety, morals and welfare; to license; to tax; and to incur debt.” Ill. Const. art. VII, § 6(a). Other states' home-rule provisions vary in scope and enabling structure. See generally 1 Eugene McQuillin, The Law of Municipal Corporations § 4.84 (3d ed. rev.).
 
@@ -244,7 +247,7 @@ _See also MUNICIPAL CORPORATION; LOCAL GOVERNMENT; DILLON'S RULE._
 
 ## HOME-STATE EXCEPTION
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 An exception to the Class Action Fairness Act’s grant of federal jurisdiction. Under 28 U.S.C. § 1332(d)(4)(B), a federal district court “shall decline to exercise jurisdiction” over a CAFA class action “in which . . . two-thirds or more of the members of all proposed plaintiff classes in the aggregate, and the primary defendants, are citizens of the State in which the action was originally filed.” 28 U.S.C. § 1332(d)(4)(B). This mandatory exception reflects Congress’s judgment that when a lawsuit is essentially local in character—both the class and the primary defendants are from the forum state—the state court has a strong interest in adjudicating the dispute and the interstate federalism concerns animating CAFA are absent. NOTE: CAFA also includes a discretionary exception under § 1332(d)(3). If more than one-third but less than two-thirds of the proposed class and the primary defendants are citizens of the filing state, the court “may, in the interests of justice and looking at the totality of the circumstances, decline to exercise jurisdiction.” 28 U.S.C. § 1332(d)(3). In determining whether to decline jurisdiction, the court considers six statutory factors, including whether the claims involve matters of national or interstate interest. The burden of proving that the home-state exception applies rests on the party seeking remand. See also CAFA JURISDICTION; MINIMAL DIVERSITY; MASS ACTION (CAFA).
 
@@ -254,7 +257,7 @@ HOME-STATE EXCEPTION. An exception to the Class Action Fairness Act’s grant of
 
 ## HOMESTEAD EXEMPTION
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The homestead exemption establishes “the family home or place of business as an enclave exempted from the reach of most creditors.” United States v. Rodgers, 461 U.S. 677, 684 (1983). Under Texas law, the homestead right “is not a mere statutory entitlement but a vested property right” that gives “each spouse in a marriage a separate and undivided possessory interest in the homestead,” akin to “an undivided life estate in the property.” Id. at 685–86.
 
@@ -268,7 +271,7 @@ HOMESTEAD EXEMPTION. The homestead exemption establishes “the family home or p
 
 ## HOMICIDE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The killing of one human being by the act, procurement, or omission of another. See 4 W. Blackstone, Commentaries on the Laws of England *177-78 (defining homicide and dividing it into justifiable, excusable, and felonious categories). Modern statutes preserve the basic structure. See, e.g., Cal. Penal Code § 187(a) (defining murder as “the unlawful killing of a human being, or a fetus, with malice aforethought”); Model Penal Code § 210.0(1) (defining “human being” as “a person who has been born and is alive”). The law divides homicide into criminal (murder and manslaughter) and noncriminal (justifiable and excusable) categories.
 
@@ -278,7 +281,7 @@ _See also MURDER; MANSLAUGHTER; SELF-DEFENSE._
 
 ## HONEST SERVICES FRAUD
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under the federal fraud statutes, “the term ‘scheme or artifice to defraud’ includes a scheme or artifice to deprive another of the intangible right of honest services.” 18 U.S.C. § 1346.
 
@@ -288,7 +291,7 @@ _See also MAIL FRAUD; WIRE FRAUD; FRAUD._
 
 ## HONEST SERVICES FRAUD (STATUTE)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The statutory codification of the “honest services” theory of mail and wire fraud, 18 U.S.C. § 1346, enacted in 1988 to overrule McNally v. United States, 483 U.S. 350 (1987). The provision states that “‘scheme or artifice to defraud’ includes a scheme or artifice to deprive another of the intangible right of honest services.” 18 U.S.C. § 1346. In Skilling v. United States, 561 U.S. 358, 408-09 (2010), the Supreme Court narrowed § 1346 to “the solid core” of pre-McNally honest-services case law — confining the statute to bribery and kickback schemes. Conduct that does not involve a bribe or kickback, including undisclosed self-dealing or conflicts of interest, falls outside § 1346. Id.
 
@@ -298,7 +301,7 @@ _See also HONEST SERVICES FRAUD; MAIL FRAUD; WIRE FRAUD; SKILLING._
 
 ## HOSTILE WITNESS
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under Federal Rule of Evidence 611(c), “leading questions should not be used on direct examination except as necessary to develop the witness’s testimony. Ordinarily, the court should allow leading questions: . . . (2) when a party calls a hostile witness, an adverse party, or a witness identified with an adverse party.” Fed. R. Evid. 611(c).
 
@@ -308,7 +311,7 @@ _See also LEADING QUESTION; DIRECT EXAMINATION; WITNESS._
 
 ## HOSTILE WORK ENVIRONMENT
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “When the workplace is permeated with discriminatory intimidation, ridicule, and insult that is sufficiently severe or pervasive to alter the conditions of the victim’s employment and create an abusive working environment, Title VII is violated.” Harris v. Forklift Systems, Inc., 510 U.S. 17, 21 (1993) (quoting Meritor Savings Bank, FSB v. Vinson, 477 U.S. 57, 65, 67 (1986)). “Conduct that is not severe or pervasive enough to create an objectively hostile or abusive work environment—an environment that a reasonable person would find hostile or abusive—is beyond Title VII’s purview.” Id.
 
@@ -322,7 +325,7 @@ HOSTILE WORK ENVIRONMENT. “When the workplace is permeated with discriminatory
 
 ## HOT PURSUIT
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “‘Hot pursuit’ means some sort of a chase, but it need not be an extended hue and cry ‘in and about the public streets.’” United States v. Santana, 427 U.S. 38, 43 (1976). “A suspect may not defeat an arrest which has been set in motion in a public place by the expedient of escaping to a private place.” Id.
 
@@ -336,7 +339,7 @@ HOT PURSUIT. “‘Hot pursuit’ means some sort of a chase, but it need not be
 
 ## HUNG JURY
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A “mistrial premised upon the trial judge’s belief that the jury is unable to reach a verdict” has been “long considered the classic basis for a proper mistrial.” Arizona v. Washington, 434 U.S. 497, 509 (1978). When a jury is deadlocked, the trial judge’s decision to declare a mistrial “is accorded great deference by a reviewing court.” Id. at 510.
 
@@ -350,7 +353,7 @@ HUNG JURY. A “mistrial premised upon the trial judge’s belief that the jury 
 
 ## HYPOTHETICAL JURISDICTION
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The so-called “doctrine of hypothetical jurisdiction”—under which a court assumes jurisdiction for the purpose of deciding the merits—is impermissible because “it carries the courts beyond the bounds of authorized judicial action and thus offends fundamental principles of separation of powers.” Steel Co. v. Citizens for a Better Env’t, 523 U.S. 83, 94 (1998). “‘Without jurisdiction the court cannot proceed at all in any cause. Jurisdiction is power to declare the law, and when it ceases to exist, the only function remaining to the court is that of announcing the fact and dismissing the cause.’” Id. (quoting Ex parte McCardle, 7 Wall. 506, 514 (1869)).
 

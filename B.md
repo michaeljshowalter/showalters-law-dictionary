@@ -2,11 +2,14 @@
 
 _67 entries. Updated 2026-05-07._
 
+
+> **⚠ Beta — entries on this page are not yet verified.** Every entry below was AI-extracted from a cited published opinion or primary statute and has **not** been confirmed by a human reader. The quotation, citation, and underlying source may all contain errors. **Do not cite an entry to a court without independently confirming the quoted language against the underlying authority.** See the [README](README.md) for the cite-checking workflow.
+
 ---
 
 ## BACKPAY
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “The purpose of [Title VII] is to make persons whole for injuries suffered on account of unlawful employment discrimination.” Albemarle Paper Co. v. Moody, 422 U.S. 405, 418 (1975) (holding that backpay should be denied only in limited circumstances; “given a finding of unlawful discrimination, backpay should be denied only for reasons which, if applied generally, would not frustrate the central statutory purposes of eradicating discrimination throughout the economy and making persons whole for injuries suffered through past discrimination”).
 
@@ -16,7 +19,7 @@ _See also DISPARATE TREATMENT; DISPARATE IMPACT; ADVERSE EMPLOYMENT ACTION._
 
 ## BAD FAITH
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A federal court may assess attorney's fees as a sanction when a party has “‘acted in bad faith, vexatiously, wantonly, or for oppressive reasons.’” Chambers v. NASCO, Inc., 501 U.S. 32, 45–46 (1991) (quoting Alyeska Pipeline Service Co. v. Wilderness Society, 421 U.S. 240, 258–59 (1975)). This power is rooted in the inherent authority of courts: “[c]ertain implied powers must necessarily result to our Courts of justice from the nature of their institution,” and such powers “cannot be dispensed with in a Court, because they are necessary to the exercise of all others.” Id. at 43 (quoting United States v. Hudson, 7 Cranch 32, 34 (1812)). The inherent power to sanction bad-faith conduct “can be invoked even if procedural rules exist which sanction the same conduct.” Id. at 49.
 
@@ -26,7 +29,7 @@ _See also INHERENT POWER; SANCTION._
 
 ## BAD FAITH (LITIGATION)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A federal court may assess attorney’s fees as a sanction “when a party has ‘acted in bad faith, vexatiously, wantonly, or for oppressive reasons.’” Chambers v. NASCO, Inc., 501 U.S. 32, 45–46 (1991) (quoting Alyeska Pipeline Service Co. v. Wilderness Society, 421 U.S. 240, 258–59 (1975)).
 
@@ -38,7 +41,7 @@ A federal court may assess attorney’s fees as a sanction “when a party has �
 
 ## BAIL
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “This traditional right to freedom before conviction permits the unhampered preparation of a defense, and serves to prevent the infliction of punishment prior to conviction.” Stack v. Boyle, 342 U.S. 1, 4 (1951). “Unless this right to bail before trial is preserved, the presumption of innocence, secured only after centuries of struggle, would lose its meaning.” Id. “Bail set at a figure higher than an amount reasonably calculated to fulfill [the purpose of assuring the presence of the accused] is ‘excessive’ under the Eighth Amendment.” Id. at 5.
 
@@ -50,7 +53,7 @@ _See also DUE PROCESS; EXCESSIVE FINES._
 
 ## BAIL (STATUTE)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The statutory framework governing conditions of pretrial release in federal criminal cases. The Bail Reform Act of 1984, codified at 18 U.S.C. §§ 3141–3156, establishes the procedures and standards for release or detention of persons charged with federal crimes. Under § 3142(a), upon a person’s first appearance before a judicial officer, the officer must order the person released on personal recognizance or unsecured bond, released on conditions, temporarily detained, or detained pending trial. Section 3142(e) authorizes pretrial detention if the judicial officer finds that “no condition or combination of conditions will reasonably assure the appearance of the person as required and the safety of any other person and the community.” 18 U.S.C. § 3142(e)(1). NOTE: The Act creates a rebuttable presumption of detention for certain categories of offenses, including crimes of violence, offenses carrying a maximum sentence of life imprisonment or death, and certain drug offenses with maximum sentences of ten years or more. § 3142(e)(2)–(3). Detention hearings are governed by § 3142(f), which requires a hearing on the government’s motion or on the court’s own motion in specified circumstances. See also CONDITIONS OF RELEASE (STATUTE); APPEAL OF RELEASE OR DETENTION ORDER; RELEASE PENDING SENTENCING.
 
@@ -58,7 +61,7 @@ The statutory framework governing conditions of pretrial release in federal crim
 
 ## BAILMENT
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A bailment is “a delivery of a thing in trust for some special object or purpose, and upon a contract, expressed or implied, to conform to the object or purpose of the trust.” J. Story, Commentaries on the Law of Bailments § 2, at 2 (1832), quoted in Carpenter v. United States, 585 U.S. 296, 355 (2018) (Gorsuch, J., dissenting). The person who delivers the property is the “bailor,” and the person who receives it is the “bailee.” Id. “A bailee normally owes a legal duty to keep the item safe, according to the terms of the parties' contract if they have one, and according to the implications from their conduct if they don't.” Id. (citing 8 C.J.S., Bailments § 36, at 468–69 (2017)). A bailee who uses the bailed property “in a different way than he's supposed to, or against the bailor's instructions, is liable for conversion.” Id. Common law distinguished several classes of bailments: (1) depositum (gratuitous safekeeping); (2) mandatum (gratuitous service); (3) commodatum (gratuitous loan for use); (4) bailment for hire; and (5) vadium (pledge or pawn). Story, supra, § 3. The distinction between a bailment and a sale turns on whether the identical property is to be returned: “The recognized distinction between bailment and sale is that, when the identical article is to be returned in the same or in some altered form, the contract is one of bailment, while if no such obligation to return the specific article exists, but the receiver is at liberty to return another thing of equal value, he becomes a debtor to make the return, and the title to the property is changed; the transaction is a sale.” Sturm v. Boker, 150 U.S. 312, 329–30 (1893).
 
@@ -68,7 +71,7 @@ _See also CONVERSION; NEGLIGENCE._
 
 ## BALANCE OF EQUITIES
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 See PRELIMINARY INJUNCTION; PERMANENT INJUNCTION.
 
@@ -76,7 +79,7 @@ See PRELIMINARY INJUNCTION; PERMANENT INJUNCTION.
 
 ## BANK FRAUD
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under 18 U.S.C. § 1344, “[w]hoever knowingly executes, or attempts to execute, a scheme or artifice” either “(1) to defraud a financial institution” or “(2) to obtain any of the moneys, funds, credits, assets, securities, or other property owned by, or under the custody or control of, a financial institution, by means of false or fraudulent pretenses, representations, or promises” is subject to criminal penalties. 18 U.S.C. § 1344.
 
@@ -86,7 +89,7 @@ _See also WIRE FRAUD; MAIL FRAUD; FRAUD._
 
 ## BANKRUPTCY
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “One of the primary purposes of the bankruptcy act is to ‘relieve the honest debtor from the weight of oppressive indebtedness and permit him to start afresh free from the obligations and responsibilities consequent upon business misfortunes.’” Local Loan Co. v. Hunt, 292 U.S. 234, 244 (1934) (quoting Williams v. U.S. Fidelity & Guaranty Co., 236 U.S. 549, 554–55 (1915)). “This purpose of the act has been again and again emphasized by the courts as being of public as well as private interest, in that it gives to the honest but unfortunate debtor who surrenders for distribution the property which he owns at the time of bankruptcy, a new opportunity in life and a clear field for future effort, unhampered by the pressure and discouragement of preexisting debt.” Id.
 
@@ -98,7 +101,7 @@ _See also AUTOMATIC STAY; DISCHARGE._
 
 ## BANKRUPTCY ABSTENTION (MANDATORY)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under 28 U.S.C. § 1334(c)(2), upon timely motion in a proceeding based on a state-law claim related to a case under title 11 but not arising under title 11, and for which an action could not have been commenced in federal court absent bankruptcy jurisdiction, the district court shall abstain from hearing the proceeding if an action is commenced and can be timely adjudicated in a State forum.
 
@@ -106,7 +109,7 @@ Under 28 U.S.C. § 1334(c)(2), upon timely motion in a proceeding based on a sta
 
 ## BANKRUPTCY ESTATE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “The filing of a bankruptcy petition under Chapter 7 creates a bankruptcy ‘estate’ generally comprising all of the debtor's property.” Law v. Siegel, 571 U.S. 415, 417 (2014). The estate “is comprised of all the following property, wherever located and by whomever held,” including “all legal or equitable interests of the debtor in property as of the commencement of the case.” 11 U.S.C. § 541(a), (a)(1).
 
@@ -116,7 +119,7 @@ _See also BANKRUPTCY; DEBTOR._
 
 ## BANKRUPTCY EXEMPTION (STATUTE)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The statutory provisions permitting a debtor to exempt certain property from the bankruptcy estate. Under 11 U.S.C. § 522(b)(1), a debtor may exempt property listed in § 522(d) (the federal exemptions) unless the state in which the debtor is domiciled has opted out of the federal scheme. If the state has opted out, the debtor must use the exemptions provided by state law. § 522(b)(2)–(3). The federal exemptions under § 522(d) include the debtor’s interest in a homestead, a motor vehicle, household goods, jewelry, tools of the trade, life insurance, health aids, certain benefits (social security, veterans’ benefits, disability, alimony, and retirement funds), and a general “wildcard” exemption. NOTE: The majority of states have opted out of the federal exemptions under § 522(b)(2), requiring debtors to use state exemptions exclusively. The scope of exemptions varies dramatically by state: some states offer unlimited homestead exemptions, while others cap the homestead at modest amounts. The domicile requirement includes an anti-forum-shopping provision: the debtor must have been domiciled in the state for at least 730 days before filing, or must use the exemptions of the state of prior domicile. § 522(b)(3)(A). See also MEANS TEST (BANKRUPTCY); PLAN CONFIRMATION (BANKRUPTCY); VOIDABLE PREFERENCE.
 
@@ -124,7 +127,7 @@ The statutory provisions permitting a debtor to exempt certain property from the
 
 ## BANKRUPTCY JURISDICTION
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “[T]he district courts shall have original and exclusive jurisdiction of all cases under title 11.” In addition, “the district courts shall have original but not exclusive jurisdiction of all civil proceedings arising under title 11, or arising in or related to cases under title 11.” 28 U.S.C. § 1334(a)–(b).
 
@@ -134,7 +137,7 @@ _See also BANKRUPTCY; JURISDICTION; ABSTENTION._
 
 ## BARGAINING UNIT
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The “selection of an appropriate bargaining unit lies largely within the discretion of the Board.” South Prairie Constr. Co. v. Local No. 627, Int'l Union of Operating Eng'rs, 425 U.S. 800, 805 (1976) (per curiam).
 
@@ -144,7 +147,7 @@ _See also COLLECTIVE BARGAINING; NLRB._
 
 ## BARRATRY
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 At common law, the offense of frequently or vexatiously stirring up suits or quarrels. Together with the related doctrines of champerty and maintenance, barratry was historically prosecuted as an offense against public justice. Hostility to stirring up private litigation has been “aimed chiefly at those who urge recourse to the courts for private gain, serving no public interest.” NAACP v. Button, 371 U.S. 415, 440 (1963). The First Amendment, however, limits the application of barratry statutes where they burden activities that constitute “modes of expression and association” protected by the Constitution. Id. at 428–29. As the Supreme Court explained, “a State may not, under the guise of prohibiting professional misconduct, ignore constitutional rights.” Id. at 439. Modern litigation-funding arrangements have further eroded the scope of these doctrines, and many jurisdictions no longer enforce them.
 
@@ -154,7 +157,7 @@ _See also CHAMPERTY; MAINTENANCE._
 
 ## BASIS
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “The taxpayer’s basis in property . . . is the ‘cost of such property,’ as ‘adjusted . . . for expenditures, receipts, losses, or other items, properly chargeable to capital account.’” Commissioner v. Tufts, 461 U.S. 300, 307 (1983) (quoting 26 U.S.C. §§ 1012, 1016(a)). See also TAXATION; CAPITAL GAIN.
 
@@ -162,7 +165,7 @@ _AI-verified ✓ — All quoted language verified against the cited primary sour
 
 ## BATSON CHALLENGE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “The Equal Protection Clause forbids the prosecutor to challenge potential jurors solely on account of their race or on the assumption that black jurors as a group will be unable impartially to consider the State’s case against a black defendant.” Batson v. Kentucky, 476 U.S. 79, 89 (1986).
 
@@ -172,7 +175,7 @@ _AI-verified ✓ — All quoted language verified against the cited primary sour
 
 ## BATTERY
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 At common law, battery is the unlawful application of force to the person of another. The element of force is “satisfied by even the slightest offensive touching.” Johnson v. United States, 559 U.S. 133, 139 (2010). The Supreme Court has held that this common-law definition of force is incorporated into the “physical force” element of 18 U.S.C. § 922(g)(9). United States v. Castleman, 572 U.S. 157 (2014).
 
@@ -182,7 +185,7 @@ _See also ASSAULT._
 
 ## BENCH TRIAL
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A bench trial is a trial conducted before a judge sitting without a jury. The Constitution does not confer a right to a bench trial: “a defendant’s only constitutional right concerning the method of trial is to an impartial trial by jury.” Singer v. United States, 380 U.S. 24, 36 (1965). “The ability to waive a constitutional right does not ordinarily carry with it the right to insist upon the opposite of that right.” Id. at 34–35.
 
@@ -192,7 +195,7 @@ A bench trial is a trial conducted before a judge sitting without a jury. The Co
 
 ## BENEFICIAL INTEREST
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A beneficial interest is the equitable right of a trust beneficiary to the income, profits, or benefits of property whose legal title is held by a trustee. “The legal title of the property is held by the trustee. . . . But it is so held for the benefit of the beneficiary of the trust, and such beneficiary has an equitable right, title and interest distinct from its legal ownership.” Maguire v. Trefry, 253 U.S. 12, 16–17 (1920). As Story explained: “The legal owner holds the direct and absolute dominion over the property in the view of the law; but the income, profits, or benefits thereof in his hands, belong wholly, or in part, to others.” 2 J. Story, Equity Jurisprudence § 964, quoted in id. at 17.
 
@@ -202,7 +205,7 @@ A beneficial interest is the equitable right of a trust beneficiary to the incom
 
 ## BENEFICIAL OWNER
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under Section 13(d) of the Securities Exchange Act of 1934 and SEC Rule 13d-3, a beneficial owner of securities includes any person who, directly or indirectly, has or shares voting power (the power to vote or direct the voting) or investment power (the power to dispose or direct the disposition) of a security. 17 C.F.R. § 240.13d-3(a). The Second Circuit has applied this definition in Williams Act disclosure cases. See CSX Corp. v. Children's Investment Fund Management (UK) LLP, 654 F.3d 276 (2d Cir. 2011); GAF Corp. v. Milstein, 453 F.2d 709 (2d Cir. 1971).
 
@@ -210,7 +213,7 @@ Under Section 13(d) of the Securities Exchange Act of 1934 and SEC Rule 13d-3, a
 
 ## BENEFICIARY
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under New York law, a third-party beneficiary may enforce a contract where the contract terms “clearly evidence an intent to permit enforcement by the third party.” Fourth Ocean Putnam Corp. v. Interstate Wrecking Co., 66 N.Y.2d 38, 44 (1985).
 
@@ -220,7 +223,7 @@ _See also CONTRACT; PRIVITY._
 
 ## BEST EVIDENCE RULE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “The rule of law is, that the best evidence must be given of which the nature of the thing is capable—that is, that no evidence shall be received, which presupposes greater evidence behind, in the party’s possession or power.” Tayloe v. Riggs, 26 U.S. (1 Pet.) 591, 600 (1828). Thus, “a party who is in possession of an original paper, or who has it in his power, is not permitted to give a copy in evidence, or to prove its contents.” Id.
 
@@ -230,7 +233,7 @@ _AI-verified ✓ — All quoted language verified against the cited primary sour
 
 ## BEST EVIDENCE RULE (COURT AND JURY FUNCTIONS)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under Fed. R. Evid. 1008, ordinarily the court determines whether the proponent has fulfilled the factual conditions for admitting other evidence of content under Rule 1004 or 1005. But in a jury trial, the jury determines any issue about whether an asserted writing ever existed, whether another one produced is the original, or whether other evidence accurately reflects the content.
 
@@ -238,7 +241,7 @@ Under Fed. R. Evid. 1008, ordinarily the court determines whether the proponent 
 
 ## BEYOND A REASONABLE DOUBT
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “The Due Process Clause protects the accused against conviction except upon proof beyond a reasonable doubt of every fact necessary to constitute the crime with which he is charged.” In re Winship, 397 U.S. 358, 364 (1970).
 
@@ -246,7 +249,7 @@ _AI-verified ✓ — All quoted language verified against the cited primary sour
 
 ## BIAS OR PREJUDICE OF JUDGE (AFFIDAVIT)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under 28 U.S.C. § 144, “[w]henever a party to any proceeding in a district court makes and files a timely and sufficient affidavit that the judge before whom the matter is pending has a personal bias or prejudice either against him or in favor of any adverse party, such judge shall proceed no further therein, but another judge shall be assigned to hear such proceeding.”
 
@@ -254,7 +257,7 @@ Under 28 U.S.C. § 144, “[w]henever a party to any proceeding in a district co
 
 ## BICAMERALISM
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The constitutional requirement that legislation be approved by both houses of Congress before being presented to the President. Article I of the Constitution provides that “[e]very Bill which shall have passed the House of Representatives and the Senate, shall, before it become a Law, be presented to the President of the United States . . . .” U.S. Const. art. I, § 7, cl. 2.
 
@@ -264,7 +267,7 @@ _See also PRESENTMENT; SEPARATION OF POWERS._
 
 ## BIFURCATION
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A trial court may order a separate trial of any claim or issue “[f]or convenience, to avoid prejudice, or to expedite and economize . . . .” Fed. R. Civ. P. 42(b). Bifurcation is a matter of the trial court’s sound discretion, but a partial new trial “may not properly be resorted to unless it clearly appears that the issue to be retried is so distinct and separable from the others that a trial of it alone may be had without injustice.” Gasoline Products Co. v. Champlin Refining Co., 283 U.S. 494, 500 (1931).
 
@@ -272,7 +275,7 @@ A trial court may order a separate trial of any claim or issue “[f]or convenie
 
 ## BILL OF ATTAINDER
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “A bill of attainder [is] ‘a law that legislatively determines guilt and inflicts punishment upon an identifiable individual without provision of the protections of a judicial trial.’” Selective Service System v. Minnesota Public Interest Research Group, 468 U.S. 841, 846–47 (1984) (quoting Nixon v. Administrator of General Services, 433 U.S. 425, 468 (1977)).
 
@@ -284,7 +287,7 @@ _AI-verified ✓ — All quoted language verified against the cited primary sour
 
 ## BILL OF LADING
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The Uniform Commercial Code defines a bill of lading as “a document evidencing the receipt of goods for shipment issued by a person engaged in the business of transporting or forwarding goods.” U.C.C. § 1-201(b)(6).
 
@@ -294,7 +297,7 @@ _See also CARRIER; SHIPPING; BAILMENT._
 
 ## BILL OF PARTICULARS
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “A bill of particulars should be so specific, as to inform the defendant, substantially, on what the plaintiff’s action is founded. This is the object of the bill, and if it fall short of this, its tendency must be to mislead the defendant, rather than to enlighten him.” Chesapeake & Ohio Canal Co. v. Knapp, 34 U.S. (9 Pet.) 541, 564 (1835). “Bills of particulars are not to be construed with all the strictness of declarations.” Id.
 
@@ -304,7 +307,7 @@ _AI-verified ✓ — All quoted language verified against the cited primary sour
 
 ## BIVENS ACTION
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A violation of the Fourth Amendment by a federal agent acting under color of his authority “gives rise to a cause of action for damages consequent upon his unconstitutional conduct.” Bivens v. Six Unknown Named Agents of Fed. Bureau of Narcotics, 403 U.S. 388, 389 (1971). “[W]here federally protected rights have been invaded,” id. at 392, federal courts may “use any available remedy to make good the wrong done,” provided there are “no special factors counselling hesitation in the absence of affirmative action by Congress,” id. at 396.
 
@@ -316,7 +319,7 @@ _See also SECTION 1983; QUALIFIED IMMUNITY._
 
 ## BONA FIDE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Latin, “in good faith.” In legal usage, “bona fide” describes actions taken honestly and without intent to defraud or knowledge of competing claims.
 
@@ -326,7 +329,7 @@ _See also BONA FIDE PURCHASER; GOOD FAITH._
 
 ## BONA FIDE OCCUPATIONAL QUALIFICATION
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Title VII permits discrimination on the basis of “religion, sex, or national origin in those certain instances where religion, sex, or national origin is a bona fide occupational qualification reasonably necessary to the normal operation of that particular business or enterprise . . . .” 42 U.S.C. § 2000e-2(e)(1). “[T]he [BFOQ] exception was in fact meant to be an extremely narrow exception to the general prohibition of discrimination on the basis of sex.” Dothard v. Rawlinson, 433 U.S. 321, 334 (1977).
 
@@ -338,7 +341,7 @@ _See also DISPARATE TREATMENT; BUSINESS NECESSITY._
 
 ## BONA FIDE PURCHASER
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “[T]he essential elements which constitute a bona fide purchaser are, therefore, three—a valuable consideration, the absence of notice, and presence of good faith.” 2 J. Pomeroy, Equity Jurisprudence § 745, quoted in United States v. Winona & St. Peter R.R. Co., 165 U.S. 463, 480 (1897).
 
@@ -350,7 +353,7 @@ _See also CONSTRUCTIVE NOTICE; LIS PENDENS._
 
 ## BOND
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A bond is an obligation by which the obligor (often joined by a surety) becomes liable to pay a specified sum upon failure to perform a stated condition—whether appearing in court, paying a debt, or completing a contract. In the bail context, the surety relationship has long been understood as a continuation of legal custody: “When bail is given, the principal is regarded as delivered to the custody of his sureties. Their dominion is a continuance of the original imprisonment.” Taylor v. Taintor, 83 U.S. (16 Wall.) 366, 371 (1873).
 
@@ -360,7 +363,7 @@ _See also BAIL; SURETY._
 
 ## BOOKING
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The administrative procedure following an arrest, typically involving recording the arrestee’s name, the alleged offense, photographing, and fingerprinting. See Maryland v. King, 569 U.S. 435, 451 (2013) (describing DNA collection at booking and noting that “in every criminal case, it is known and must be known who has been arrested and who is being tried” (internal quotation marks omitted)).
 
@@ -370,7 +373,7 @@ _See also ARREST; CUSTODY._
 
 ## BORDER SEARCH
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “[S]earches made at the border, pursuant to the longstanding right of the sovereign to protect itself by stopping and examining persons and property crossing into this country, are reasonable simply by virtue of the fact that they occur at the border . . . .” United States v. Ramsey, 431 U.S. 606, 616 (1977).
 
@@ -382,7 +385,7 @@ _See also FOURTH AMENDMENT SEARCH; AUTOMOBILE EXCEPTION; CONSENT SEARCH._
 
 ## BOTTOMRY
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A bottomry bond is a maritime hypothecation in which money is advanced for a vessel’s necessities—repairs, supplies, or outfitting—with the vessel itself pledged as security, repayment contingent on the ship’s safe arrival at its destination, and the lender bearing the sea-risk in exchange for extraordinary interest. “The contract of hypothecation, by bottomry, under which the money was loaned, is different from that implied by the general admiralty law. In the one case, the money advanced is payable only in the event of the safe arrival of the vessel at the port of destination, the lender taking the responsibility of the sea-risk, and entitled to charge extraordinary interest.” Carrington v. The Brig Ann C. Pratt, 59 U.S. (18 How.) 63, 67–68 (1855).
 
@@ -394,7 +397,7 @@ _See also GENERAL AVERAGE; CHARTER PARTY; SALVAGE._
 
 ## BOYCOTT
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “The right of the States to regulate economic activity could not justify a complete prohibition against a nonviolent, politically motivated boycott designed to force governmental and economic change and to effectuate rights guaranteed by the Constitution itself.” NAACP v. Claiborne Hardware Co., 458 U.S. 886, 914 (1982). The Court explained that “[e]ach of these elements of the boycott is a form of speech or conduct that is ordinarily entitled to protection under the First and Fourteenth Amendments.” Id. at 907.
 
@@ -406,7 +409,7 @@ _See also RESTRAINT OF TRADE; FREE SPEECH._
 
 ## BOYCOTT (GROUP)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “Group boycotts, or concerted refusals by traders to deal with other traders, have long been held to be in the forbidden category.” Klor’s, Inc. v. Broadway-Hale Stores, Inc., 359 U.S. 207, 212 (1959). “They have not been saved by allegations that they were reasonable in the specific circumstances, nor by a failure to show that they ‘fixed or regulated prices, parcelled out or limited production, or brought about a deterioration in quality.’” Id. (quoting Fashion Originators’ Guild of Am. v. FTC, 312 U.S. 457, 466, 467–68 (1941)).
 
@@ -418,7 +421,7 @@ _See also RESTRAINT OF TRADE; PER SE RULE (ANTITRUST); MONOPOLIZATION._
 
 ## BRADY DISCLOSURE OBLIGATION (RULE)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under Fed. R. Crim. P. 5(f)(1), on the first scheduled court date when both prosecutor and defense counsel are present, “the judge shall issue an oral and written order to prosecution and defense counsel that confirms the disclosure obligation of the prosecutor under Brady v. Maryland, 373 U.S. 83 (1963) and its progeny, and the possible consequences of violating such order . . . .” Fed. R. Crim. P. 5(f)(1).
 
@@ -426,7 +429,7 @@ Under Fed. R. Crim. P. 5(f)(1), on the first scheduled court date when both pros
 
 ## BRADY OBLIGATION
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “[T]he suppression by the prosecution of evidence favorable to an accused upon request violates due process where the evidence is material either to guilt or to punishment, irrespective of the good faith or bad faith of the prosecution.” Brady v. Maryland, 373 U.S. 83, 87 (1963).
 
@@ -438,7 +441,7 @@ _See also DUE PROCESS._
 
 ## BRANDENBURG TEST (INCITEMENT)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “[T]he constitutional guarantees of free speech and free press do not permit a State to forbid or proscribe advocacy of the use of force or of law violation except where such advocacy is directed to inciting or producing imminent lawless action and is likely to incite or produce such action.” Brandenburg v. Ohio, 395 U.S. 444, 447 (1969) (per curiam).
 
@@ -450,7 +453,7 @@ _See also FIGHTING WORDS; FREE SPEECH; TRUE THREATS._
 
 ## BREACH OF CONTRACT
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A breach occurs when a party fails to perform a contractual duty without legal excuse. Anticipatory repudiation—where one party absolutely refuses to perform before the time for performance arrives—is itself a breach giving the nonbreaching party an immediate right to sue for damages. See Roehm v. Horst, 178 U.S. 1, 18 (1900) (adopting Hochster v. De la Tour’s anticipatory-repudiation rule for executory commercial contracts). The standard remedy is the expectation interest, which seeks to place the nonbreaching party “in as good a position as he would have been in had the contract been performed.” Restatement (Second) of Contracts § 344(a) (1981).
 
@@ -460,7 +463,7 @@ _See also ANTICIPATORY REPUDIATION; MATERIAL BREACH; SPECIFIC PERFORMANCE._
 
 ## BREACH OF DUTY
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Negligence is the failure to exercise the care that a reasonably prudent person would have exercised under like circumstances. See Restatement (Second) of Torts § 283 (1965). Judge Hand recast this standard as an algebraic formula in United States v. Carroll Towing Co., 159 F.2d 169, 173 (2d Cir. 1947): the owner’s duty “to provide against resulting injuries is a function of three variables: (1) The probability that she will break away; (2) the gravity of the resulting injury, if she does; (3) the burden of adequate precautions.” Stated algebraically, “liability depends upon whether B is less than L multiplied by P: i. e., whether B < PL.” Id.
 
@@ -470,7 +473,7 @@ _See also NEGLIGENCE; DUTY OF CARE._
 
 ## BREACH OF FIDUCIARY DUTY
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The common law “charges fiduciaries with a duty of loyalty” to administer the trust solely in the interests of the beneficiaries. Pegram v. Herdrich, 530 U.S. 211, 224 (2000). For ERISA fiduciaries, breach exposes the fiduciary to personal liability “to make good to such plan any losses to the plan resulting from each such breach, and to restore to such plan any profits of such fiduciary which have been made through use of assets of the plan by the fiduciary.” 29 U.S.C. § 1109(a). The standard of fiduciary conduct is exacting: “Many forms of conduct permissible in a workaday world for those acting at arm’s length, are forbidden to those bound by fiduciary ties.” Meinhard v. Salmon, 249 N.Y. 458, 464, 164 N.E. 545, 546 (1928) (Cardozo, C.J.). “Not honesty alone, but the punctilio of an honor the most sensitive, is then the standard of behavior.” Id.
 
@@ -480,7 +483,7 @@ _See also FIDUCIARY DUTY; DUTY OF LOYALTY._
 
 ## BREACH OF THE PEACE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “The offense known as breach of the peace embraces a great variety of conduct destroying or menacing public order and tranquility. It includes not only violent acts but acts and words likely to produce violence in others.” Cantwell v. Connecticut, 310 U.S. 296, 308 (1940).
 
@@ -490,7 +493,7 @@ _See also DISORDERLY CONDUCT; FIGHTING WORDS._
 
 ## BREACH OF WARRANTY
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under the perfect tender rule, a buyer may reject goods where “the goods or the tender of delivery fail in any respect to conform to the contract.” U.C.C. § 2-601. In the consumer-product context, an implied warranty of merchantability accompanies a new product into the hands of the ultimate purchaser and “extends to the purchaser of the car, members of his family, and to other persons occupying or using it with his consent.” Henningsen v. Bloomfield Motors, Inc., 32 N.J. 358, 413 (1960). Standardized disclaimers of implied warranties in adhesion contracts may be void as against public policy. Id. at 404.
 
@@ -500,7 +503,7 @@ _See also WARRANTY; DAMAGES._
 
 ## BRIBERY
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “At early common law, the crime of bribery extended only to the corruption of judges.” Perrin v. United States, 444 U.S. 37, 43 (1979) (citing 3 E. Coke, Institutes 144, 147 (1628)). “By the time of Blackstone, bribery was defined as an offense involving a judge or ‘other person concerned in the administration of justice’ and included the giver as well as the receiver of the bribe.” Id. (citing 4 W. Blackstone, Commentaries 139–140 (1765)). By the nineteenth century, “the crime of bribery had been expanded to include the corruption of any public official and the bribery of voters and witnesses as well.” Id. at 43–44.
 
@@ -510,7 +513,7 @@ _AI-verified ✓ — All quoted language verified against the cited primary sour
 
 ## BRIBERY (FEDERAL)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under 18 U.S.C. § 201(b), whoever “directly or indirectly, corruptly gives, offers or promises anything of value to any public official or person who has been selected to be a public official, . . . with intent—(A) to influence any official act; or (B) to influence such public official . . . to commit or aid in committing, or collude in, or allow, any fraud . . . on the United States; or (C) to induce such public official . . . to do or omit to do any act in violation of the lawful duty of such official” commits bribery. 18 U.S.C. § 201(b)(1). The statute also criminalizes the receipt of a bribe by a public official. 18 U.S.C. § 201(b)(2).
 
@@ -520,7 +523,7 @@ _See also BRIBERY; OFFICIAL ACT; HONEST SERVICES FRAUD._
 
 ## BRIEF
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A written argument submitted to a court that presents a party’s contentions, supporting authorities, and analysis of the issues. A brief’s purpose is to present, in concise form, the points and questions in controversy and to assist the court in reaching a just and proper conclusion. See Fed. R. App. P. 28(a) (specifying the required contents of an appellant’s brief in the federal courts of appeals).
 
@@ -528,7 +531,7 @@ A written argument submitted to a court that presents a party’s contentions, s
 
 ## BRIGHT-LINE RULE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A judicially fashioned rule that establishes a clear, categorical standard rather than a multi-factor balancing test. Bright-line rules sacrifice case-by-case granularity for clarity, predictability, and ease of administration. The Supreme Court has “repeatedly emphasized the virtues of a bright-line rule in cases following Edwards as well as Miranda.” Arizona v. Roberson, 486 U.S. 675, 681 (1988). Such rules “hav[e] the virtue of informing police and prosecutors with specificity as to what they may do in conducting custodial interrogation, and of informing courts under what circumstances statements obtained during such interrogation are not admissible.” Id. at 681–82 (quoting Fare v. Michael C., 442 U.S. 707, 718 (1979)). “This gain in specificity, which benefits the accused and the State alike, has been thought to outweigh the burdens that the decision in Miranda imposes.” Id. at 682 (quoting Fare, 442 U.S. at 718).
 
@@ -538,7 +541,7 @@ Bright-line rules appear across doctrinal areas—from the Fourth Amendment’s 
 
 ## BRUTON RULE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 At a joint trial, “there are some contexts in which the risk that the jury will not, or cannot, follow instructions is so great, and the consequences of failure so vital to the defendant, that the practical and human limitations of the jury system cannot be ignored.” Bruton v. United States, 391 U.S. 123, 135 (1968). Where “the powerfully incriminating extrajudicial statements of a codefendant, who stands accused side-by-side with the defendant, are deliberately spread before the jury in a joint trial,” the admission violates the defendant’s Confrontation Clause rights, even with a limiting instruction. Id. at 135–36.
 
@@ -550,7 +553,7 @@ _See also CONFRONTATION CLAUSE; TESTIMONIAL STATEMENT; SEVERANCE._
 
 ## BURDEN OF PERSUASION
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The burden of persuasion is “the notion that if the evidence is evenly balanced, the party that bears the burden of persuasion must lose.” Director, Office of Workers’ Compensation Programs v. Greenwich Collieries, 512 U.S. 267, 272 (1994). It is distinct from the burden of production, which is “a party’s obligation to come forward with evidence to support its claim.” Id.
 
@@ -562,7 +565,7 @@ _See also BURDEN OF PROOF; BURDEN OF PRODUCTION; PRESUMPTION._
 
 ## BURDEN OF PRODUCTION
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The burden of production (also called the burden of going forward with evidence) is “a party’s obligation to come forward with evidence to support its claim.” Director, Office of Workers’ Compensation Programs v. Greenwich Collieries, 512 U.S. 267, 272 (1994). It is distinct from the burden of persuasion, which is “the notion that if the evidence is evenly balanced, the party that bears the burden of persuasion must lose.” Id.
 
@@ -574,7 +577,7 @@ _See also BURDEN OF PROOF; PREPONDERANCE OF THE EVIDENCE; PRESUMPTION._
 
 ## BURDEN OF PROOF
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “The function of a standard of proof, as that concept is embodied in the Due Process Clause and in the realm of factfinding, is to ‘instruct the factfinder concerning the degree of confidence our society thinks he should have in the correctness of factual conclusions for a particular type of adjudication.’” Addington v. Texas, 441 U.S. 418, 423 (1979) (quoting In re Winship, 397 U.S. 358, 370 (1970) (Harlan, J., concurring)).
 
@@ -588,7 +591,7 @@ _See also PREPONDERANCE OF THE EVIDENCE; CLEAR AND CONVINCING EVIDENCE; BEYOND A
 
 ## BURDEN SHIFTING (MCDONNELL DOUGLAS)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under the McDonnell Douglas framework for individual employment discrimination claims, “[t]he complainant in a Title VII trial must carry the initial burden under the statute of establishing a prima facie case of racial discrimination.” McDonnell Douglas Corp. v. Green, 411 U.S. 792, 802 (1973). “This may be done by showing (i) that he belongs to a racial minority; (ii) that he applied and was qualified for a job for which the employer was seeking applicants; (iii) that, despite his qualifications, he was rejected; and (iv) that, after his rejection, the position remained open and the employer continued to seek applicants from persons of complainant’s qualifications.” Id.
 
@@ -602,7 +605,7 @@ _See also DISPARATE TREATMENT; MIXED MOTIVE; RETALIATION (EMPLOYMENT)._
 
 ## BURFORD ABSTENTION
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A federal equity court may, in its sound discretion, decline to exercise jurisdiction when doing so would interfere with a state’s administration of its own affairs through a complex regulatory scheme. “[E]quitable discretion should be exercised to give the Texas courts the first opportunity to consider” questions that “so clearly involve[] basic problems of [state] policy.” Burford v. Sun Oil Co., 319 U.S. 315, 332 (1943). The doctrine rests on the principle that “[f]ew public interests have a higher claim upon the discretion of a federal chancellor than the avoidance of needless friction with state policies.” Id. (quoting R.R. Comm’n v. Pullman Co., 312 U.S. 496, 500 (1941)).
 
@@ -614,7 +617,7 @@ _See also PULLMAN ABSTENTION; COLORADO RIVER ABSTENTION; YOUNGER ABSTENTION._
 
 ## BURGLARY
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 In its generic, contemporary sense, burglary contains “at least the following elements: an unlawful or unprivileged entry into, or remaining in, a building or other structure, with intent to commit a crime.” Taylor v. United States, 495 U.S. 575, 598 (1990). This generic definition, rather than the common-law formulation, governs the meaning of “burglary” in federal sentencing enhancement statutes. Id.
 
@@ -626,7 +629,7 @@ _See also ARSON; CATEGORICAL APPROACH; FELONY._
 
 ## BUSINESS JUDGMENT RULE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 See FIDUCIARY DUTY; DUTY OF CARE (CORPORATE). [NOTE: The Supreme Court has not provided a standalone definition of the business judgment rule. The doctrine is primarily a creature of state corporate law, particularly Delaware, where it operates as a presumption that directors acted on an informed basis, in good faith, and in the honest belief that their actions were in the best interests of the company.]
 
@@ -634,7 +637,7 @@ See FIDUCIARY DUTY; DUTY OF CARE (CORPORATE). [NOTE: The Supreme Court has not p
 
 ## BUSINESS NECESSITY
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “The touchstone is business necessity. If an employment practice which operates to exclude [members of a protected group] cannot be shown to be related to job performance, the practice is prohibited.” Griggs v. Duke Power Co., 401 U.S. 424, 431 (1971).
 
@@ -646,7 +649,7 @@ _See also DISPARATE IMPACT; BONA FIDE OCCUPATIONAL QUALIFICATION._
 
 ## BUSINESS RECORDS EXCEPTION
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The business records exception admits records whose “probability of trustworthiness” derives from the fact that they are “routine reflections of the day to day operations of a business.” Palmer v. Hoffman, 318 U.S. 109, 114 (1943). However, “‘regular course’ of business must find its meaning in the inherent nature of the business in question and in the methods systematically employed for the conduct of the business as a business.” Id. at 113–14.
 
@@ -656,7 +659,7 @@ An accident report prepared by a railroad’s employee, even where the company m
 
 ## BUSINESS RECORDS OPTION
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The common-law and statutory framework for admitting records of regularly conducted business activity. Under Federal Rule of Evidence 803(6), a record is admissible as an exception to the hearsay rule if it was “made at or near the time by—or from information transmitted by—someone with knowledge”; it was “kept in the course of a regularly conducted activity of a business, organization, occupation, or calling . . . .”; “making the record was a regular practice of that activity”; and “all these conditions are shown by the testimony of the custodian or another qualified witness, or by a certification that complies with Rule 902(11) or (12) . . . .” Fed. R. Evid. 803(6)(A)–(D). The exception does not apply if “the source of information or the method or circumstances of preparation indicate a lack of trustworthiness.” Fed. R. Evid. 803(6)(E).
 
@@ -668,7 +671,7 @@ _See also FAMILY RECORDS (HEARSAY); PROPERTY RECORDS (HEARSAY); MARKET REPORTS A
 
 ## BUSINESS RECORDS OPTION (INTERROGATORIES)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The alternative of producing records instead of answering. Under Fed. R. Civ. P. 33(d), if an interrogatory answer “may be determined by examining, auditing, compiling, abstracting, or summarizing a party’s business records . . . ,” and the burden would be “substantially the same for either party,” the responding party may specify the records to be reviewed and provide a reasonable opportunity to examine them.
 
@@ -676,7 +679,7 @@ The alternative of producing records instead of answering. Under Fed. R. Civ. P.
 
 ## BUT-FOR CAUSATION
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “‘In the usual course,’” actual causation “requires proof ‘that the harm would not have occurred’ in the absence of—that is, but for—the defendant’s conduct.” Burrage v. United States, 571 U.S. 204, 210 (2014) (quoting Univ. of Tex. Sw. Med. Ctr. v. Nassar, 570 U.S. 338, 346–47 (2013)). “[I]t is one of the traditional background principles ‘against which Congress legislates’ that a phrase such as ‘results from’ imposes a requirement of but-for causation.” Id. at 214.
 
@@ -688,7 +691,7 @@ _See also PROXIMATE CAUSE; SUPERSEDING CAUSE; LOSS CAUSATION._
 
 ## BUYOUT
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A buyout is a transaction in which a person or group acquires a controlling interest in a company. See Weinberger v. UOP, Inc., 457 A.2d 701, 711 (Del. 1983) (articulating the entire fairness standard—fair dealing and fair price—governing cash-out mergers).
 

@@ -3,9 +3,11 @@
 
 _1,979 entries · Updated 2026-05-07 · Released under [CC0-1.0](LICENSE)_
 
+> **Beta — entries are not yet verified.** Every entry in this initial release was extracted by an AI system from a cited published opinion or primary statute. AI extraction is fallible: a quotation may misattribute language, omit material context, or paraphrase what the source actually says. **Until an entry has been cite-checked by a human reader against the cited authority, it should be treated as a lead, not as a verified quotation.** Do not cite an entry to a court without independently confirming the quoted language against the underlying source. Cite-checks are crowdsourced; see [Contributing](#contributing).
+
 ## What this is
 
-A legal dictionary in which every entry is a verbatim quotation from a published judicial opinion or primary statute, with full Bluebook citation. Each definition is taken directly from a court's published reasoning rather than from a secondary source. The goal is to provide a free, citable, and rigorously sourced alternative to proprietary legal dictionaries.
+A legal dictionary in which every entry aims to be a verbatim quotation from a published judicial opinion or primary statute, with full Bluebook citation. Each definition is drawn directly from a court's published reasoning rather than from a secondary source. The goal is to provide a free, citable, and rigorously sourced alternative to proprietary legal dictionaries — once the corpus has been cite-checked.
 
 ## How it's organized
 
@@ -40,28 +42,43 @@ Entries are grouped alphabetically across 26 per-letter Markdown files:
 
 ## Methodology
 
-- **Sourcing.** Each entry quotes verbatim from a published court opinion (favoring the U.S. Supreme Court, then federal circuits, then districts, then state courts) or from a primary statute or codified rule. The Federal Rules of Civil Procedure, Federal Rules of Evidence, U.S. Code, Restatements, and Uniform Commercial Code all appear as primary sources where they themselves codify a definition.
+- **Sourcing.** Each entry is drawn from a published court opinion (favoring the U.S. Supreme Court, then federal circuits, then districts, then state courts) or from a primary statute or codified rule. The Federal Rules of Civil Procedure, Federal Rules of Evidence, U.S. Code, Restatements, and Uniform Commercial Code all appear as primary sources where they themselves codify a definition.
 
-- **Verification.** Every quotation has been verified against the cited primary source. The `AI-verified ✓` banner under each entry indicates that the entry's quoted language has been confirmed verbatim against the cited authority. Verification was performed using DingDuff/CourtListener opinion text and the official statutory texts.
+- **Extraction.** AI tooling (DingDuff/CourtListener for opinions, official codifications for statutes and rules) was used to locate definitional passages and pull the quoted language. AI was also used in the initial verification pass against the underlying text. AI extraction and AI self-verification are not substitutes for a human cite-check.
 
-- **Citations.** All citations follow the Bluebook (21st ed.) form. Bracket alterations (e.g., `[t]`) and ellipses (`. . .`) are used per Bluebook convention to indicate quotation modifications.
+- **Status by entry.** Each entry carries a status banner immediately under its headword indicating whether it has been cite-checked by a human reader, and if so, by whom. In this initial release, every entry is in the **pending** status.
+
+- **Citations.** All citations target the Bluebook (21st ed.) form. Bracket alterations (e.g., `[t]`) and ellipses (`. . .`) are used per Bluebook convention to indicate quotation modifications.
 
 - **Cross-references.** Entries conclude with a `See also` line pointing to related terms within the dictionary.
 
-## Status
+## How to cite-check an entry
 
-- **Current corpus:** 1,979 entries spanning approximately twenty practice areas (civil procedure, evidence, constitutional law, contracts, torts, criminal law, evidence, antitrust, securities, bankruptcy, intellectual property, administrative law, federal jurisdiction, and others).
-- **Roadmap:** Continued expansion. Subsequent releases will add additional terms and update existing entries when courts revise governing definitions.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the full cite-check workflow, banner templates, and PR conventions. In short: pull the cited source, confirm the quoted language and citation, and replace the pending banner with `_Cite-checked ✓ by [name or handle], [YYYY-MM-DD]._`
 
 ## Contributing
 
-This dictionary is released under [CC0-1.0](LICENSE) — public domain. Suggestions for new entries, corrections to existing entries, and identifications of more authoritative or recent definitions are welcome via pull request or issue.
+This dictionary is released under [CC0-1.0](LICENSE) — public domain. Contributions are welcome:
+
+- **Cite-checks** of pending entries (the highest-value contribution at this stage).
+- **Corrections** to existing entries — quotation, citation, or cross-reference errors.
+- **New entries** for terms not yet covered, in the same format as existing entries.
+- **More authoritative substitutions** — for example, replacing a circuit-court definition with a Supreme Court definition where one exists.
+
+Please submit contributions via pull request or issue against the `main` branch.
+
+## Status and roadmap
+
+- **Current corpus.** 1,979 entries spanning approximately twenty practice areas (civil procedure, evidence, constitutional law, contracts, torts, criminal law, antitrust, securities, bankruptcy, intellectual property, administrative law, federal jurisdiction, and others). All entries are in pending status.
+- **Roadmap.** Crowdsourced cite-checking; continued expansion of the corpus; periodic refreshes when courts revise governing definitions.
 
 ## Citation
 
 If you use this dictionary in research or in a brief, you may cite it as:
 
 > Michael J. Showalter, _Showalter's Law Dictionary_ (open-source ed.), https://github.com/michaeljshowalter/showalters-law-dictionary.
+
+Always confirm the underlying authority before relying on a pending entry in a court filing.
 
 ## License
 

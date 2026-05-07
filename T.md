@@ -2,11 +2,14 @@
 
 _58 entries. Updated 2026-05-07._
 
+
+> **⚠ Beta — entries on this page are not yet verified.** Every entry below was AI-extracted from a cited published opinion or primary statute and has **not** been confirmed by a human reader. The quotation, citation, and underlying source may all contain errors. **Do not cite an entry to a court without independently confirming the quoted language against the underlying authority.** See the [README](README.md) for the cite-checking workflow.
+
 ---
 
 ## TAG JURISDICTION
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "Personal service upon a physically present defendant sufficed to confer jurisdiction, without regard to whether the defendant was only briefly in the State or whether the cause of action was related to his activities there." Burnham v. Superior Court, 495 U.S. 604, 610 (1990) (plurality opinion). "Jurisdiction based on physical presence alone constitutes due process because it is one of the continuing traditions of our legal system." Id. at 619 (Scalia, J., writing for the plurality).
 
@@ -18,7 +21,7 @@ _See also PERSONAL JURISDICTION; IN PERSONAM; MINIMUM CONTACTS._
 
 ## TAKINGS
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "The Fifth Amendment's guarantee that private property shall not be taken for a public use without just compensation was designed to bar Government from forcing some people alone to bear public burdens which, in all fairness and justice, should be borne by the public as a whole." Armstrong v. United States, 364 U.S. 40, 49 (1960).
 
@@ -30,7 +33,7 @@ _See also REGULATORY TAKING; EMINENT DOMAIN; JUST COMPENSATION._
 
 ## TAX INJUNCTION ACT
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "The district courts shall not enjoin, suspend or restrain the assessment, levy or collection of any tax under State law where a plain, speedy and efficient remedy may be had in the courts of such State." 28 U.S.C. § 1341; Hibbs v. Winn, 542 U.S. 88, 96 (2004) (quoting full text of the Act).
 
@@ -42,7 +45,7 @@ _See also TAXPAYER STANDING; COMITY; ABSTENTION._
 
 ## TAXABLE COSTS
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under 28 U.S.C. § 1920, a judge or clerk may tax as costs the following: “(1) [f]ees of the clerk and marshal; (2) [f]ees for printed or electronically recorded transcripts necessarily obtained for use in the case; (3) [f]ees and disbursements for printing and witnesses; (4) [f]ees for exemplification and the costs of making copies of any materials where the copies are necessarily obtained for use in the case; (5) docket fees under section 1923; (6) compensation of court appointed experts, compensation of interpreters, and salaries, fees, expenses, and costs of special interpretation services.” 28 U.S.C. § 1920.
 
@@ -52,7 +55,7 @@ _See also COSTS; ATTORNEY’S FEES; PREVAILING PARTY._
 
 ## TAXATION OF COSTS
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under 28 U.S.C. § 1920, a judge or clerk may tax as costs the following: “(1) Fees of the clerk and marshal; (2) Fees for printed or electronically recorded transcripts necessarily obtained for use in the case; (3) Fees and disbursements for printing and witnesses; (4) Fees for exemplification and the costs of making copies of any materials where the copies are necessarily obtained for use in the case; (5) Docket fees under section 1923 of this title; (6) Compensation of court appointed experts, compensation of interpreters, and salaries, fees, expenses, and costs of special interpretation services under section 1828 of this title.” 28 U.S.C. § 1920.
 
@@ -62,7 +65,7 @@ _See also COSTS; ATTORNEY’S FEES; PREVAILING PARTY._
 
 ## TAXATION OF COSTS (CATEGORIES)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under 28 U.S.C. § 1920, a judge or clerk may tax as costs: fees of the clerk and marshal; fees for printed or electronically recorded transcripts necessarily obtained for use in the case; fees and disbursements for printing and witnesses; fees for exemplification and the costs of making copies necessarily obtained for use in the case; docket fees under § 1923; and compensation of court appointed experts, interpreters, and special interpretation services.
 
@@ -70,7 +73,7 @@ Under 28 U.S.C. § 1920, a judge or clerk may tax as costs: fees of the clerk an
 
 ## TAXPAYER STANDING
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A taxpayer has standing to challenge a federal expenditure only if he can "establish a logical link between [his] status and the type of legislative enactment attacked"—that is, the enactment must be "an exercise[] of congressional power under the taxing and spending clause of Art. I, § 8"—and "a nexus between that status and the precise nature of the constitutional infringement alleged"—that is, "the challenged enactment exceeds specific constitutional limitations imposed upon the exercise of the congressional taxing and spending power." Flast v. Cohen, 392 U.S. 83, 102–03 (1968).
 
@@ -82,7 +85,7 @@ _See also STANDING; INJURY IN FACT; CASE OR CONTROVERSY._
 
 ## TEMPORARY RESTRAINING ORDER
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “Ex parte temporary restraining orders . . . should be restricted to serving their underlying purpose of preserving the status quo and preventing irreparable harm just so long as is necessary to hold a hearing, and no longer.” Granny Goose Foods, Inc. v. Brotherhood of Teamsters & Auto Truck Drivers, Local No. 70, 415 U.S. 423, 439 (1974).
 
@@ -92,7 +95,7 @@ _AI-verified ✓ — All quoted language verified against the cited primary sour
 
 ## TENANCY BY THE ENTIRETY
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "At common law, husband and wife did not take, under a conveyance of land to them jointly, as tenants in common or as joint tenants, but each became seized of the entirety, per tout, et non per my; the consequence of which was that neither could dispose of any part, without the assent of the other, but the whole remained to the survivor under the original grant." Hunt v. Blackburn, 128 U.S. 464, 465 (1888). A tenancy by the entirety "is essentially a joint tenancy, modified by the common law theory that husband and wife are one person." United States v. Jacobs, 306 U.S. 363, 367 (1939) (quoting 2 Kent, Commentaries *132).
 
@@ -104,7 +107,7 @@ _See also JOINT TENANCY; TENANCY IN COMMON; DOWER; CURTESY._
 
 ## TENANCY IN COMMON
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "The common law characterized tenants in common as each owning a separate fractional share in undivided property." United States v. Craft, 535 U.S. 274, 279–80 (2002). "Tenants in common may each unilaterally alienate their shares through sale or gift or place encumbrances upon these shares. They also have the power to pass these shares to their heirs upon death." Id. at 280.
 
@@ -116,7 +119,7 @@ _See also PARTITION; JOINT TENANCY; TENANCY BY THE ENTIRETY._
 
 ## TENDER
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "Tender, when the demand is of money, for a definite sum or for an amount capable of being made certain, may at common law be made on the very day the money becomes due, but it will constitute a defence only when made before the action is brought." Colby v. Reed, 99 U.S. 560, 561 (1879).
 
@@ -128,7 +131,7 @@ _See also SPECIFIC PERFORMANCE; CONTRACT._
 
 ## TENDER OFFER
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Section 14(e) of the Securities Exchange Act of 1934, as added by the Williams Act, makes it "unlawful for any person to make any untrue statement of a material fact or omit to state any material fact . . . or to engage in any fraudulent, deceptive, or manipulative acts or practices, in connection with any tender offer." 15 U.S.C. § 78n(e). The Supreme Court has held that the term "'manipulative' as used in § 14(e) requires misrepresentation or nondisclosure." Schreiber v. Burlington Northern, Inc., 472 U.S. 1, 12 (1985). "It connotes 'conduct designed to deceive or defraud investors by controlling or artificially affecting the price of securities.'" Id. (quoting Ernst & Ernst v. Hochfelder, 425 U.S. 185, 199 (1976)).
 
@@ -140,7 +143,7 @@ _See also SECURITIES FRAUD; WILLIAMS ACT; INSIDER TRADING._
 
 ## TENTH AMENDMENT
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "The Federal Government may not compel the States to enact or administer a federal regulatory program." New York v. United States, 505 U.S. 144, 188 (1992). "The Tenth Amendment confirms that the power of the Federal Government is subject to limits that may, in a given instance, reserve power to the States." Id. at 157.
 
@@ -152,7 +155,7 @@ _See also FEDERALISM; SUPREMACY CLAUSE; ANTI-COMMANDEERING DOCTRINE._
 
 ## TERRORISM
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under federal law, the term “domestic terrorism” means activities that “involve acts dangerous to human life that are a violation of the criminal laws of the United States or of any State” and that “appear to be intended . . . to intimidate or coerce a civilian population; to influence the policy of a government by intimidation or coercion; or to affect the conduct of a government by mass destruction, assassination, or kidnapping.” 18 U.S.C. § 2331(5).
 
@@ -162,7 +165,7 @@ _See also NATIONAL SECURITY; VIOLENT CRIME._
 
 ## TERRY STOP
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "Where a police officer observes unusual conduct which leads him reasonably to conclude in light of his experience that criminal activity may be afoot and that the persons with whom he is dealing may be armed and presently dangerous, . . . he is entitled . . . to conduct a carefully limited search of the outer clothing of such persons in an attempt to discover weapons which might be used to assault him." Terry v. Ohio, 392 U.S. 1, 30 (1968).
 
@@ -174,7 +177,7 @@ _See also REASONABLE SUSPICION; STOP AND FRISK; FOURTH AMENDMENT SEARCH._
 
 ## TESTIMONIAL STATEMENT
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "Where testimonial evidence is at issue, . . . the Sixth Amendment demands what the common law required: unavailability and a prior opportunity for cross-examination." Crawford v. Washington, 541 U.S. 36, 68 (2004). "Whatever else the term covers, it applies at a minimum to prior testimony at a preliminary hearing, before a grand jury, or at a former trial; and to police interrogations." Id.
 
@@ -186,7 +189,7 @@ _See also CONFRONTATION CLAUSE; BRUTON RULE; HEARSAY._
 
 ## TESTIMONY
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "'Testimony' . . . is typically 'a solemn declaration or affirmation made for the purpose of establishing or proving some fact.'" Crawford v. Washington, 541 U.S. 36, 51 (2004) (quoting 2 N. Webster, An American Dictionary of the English Language (1828)). "An accuser who makes a formal statement to government officers bears testimony in a sense that a person who makes a casual remark to an acquaintance does not." Id.
 
@@ -198,7 +201,7 @@ _See also HEARSAY; CONFRONTATION CLAUSE; CROSS-EXAMINATION._
 
 ## THIRD-PARTY BENEFICIARY
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "A nonparty becomes legally entitled to a benefit promised in a contract . . . only if the contracting parties so intend." Astra USA, Inc. v. Santa Clara County, 563 U.S. 110, 118 (2011) (citing Restatement (Second) of Contracts § 302(1)(b) (1979)). The general rule requires privity of contract, but an exception exists "where the plaintiff is the beneficiary solely interested in the promise, as where one person contracts with another to pay money or deliver some valuable thing to a third." National Bank v. Grand Lodge, 98 U.S. 123, 128 (1878).
 
@@ -210,7 +213,7 @@ _See also CONTRACT; PRIVITY OF CONTRACT; ASSIGNMENT._
 
 ## THIRD-PARTY COMPLAINT (IMPLEADER)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under Rule 14(a), "a defending party, as a third-party plaintiff, may cause a summons and complaint to be served upon a person not a party to the action who is or may be liable to him for all or part of the plaintiff's claim against him." Owen Equipment & Erection Co. v. Kroger, 437 U.S. 365, 370 (1978) (quoting Fed. R. Civ. P. 14(a)). "A third-party complaint depends at least in part upon the resolution of the primary lawsuit. Its relation to the original complaint is thus not mere factual similarity but logical dependence." Id. at 376.
 
@@ -222,7 +225,7 @@ _See also IMPLEADER; COMPULSORY JOINDER; SUPPLEMENTAL JURISDICTION._
 
 ## THIRD-PARTY COMPLAINT TIMING
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The deadline for filing impleader claims. Under Fed. R. Civ. P. 14(a)(1), “[a] defending party may, as third-party plaintiff, serve a summons and complaint on a nonparty who is or may be liable to it for all or part of the claim against it.” But “the third-party plaintiff must, by motion, obtain the court’s leave if it files the third-party complaint more than 14 days after serving its original answer.”
 
@@ -230,7 +233,7 @@ The deadline for filing impleader claims. Under Fed. R. Civ. P. 14(a)(1), “[a]
 
 ## Third-Party Defendant’s Claims
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The rights of an impleaded party. Under Fed. R. Civ. P. 14(a)(2), the third-party defendant may “assert against the plaintiff any defense that the third-party plaintiff has to the plaintiff’s claim” and may also “assert against the plaintiff any claim arising out of the transaction or occurrence that is the subject matter of the plaintiff’s claim against the third-party plaintiff.”
 
@@ -238,7 +241,7 @@ The rights of an impleaded party. Under Fed. R. Civ. P. 14(a)(2), the third-part
 
 ## THIRD-PARTY DOCTRINE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "This Court consistently has held that a person has no legitimate expectation of privacy in information he voluntarily turns over to third parties." Smith v. Maryland, 442 U.S. 735, 743–44 (1979). When a person "voluntarily conveyed numerical information to the telephone company and 'exposed' that information to its equipment in the ordinary course of business," he "assumed the risk that the company would reveal to police the numbers he dialed." Id. at 744.
 
@@ -250,7 +253,7 @@ _See also PEN REGISTER; SEARCH AND SEIZURE; REASONABLE EXPECTATION OF PRIVACY; C
 
 ## THIRD-PARTY PRACTICE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under Federal Rule of Civil Procedure 14(a)(1), “a defending party may, as third-party plaintiff, serve a summons and complaint on a nonparty who is or may be liable to it for all or part of the claim against it.” Fed. R. Civ. P. 14(a)(1).
 
@@ -260,7 +263,7 @@ _See also IMPLEADER; JOINDER; INDEMNITY._
 
 ## THIRD-PARTY STANDING (JUS TERTII)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “Ordinarily, one may not claim standing in this Court to vindicate the constitutional rights of some third party.” Singleton v. Wulff, 428 U.S. 106, 113–14 (1976) (quoting Barrows v. Jackson, 346 U.S. 249, 255 (1953)).
 
@@ -270,7 +273,7 @@ The Court applies a two-factor test to determine whether the general rule should
 
 ## THREE STRIKES RULE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under 28 U.S.C. § 1915(g), “in no event shall a prisoner bring a civil action or appeal a judgment in a civil action or proceeding under this section if the prisoner has, on 3 or more prior occasions, while incarcerated or detained in any facility, brought an action or appeal in a court of the United States that was dismissed on the grounds that it is frivolous, malicious, or fails to state a claim upon which relief may be granted, unless the prisoner is under imminent danger of serious physical injury.” 28 U.S.C. § 1915(g).
 
@@ -280,7 +283,7 @@ _See also IN FORMA PAUPERIS; FRIVOLOUS; PRISONER LITIGATION._
 
 ## THREE-STRIKES RULE (PRISONER LITIGATION)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under 28 U.S.C. § 1915(g), a prisoner may not bring a civil action or appeal in forma pauperis "if the prisoner has, on 3 or more prior occasions, while incarcerated or detained in any facility, brought an action or appeal in a court of the United States that was dismissed on the grounds that it is frivolous, malicious, or fails to state a claim upon which relief may be granted, unless the prisoner is under imminent danger of serious physical injury."
 
@@ -290,7 +293,7 @@ _See also IN FORMA PAUPERIS; FRIVOLOUS; PRISONER LITIGATION; THREE STRIKES RULE.
 
 ## TIME FOR CIVIL APPEAL
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under 28 U.S.C. § 2107(a), “no appeal shall bring any judgment, order or decree in an action, suit or proceeding of a civil nature before a court of appeals for review unless notice of appeal is filed, within thirty days after the entry of such judgment, order or decree.” Under 28 U.S.C. § 2107(b), in any civil action in which one of the parties is the United States, a United States agency, or a United States officer or employee sued in an official capacity, the time for appeal as to all parties shall be 60 days from entry of the judgment or order. Under 28 U.S.C. § 2107(c), the district court may, upon motion filed not later than 30 days after the expiration of the time otherwise set for bringing appeal, extend the time for appeal upon a showing of excusable neglect or good cause.
 
@@ -298,7 +301,7 @@ Under 28 U.S.C. § 2107(a), “no appeal shall bring any judgment, order or decr
 
 ## TIME, PLACE, AND MANNER
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "The government may impose reasonable restrictions on the time, place, or manner of protected speech, provided the restrictions 'are justified without reference to the content of the regulated speech, that they are narrowly tailored to serve a significant governmental interest, and that they leave open ample alternative channels for communication of the information.'" Ward v. Rock Against Racism, 491 U.S. 781, 791 (1989) (quoting Clark v. Community for Creative Non-Violence, 468 U.S. 288, 293 (1984)).
 
@@ -310,7 +313,7 @@ _See also CONTENT-NEUTRAL REGULATION; CONTENT-BASED RESTRICTION; PUBLIC FORUM; P
 
 ## TIPPEE LIABILITY
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "A tippee assumes a fiduciary duty to the shareholders of a corporation not to trade on material nonpublic information only when the insider has breached his fiduciary duty to the shareholders by disclosing the information to the tippee and the tippee knows or should know that there has been a breach." Dirks v. SEC, 463 U.S. 646, 660 (1983).
 
@@ -324,7 +327,7 @@ _See also INSIDER TRADING; SCIENTER; SHORT SWING PROFITS._
 
 ## TOLLING
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Tolling refers to the suspension or pausing of a limitations period. "Equitable tolling . . . pauses the running of, or 'tolls,' a statute of limitations when a litigant has pursued his rights diligently but some extraordinary circumstance prevents him from bringing a timely action." Lozano v. Montoya Alvarez, 572 U.S. 1, 10 (2014).
 
@@ -336,7 +339,7 @@ _See also EQUITABLE TOLLING; STATUTE OF LIMITATIONS; STATUTE OF REPOSE._
 
 ## TORTIOUS INTERFERENCE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "If one maliciously interferes in a contract between two parties, and induces one of them to break that contract to the injury of the other, the party injured can maintain an action against the wrongdoer." Angle v. Chicago, St. Paul, Minneapolis & Omaha Railway Co., 151 U.S. 1, 13–14 (1894). Liability exists not only when a party induces a breach, but "a fortiori, when [the wrongdoer] not only induces a breach of the contract . . . but also disables [the contracting party] from performance." Id. at 15.
 
@@ -348,7 +351,7 @@ _See also CONSPIRACY; FRAUD._
 
 ## TOTALITY OF THE CIRCUMSTANCES
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under the totality-of-the-circumstances test for probable cause, "the task of the issuing magistrate is simply to make a practical, commonsense decision whether, given all the circumstances set forth in the affidavit before him, including the 'veracity' and 'basis of knowledge' of persons supplying hearsay information, there is a fair probability that contraband or evidence of a crime will be found in a particular place." Illinois v. Gates, 462 U.S. 213, 238 (1983).
 
@@ -360,7 +363,7 @@ _See also PROBABLE CAUSE; TERRY STOP; REASONABLE SUSPICION._
 
 ## TRACEABILITY
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 To establish Article III standing, there must be “a causal connection between the injury and the conduct complained of—the injury has to be ‘fairly . . . trace[able] to the challenged action of the defendant, and not . . . the result [of] the independent action of some third party not before the court.’” Lujan v. Defenders of Wildlife, 504 U.S. 555, 560–61 (1992) (quoting Simon v. Eastern Ky. Welfare Rights Organization, 426 U.S. 26, 41–42 (1976)).
 
@@ -370,7 +373,7 @@ _See also STANDING; INJURY IN FACT; REDRESSABILITY; CAUSATION._
 
 ## TRADE DRESS
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "The 'trade dress' of a product is essentially its total image and overall appearance" and "may include features such as size, shape, color or color combinations, texture, graphics, or even particular sales techniques." Two Pesos, Inc. v. Taco Cabana, Inc., 505 U.S. 763, 765 n.1 (1992) (quoting Blue Bell Bio-Medical v. Cin-Bad, Inc., 864 F.2d 1253, 1256 (5th Cir. 1989)). Trade dress that is "inherently distinctive is protectible under § 43(a) [of the Lanham Act] without a showing that it has acquired secondary meaning." Id. at 767.
 
@@ -382,7 +385,7 @@ _See also LIKELIHOOD OF CONFUSION (TRADEMARK); SECONDARY MEANING (TRADEMARK); LA
 
 ## TRADE SECRET
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "'A trade secret may consist of any formula, pattern, device or compilation of information which is used in one's business, and which gives him an opportunity to obtain an advantage over competitors who do not know or use it.'" Kewanee Oil Co. v. Bicron Corp., 416 U.S. 470, 474–75 (1974) (quoting Restatement of Torts § 757, cmt. b (1939)). "The subject of a trade secret must be secret, and must not be of public knowledge or of a general knowledge in the trade or business." Id. at 475.
 
@@ -394,7 +397,7 @@ _See also INTELLECTUAL PROPERTY; PREEMPTION; DEFEND TRADE SECRETS ACT._
 
 ## TRADEMARK
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under the Lanham Act, a trademark is a device used "to identify and distinguish [a seller's] goods, including a unique product, from those manufactured or sold by others and to indicate the source of the goods, even if that source is unknown." 15 U.S.C. § 1127, quoted in Qualitex Co. v. Jacobson Products Co., 514 U.S. 159, 163 (1995). "It is the source-distinguishing ability of a mark — not its ontological status as color, shape, fragrance, word, or sign — that permits it to serve these basic purposes." Id. at 164.
 
@@ -406,7 +409,7 @@ _See also TRADE DRESS; LIKELIHOOD OF CONFUSION (TRADEMARK); SECONDARY MEANING (T
 
 ## TRADEMARK DILUTION
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under 15 U.S.C. § 1125(c)(1), the “owner of a famous mark that is distinctive, inherently or through acquired distinctiveness, shall be entitled to an injunction against another person who, at any time after the owner’s mark has become famous, commences use of a mark or trade name in commerce that is likely to cause dilution by blurring or dilution by tarnishment of the famous mark, regardless of the presence or absence of actual or likely confusion, of competition, or of actual economic injury.” 15 U.S.C. § 1125(c)(1).
 
@@ -416,7 +419,7 @@ _See also TRADE DRESS; FALSE DESIGNATION OF ORIGIN; LANHAM ACT._
 
 ## TRANSACTION CAUSATION
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Transaction causation—also known as reliance—“provides the requisite causal connection between a defendant’s misrepresentation and a plaintiff’s injury” in a securities fraud action under Rule 10b-5. Basic Inc. v. Levinson, 485 U.S. 224, 243 (1988). Under the fraud-on-the-market theory, investors in an efficient market are entitled to a rebuttable presumption that they relied on the integrity of the market price, which in turn reflected the defendant’s material misrepresentations. Id. at 247.
 
@@ -424,7 +427,7 @@ Transaction causation—also known as reliance—“provides the requisite causa
 
 ## TRANSFER OF VENUE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under 28 U.S.C. § 1404(a), "[f]or the convenience of parties and witnesses, in the interest of justice, a district court may transfer any civil action to any other district or division where it might have been brought." "Section 1404(a) is a codification of the doctrine of forum non conveniens for the subset of cases in which the transferee forum is another federal court." Atlantic Marine Construction Co. v. United States District Court, 571 U.S. 49, 60 (2013).
 
@@ -436,7 +439,7 @@ _See also FORUM NON CONVENIENS; VENUE; FORUM SELECTION CLAUSE._
 
 ## TRANSFER OF VENUE (STATUTE)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The authority of a federal district court to transfer a civil action to another district. Under 28 U.S.C. § 1404(a), "[f]or the convenience of parties and witnesses, in the interest of justice, a district court may transfer any civil action to any other district or division where it might have been brought or to any district or division to which all parties have consented." The statute codified and revised the common-law doctrine of forum non conveniens as applied to transfers between federal courts. The Supreme Court addressed the intersection of § 1404(a) and forum-selection clauses in Atlantic Marine Construction Co. v. United States District Court, 571 U.S. 49, 62–63 (2013), holding that "the appropriate way to enforce a forum-selection clause pointing to a particular federal district is through a motion to transfer under § 1404(a)." When a valid forum-selection clause governs, the analysis changes: "the plaintiff's choice of forum merits no weight" and "a court evaluating a defendant's § 1404(a) motion to transfer should not consider arguments about the parties' private interests" because those have been resolved by the clause. Id. at 63–64. Absent a forum-selection clause, courts weigh convenience factors including "the plaintiff's choice of forum, the convenience of the parties, the convenience of the witnesses, and the interest of justice."
 
@@ -448,7 +451,7 @@ _See also JUDICIAL PANEL ON MULTIDISTRICT LITIGATION; TRANSFEREE COURT; TRANSFER
 
 ## TRANSFER TO CURE WANT OF JURISDICTION
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under 28 U.S.C. § 1631, whenever a civil action is filed in or an appeal is noticed for a court that finds a want of jurisdiction, the court shall, if it is in the interest of justice, transfer the action or appeal to any other court in which it could have been brought at the time it was filed, and the action shall proceed as if originally filed in the transferee court.
 
@@ -460,7 +463,7 @@ _See also SUBJECT MATTER JURISDICTION; VENUE; TRANSFER OF VENUE._
 
 ## TRANSFEREE COURT
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The federal district court to which cases are transferred for coordinated or consolidated pretrial proceedings under 28 U.S.C. § 1407. The Judicial Panel on Multidistrict Litigation selects the transferee court based on the convenience of parties and witnesses and the promotion of just and efficient conduct of the actions. § 1407(a). The transferee judge has broad authority over pretrial matters, including discovery management, motion practice, and settlement facilitation. Under § 1407(a), "[e]ach action so transferred shall be remanded by the panel at or before the conclusion of such pretrial proceedings to the district from which it was transferred unless it shall have been previously terminated."
 
@@ -472,7 +475,7 @@ _See also JUDICIAL PANEL ON MULTIDISTRICT LITIGATION; CONSOLIDATION (STANDARD); 
 
 ## TRANSIENT JURISDICTION
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "Jurisdiction based on physical presence alone constitutes due process because it is one of the continuing traditions of our legal system that define the due process standard of 'traditional notions of fair play and substantial justice.'" Burnham v. Superior Court of Cal., 495 U.S. 604, 619 (1990) (Scalia, J., plurality opinion) (quoting International Shoe Co. v. Washington, 326 U.S. 310, 316 (1945)).
 
@@ -484,7 +487,7 @@ _See also PERSONAL JURISDICTION; MINIMUM CONTACTS; TAG JURISDICTION._
 
 ## TRAVEL ACT
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under 18 U.S.C. § 1952(a), “whoever travels in interstate or foreign commerce or uses the mail or any facility in interstate or foreign commerce, with intent to” (1) “distribute the proceeds of any unlawful activity,” (2) “commit any crime of violence to further any unlawful activity,” or (3) “otherwise promote, manage, establish, carry on, or facilitate the promotion, management, establishment, or carrying on, of any unlawful activity” is subject to criminal penalties. 18 U.S.C. § 1952(a). “Unlawful activity” includes “any business enterprise involving gambling, liquor on which the Federal excise tax has not been paid, narcotics or controlled substances . . . or prostitution offenses” as well as “extortion, bribery, or arson.” 18 U.S.C. § 1952(b).
 
@@ -494,7 +497,7 @@ _See also RICO (STATUTE); HOBBS ACT; RACKETEERING ACTIVITY._
 
 ## TREASON
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "The crime of treason consists of two elements: adherence to the enemy; and rendering him aid and comfort." Cramer v. United States, 325 U.S. 1, 29 (1945). "A citizen intellectually or emotionally may favor the enemy and harbor sympathies or convictions disloyal to this country's policy or interest, but so long as he commits no act of aid and comfort to the enemy, there is no treason. On the other hand, a citizen may take actions which do aid and comfort the enemy . . . but if there is no adherence to the enemy in this, if there is no intent to betray, there is no treason." Id.
 
@@ -506,7 +509,7 @@ _See also FELONY; PARDON._
 
 ## TREATY POWER
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "If the treaty is valid there can be no dispute about the validity of the statute under Article I, § 8, as a necessary and proper means to execute the powers of the Government." Missouri v. Holland, 252 U.S. 416, 432 (1920).
 
@@ -518,7 +521,7 @@ _See also SUPREMACY CLAUSE; PREEMPTION; FOREIGN AFFAIRS POWER._
 
 ## TREBLE DAMAGES
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "The treble-damages provision, which makes awards available only to injured parties, and measures the awards by a multiple of the injury actually proved, is designed primarily as a remedy." Brunswick Corp. v. Pueblo Bowl-O-Mat, Inc., 429 U.S. 477, 485–86 (1977). In the antitrust context, "plaintiffs must prove antitrust injury, which is to say injury of the type the antitrust laws were intended to prevent and that flows from that which makes defendants' acts unlawful." Id. at 489.
 
@@ -530,7 +533,7 @@ _See also COMPENSATORY DAMAGES; CONSEQUENTIAL DAMAGES; PUNITIVE DAMAGES._
 
 ## TRESPASS
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "By the laws of England, every invasion of private property, be it ever so minute, is a trespass. No man can set his foot upon my ground without my license, but he is liable to an action though the damage be nothing." Boyd v. United States, 116 U.S. 616, 627 (1886) (quoting Entick v. Carrington, 19 How. St. Tr. 1029, 1066 (C.P. 1765)).
 
@@ -542,7 +545,7 @@ _See also FOURTH AMENDMENT SEARCH; REGULATORY TAKING; ADVERSE POSSESSION._
 
 ## TRESPASS ON THE CASE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 At common law, "trespass claims covered direct injury and action on the case indirect injury." Owens v. Okure, 488 U.S. 235, 249 (1989). Trespass vi et armis required "force and an immediate injury," whereas in "trespass on the case at law," force "need not be implied or proved," and the action lay "for consequential damages to property." New Jersey Steam Navigation Co. v. Merchants' Bank, 47 U.S. (6 How.) 344, 390 (1848).
 
@@ -554,7 +557,7 @@ _See also TRESPASS; NEGLIGENCE; TROVER._
 
 ## TRIAL BY CONSENT
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under Federal Rule of Civil Procedure 39(c)(2), the court may, “with the parties’ consent, try any issue by a jury whose verdict has the same effect as if a jury trial had been a matter of right, unless the action is against the United States and a federal statute provides for a nonjury trial.” Fed. R. Civ. P. 39(c)(2).
 
@@ -564,7 +567,7 @@ _See also JURY TRIAL; ADVISORY JURY; WAIVER OF JURY TRIAL._
 
 ## TROVER
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Trover is a common-law action to recover damages for the wrongful conversion of personal property. "Where there has been an unlawful taking, either trespass or trover will lie; but if the party proceeds in trover, he waives the tort, except as it is evidence of a conversion, and can only have damages for the value of the property converted, and the use of it while in the defendant's possession." Vance v. W.A. Vandercook Co., 170 U.S. 468, 474–75 (1898).
 
@@ -576,7 +579,7 @@ _See also TRESPASS; DETINUE; REPLEVIN; CONVERSION._
 
 ## TRUE BILL
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A "true bill" is the indorsement by which a grand jury signifies its approval of a formal accusation of crime. Historically, "bills of indictment or formal accusations of crime were prepared and presented to the grand jury, who, after investigation, either approved or disapproved of the accusation, and indicated their action by the indorsement, 'a true bill' or 'ignoramus.'" Frisbie v. United States, 157 U.S. 160, 163 (1895).
 
@@ -588,7 +591,7 @@ _See also GRAND JURY; INDICTMENT; ARRAIGNMENT._
 
 ## TRUE THREATS
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "'True threats' encompass those statements where the speaker means to communicate a serious expression of an intent to commit an act of unlawful violence to a particular individual or group of individuals." Virginia v. Black, 538 U.S. 343, 359 (2003). "The speaker need not actually intend to carry out the threat. Rather, a prohibition on true threats 'protects individuals from the fear of violence' and 'from the disruption that fear engenders,' in addition to protecting people 'from the possibility that the threatened violence will occur.'" Id. at 359–60 (quoting R.A.V. v. City of St. Paul, 505 U.S. 377, 388 (1992)).
 
@@ -600,7 +603,7 @@ _See also FIGHTING WORDS; BRANDENBURG TEST (INCITEMENT); FREE SPEECH._
 
 ## TRUST
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "In its simplest form, a trust is created when one person (a 'settlor' or 'grantor') transfers property to a third party (a 'trustee') to administer for the benefit of another (a 'beneficiary')." North Carolina Department of Revenue v. Kimberley Rice Kaestner 1992 Family Trust, 588 U.S. 262, 265 (2019) (citing A. Hess, G. Bogert, & G. Bogert, Law of Trusts and Trustees § 1, at 8–10 (3d ed. 2007)). "As traditionally understood, the arrangement that results is not a 'distinct legal entity, but a fiduciary relationship between multiple people.'" Id. (quoting Americold Realty Trust v. ConAgra Foods, Inc., 577 U.S. 378, 383 (2016)).
 
@@ -612,7 +615,7 @@ _See also FIDUCIARY DUTY; CONSTRUCTIVE TRUST; SETTLOR; TRUSTEE._
 
 ## TWO-DISMISSAL RULE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under Federal Rule of Civil Procedure 41(a)(1)(B), a voluntary dismissal by notice is ordinarily without prejudice, “but if the plaintiff previously dismissed any federal- or state-court action based on or including the same claim, a notice of dismissal operates as an adjudication on the merits.” Fed. R. Civ. P. 41(a)(1)(B).
 
@@ -622,7 +625,7 @@ _See also VOLUNTARY DISMISSAL; DISMISSAL WITH PREJUDICE; RES JUDICATA._
 
 ## TYING ARRANGEMENT
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "A tying arrangement may be defined as an agreement by a party to sell one product but only on the condition that the buyer also purchases a different (or tied) product, or at least agrees that he will not purchase that product from any other supplier." Northern Pacific Railway Co. v. United States, 356 U.S. 1, 5–6 (1958). Such arrangements "are unreasonable in and of themselves whenever a party has sufficient economic power with respect to the tying product to appreciably restrain free competition in the market for the tied product and a 'not insubstantial' amount of interstate commerce is affected." Id. at 6.
 
@@ -634,7 +637,7 @@ _See also MONOPOLIZATION; RULE OF REASON; PREDATORY PRICING._
 
 ## TYPICALITY
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under Federal Rule of Civil Procedure 23(a)(3), a class action may be maintained only if “the claims or defenses of the representative parties are typical of the claims or defenses of the class.” Fed. R. Civ. P. 23(a)(3).
 
@@ -644,7 +647,7 @@ _See also CLASS ACTION; NUMEROSITY; COMMONALITY; ADEQUACY._
 
 ## TYPICALITY (CLASS ACTION)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Rule 23(a)(3) requires that “the claims or defenses of the representative parties are typical of the claims or defenses of the class.” Fed. R. Civ. P. 23(a)(3). “The commonality and typicality requirements of Rule 23(a) tend to merge. Both serve as guideposts for determining whether under the particular circumstances maintenance of a class action is economical and whether the named plaintiff’s claim and the class claims are so interrelated that the interests of the class members will be fairly and adequately protected in their absence.” General Telephone Co. of Southwest v. Falcon, 457 U.S. 147, 157 n.13 (1982).
 

@@ -2,11 +2,14 @@
 
 _51 entries. Updated 2026-05-07._
 
+
+> **⚠ Beta — entries on this page are not yet verified.** Every entry below was AI-extracted from a cited published opinion or primary statute and has **not** been confirmed by a human reader. The quotation, citation, and underlying source may all contain errors. **Do not cite an entry to a court without independently confirming the quoted language against the underlying authority.** See the [README](README.md) for the cite-checking workflow.
+
 ---
 
 ## NARROWLY TAILORED
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A law that fails to satisfy the requirements of neutrality and general applicability "must be justified by a compelling governmental interest and must be narrowly tailored to advance that interest." Church of the Lukumi Babalu Aye, Inc. v. City of Hialeah, 508 U.S. 520, 531–32 (1993). A law is not narrowly tailored where "[t]he proffered objectives are not pursued with respect to analogous [secular] conduct, and those interests could be achieved by narrower ordinances that burdened religion to a far lesser degree." Id. at 546.
 
@@ -16,7 +19,7 @@ _See also LEAST RESTRICTIVE MEANS; STRICT SCRUTINY; COMPELLING INTEREST._
 
 ## NATIONAL ENVIRONMENTAL POLICY ACT (NEPA)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "NEPA itself does not mandate particular results, but simply prescribes the necessary process" for federal agencies to take a "'hard look' at environmental consequences." Robertson v. Methow Valley Citizens Council, 490 U.S. 332, 350 (1989) (quoting Kleppe v. Sierra Club, 427 U.S. 390, 410 n.21 (1976)). "If the adverse environmental effects of the proposed action are adequately identified and evaluated, the agency is not constrained by NEPA from deciding that other values outweigh the environmental costs." Id. at 350. NEPA "merely prohibits uninformed—rather than unwise—agency action." Id. at 351.
 
@@ -28,7 +31,7 @@ _See also ARBITRARY AND CAPRICIOUS; FINAL AGENCY ACTION; ENVIRONMENTAL IMPACT ST
 
 ## NATURE OF A SANCTION (RULE 11)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The provision governing the type of sanction a court may impose for violations of Rule 11's certification requirements. Under Federal Rule of Civil Procedure 11(c)(4), "[a] sanction imposed under this rule must be limited to what suffices to deter repetition of the conduct or comparable conduct by others similarly situated. The sanction may include nonmonetary directives; an order to pay a penalty into court; or, if imposed on motion and warranted for effective deterrence, an order directing payment to the movant of part or all of the reasonable attorney's fees and other expenses directly resulting from the violation." Fed. R. Civ. P. 11(c)(4). The rule thus identifies deterrence—not compensation—as the primary purpose of Rule 11 sanctions. The 1993 amendments to Rule 11 fundamentally changed the sanctions framework. The prior version had been widely criticized for chilling zealous advocacy and for producing excessive satellite litigation. The current rule incorporates several moderating features: the safe-harbor provision of Rule 11(c)(2), which allows withdrawal of a challenged filing within 21 days of service; the limitation of monetary sanctions to deterrence rather than full compensation; and the prohibition on imposing monetary sanctions on represented parties for frivolous legal arguments.
 
@@ -38,7 +41,7 @@ _See also SAFE HARBOR (RULE 11); LIMITATIONS ON MONETARY SANCTIONS; LAW FIRM JOI
 
 ## NECESSARY AND PROPER
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The Necessary and Proper Clause of the Constitution empowers Congress "to make all Laws which shall be necessary and proper for carrying into Execution the foregoing Powers, and all other Powers vested by this Constitution in the Government of the United States, or in any Department or Officer thereof." U.S. Const. art. I, § 8, cl. 18.
 
@@ -48,7 +51,7 @@ _See also COMMERCE CLAUSE; SPENDING CLAUSE; ENUMERATED POWERS._
 
 ## NECESSARY PARTY
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under Federal Rule of Civil Procedure 19, a person "must be joined as a party if: (A) in that person's absence, the court cannot accord complete relief among existing parties; or (B) that person claims an interest relating to the subject of the action and is so situated that disposing of the action in the person's absence may: (i) as a practical matter impair or impede the person's ability to protect the interest; or (ii) leave an existing party subject to a substantial risk of incurring double, multiple, or otherwise inconsistent obligations because of the interest." Fed. R. Civ. P. 19(a)(1), quoted in Republic of Philippines v. Pimentel, 553 U.S. 851, 856 (2008).
 
@@ -60,7 +63,7 @@ _See also JOINDER; INTERPLEADER._
 
 ## NECESSITY
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "The defense of necessity, or choice of evils, traditionally covered the situation where physical forces beyond the actor's control rendered illegal conduct the lesser of two evils." United States v. Bailey, 444 U.S. 394, 410 (1980).
 
@@ -72,7 +75,7 @@ _See also DURESS._
 
 ## NEGATIVE COMMERCE CLAUSE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 See DORMANT COMMERCE CLAUSE.
 
@@ -80,7 +83,7 @@ See DORMANT COMMERCE CLAUSE.
 
 ## NEGATIVE INJUNCTION
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A negative injunction prohibits a party from performing a specified act. It is the most common form of injunctive relief. Cf. MANDATORY INJUNCTION; INJUNCTION.
 
@@ -88,7 +91,7 @@ A negative injunction prohibits a party from performing a specified act. It is t
 
 ## NEGLECT
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Neglect is the failure to exercise the care that a reasonably prudent person would exercise in like circumstances. In family law, neglect refers to the failure to provide necessary care, supervision, or support to a child. See also NEGLIGENCE; CHILD WELFARE.
 
@@ -96,7 +99,7 @@ Neglect is the failure to exercise the care that a reasonably prudent person wou
 
 ## Neglect to prevent civil rights conspiracy (§ 1986)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under 42 U.S.C. § 1986, every person who, having knowledge that any of the wrongs described in § 1985 are about to be committed, and having power to prevent or aid in preventing the same, neglects or refuses to do so, shall be liable to the party injured for all damages caused by such wrongful act which such person by reasonable diligence could have prevented. No action shall be sustained unless commenced within one year after the cause of action has accrued.
 
@@ -104,7 +107,7 @@ Under 42 U.S.C. § 1986, every person who, having knowledge that any of the wron
 
 ## NEGLIGENCE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “Negligence [is] the failure to do what reasonable and prudent persons would ordinarily have done under the circumstances of the situation, or doing what reasonable and prudent persons, under the existing circumstances, would not have done.” Grand Trunk Railway Co. v. Ives, 144 U.S. 408, 417 (1892).
 
@@ -114,7 +117,7 @@ _AI-verified ✓ — All quoted language verified against the cited primary sour
 
 ## NEGLIGENCE PER SE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The Supreme Court has not provided a clean standalone definition of "negligence per se" as a general common-law doctrine. In O'Donnell v. Elgin, Joliet & Eastern Railway Co., 338 U.S. 384, 390–91 (1949), the Court acknowledged that jurisdictions differ on whether violation of a statute constitutes negligence as a matter of law ("negligence per se") or merely evidence of negligence to be weighed by the jury. The Court noted that "[b]reach of certain statutes in various jurisdictions will be regarded as some evidence of negligence, to be weighed by the jury along with the facts." Id. at 390. The doctrine is primarily developed in state tort law, where the standard approach (reflected in Restatement (Third) of Torts § 14) treats unexcused violation of a statute as negligence per se when the statute is designed to protect against the type of accident and type of harm that occurred.
 
@@ -122,7 +125,7 @@ The Supreme Court has not provided a clean standalone definition of "negligence 
 
 ## NEGLIGENT HIRING
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 An employer may be held liable for negligent hiring if it knew or should have known that an employee posed an unreasonable risk of harm to others. The claim is based on the employer's independent negligence in the selection process, not on vicarious liability. See also RESPONDEAT SUPERIOR; NEGLIGENCE.
 
@@ -130,7 +133,7 @@ An employer may be held liable for negligent hiring if it knew or should have kn
 
 ## NEGLIGENT INFLICTION OF EMOTIONAL DISTRESS
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Recovery for negligent infliction of emotional distress is recognized in most jurisdictions, with substantial variation across states. Older common-law approaches required impact or physical manifestation of the distress. In Dillon v. Legg, 68 Cal. 2d 728 (1968), the California Supreme Court adopted a foreseeability test for bystander recovery, abandoning the impact rule and influencing modern doctrine in many jurisdictions. See also EMOTIONAL DISTRESS; ZONE OF DANGER.
 
@@ -138,7 +141,7 @@ Recovery for negligent infliction of emotional distress is recognized in most ju
 
 ## NEGOTIABLE INSTRUMENT
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A negotiable instrument under U.C.C. § 3-104(a) is an unconditional promise or order to pay a fixed amount of money, with or without interest, that is payable to bearer or to order, payable on demand or at a definite time, and (with limited exceptions) does not state any other undertaking by the person promising or ordering payment. U.C.C. § 3-104(a). See also CHECK; PROMISSORY NOTE; UNIFORM COMMERCIAL CODE.
 
@@ -146,7 +149,7 @@ A negotiable instrument under U.C.C. § 3-104(a) is an unconditional promise or 
 
 ## NEGOTIATION
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Negotiation is a voluntary bargaining process in which parties attempt to reach agreement on disputed matters. In commercial law, negotiation is "a transfer of possession . . . of an instrument by a person other than the issuer to a person who thereby becomes its holder." U.C.C. § 3-201(a). See also MEDIATION; SETTLEMENT.
 
@@ -154,7 +157,7 @@ Negotiation is a voluntary bargaining process in which parties attempt to reach 
 
 ## NEUTRALITY
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The principle of neutrality in international law requires that a non-belligerent state refrain from assisting any party to an armed conflict. In domestic law, the Establishment Clause requires governmental neutrality toward religion. See also INTERNATIONAL LAW; ESTABLISHMENT CLAUSE.
 
@@ -162,7 +165,7 @@ The principle of neutrality in international law requires that a non-belligerent
 
 ## NEW TRIAL
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 When an appellate court reverses a conviction on the ground that the verdict was "'against the weight of the evidence,'" the court "sits as a 'thirteenth juror' and disagrees with the jury's resolution of the conflicting testimony." Tibbs v. Florida, 457 U.S. 31, 42 (1982). "This difference of opinion no more signifies acquittal than does a disagreement among the jurors themselves." Id.
 
@@ -174,7 +177,7 @@ _See also HARMLESS ERROR; REMITTITUR; JUDGMENT AS A MATTER OF LAW._
 
 ## NEXT FRIEND
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “A ‘next friend’ does not himself become a party to the habeas corpus action in which he participates, but simply pursues the cause on behalf of the detained person, who remains the real party in interest.” Whitmore ex rel. Simmons v. Arkansas, 495 U.S. 149, 163 (1990) (citing Morgan v. Potter, 157 U.S. 195, 198 (1895)). “One necessary condition for ‘next friend’ standing in federal court is a showing by the proposed ‘next friend’ that the real party in interest is unable to litigate his own cause due to mental incapacity, lack of access to court, or other similar disability.” Id. at 165.
 
@@ -184,7 +187,7 @@ _AI-verified ✓ — All quoted language verified against the cited primary sour
 
 ## NISI PRIUS
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 At common law, a nisi prius court was the trial court of original jurisdiction, as distinguished from the appellate court sitting en banc at Westminster. "At common law, the trial judge sitting nisi prius recommended whether a judicial panel sitting en banc at Westminster should accept the jury's award. The en banc court then ruled on the motion for new trial and entered judgment." Gasperini v. Center for Humanities, Inc., 518 U.S. 415, 432 (1996).
 
@@ -196,7 +199,7 @@ _See also JURY TRIAL; SEVENTH AMENDMENT._
 
 ## NO CONTACT ORDER
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A no contact order prohibits a defendant from having any direct or indirect contact with a specified person. Such orders are commonly issued in domestic violence and criminal harassment cases. See also RESTRAINING ORDER; PROTECTIVE ORDER.
 
@@ -204,7 +207,7 @@ A no contact order prohibits a defendant from having any direct or indirect cont
 
 ## NO-IMPEACHMENT RULE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under Federal Rule of Evidence 606(b)(1), "[d]uring an inquiry into the validity of a verdict or indictment, a juror may not testify about any statement made or incident that occurred during the jury's deliberations; the effect of anything on that juror's or another juror's vote; or any juror's mental processes concerning the verdict or indictment." Fed. R. Evid. 606(b)(1). A juror may, however, testify about whether "(A) extraneous prejudicial information was improperly brought to the jury's attention; (B) an outside influence was improperly brought to bear on any juror; or (C) a mistake was made in entering the verdict on the verdict form." Fed. R. Evid. 606(b)(2).
 
@@ -214,7 +217,7 @@ _See also JUROR; JURY DELIBERATIONS; VERDICT._
 
 ## NOLLE PROSEQUI
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Nolle prosequi is the formal entry by which a prosecutor declares that he will not further prosecute a case. In federal practice, Federal Rule of Criminal Procedure 48(a) provides that "[t]he government may, with leave of court, dismiss an indictment, information, or complaint." Fed. R. Crim. P. 48(a). "The principal object of the 'leave of court' requirement is apparently to protect a defendant against prosecutorial harassment, e.g., charging, dismissing, and recharging, when the Government moves to dismiss an indictment over the defendant's objection." Rinaldi v. United States, 434 U.S. 22, 29 n.15 (1977) (per curiam).
 
@@ -226,7 +229,7 @@ _See also PROSECUTORIAL DISCRETION; SPEEDY TRIAL; DOUBLE JEOPARDY._
 
 ## NOLO CONTENDERE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A plea of nolo contendere is "a consent by the defendant that he may be punished as if he were guilty and a prayer for leniency." North Carolina v. Alford, 400 U.S. 25, 36 n.8 (1970). The plea operates as one "by which a defendant does not expressly admit his guilt, but nonetheless waives his right to a trial and authorizes the court for purposes of the case to treat him as if he were guilty." Id. at 35 (citing Hudson v. United States, 272 U.S. 451 (1926)).
 
@@ -238,7 +241,7 @@ _See also GUILTY PLEA; PLEA BARGAIN._
 
 ## NOMINAL DAMAGES
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "Common-law courts traditionally have vindicated deprivations of certain 'absolute' rights that are not shown to have caused actual injury through the award of a nominal sum of money." Carey v. Piphus, 435 U.S. 247, 266 (1978). "In the absence of proof of actual injury, the [plaintiffs] are entitled to recover only nominal damages not to exceed one dollar." Id. at 266–67.
 
@@ -250,7 +253,7 @@ _See also PUNITIVE DAMAGES; COMPENSATORY DAMAGES._
 
 ## NONDELEGATION
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 "The Constitution provides that '[a]ll legislative Powers herein granted shall be vested in a Congress of the United States.' U.S. Const., Art. I, § 1. From this language the Court has derived the nondelegation doctrine: that Congress may not constitutionally delegate its legislative power to another branch of Government." Touby v. United States, 500 U.S. 160, 165 (1991).
 
@@ -262,7 +265,7 @@ The Court has only twice struck down statutes as violating the nondelegation doc
 
 ## NONDISCHARGEABLE DEBT
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under the Bankruptcy Code, a discharge does not discharge an individual debtor from certain enumerated debts, including debts “for money, property, services, or an extension, renewal, or refinancing of credit, to the extent obtained by . . . false pretenses, a false representation, or actual fraud, other than a statement respecting the debtor’s or an insider’s financial condition.” 11 U.S.C. § 523(a)(2)(A).
 
@@ -272,7 +275,7 @@ _See also DISCHARGE; BANKRUPTCY; FRAUD._
 
 ## NONDISCHARGEABLE DEBT (FRAUD)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under 11 U.S.C. § 523(a)(2)(A), a discharge does not discharge a debtor from any debt “for money, property, services, or an extension, renewal, or refinancing of credit, to the extent obtained by . . . false pretenses, a false representation, or actual fraud, other than a statement respecting the debtor’s or an insider’s financial condition.” 11 U.S.C. § 523(a)(2)(A). A debt for “fraud or defalcation while acting in a fiduciary capacity, embezzlement, or larceny” is likewise nondischargeable. 11 U.S.C. § 523(a)(4).
 
@@ -282,7 +285,7 @@ _See also NONDISCHARGEABLE DEBT; BANKRUPTCY; FRAUD._
 
 ## NONDISPOSITIVE MATTERS (MAGISTRATE JUDGE)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under Fed. R. Crim. P. 59(a), a district judge may refer to a magistrate judge for determination any matter that does not dispose of a charge or defense. A party may serve and file objections to the order within 14 days. The district judge must consider timely objections and modify or set aside any part of the order that is contrary to law or clearly erroneous. Failure to object waives the right to review.
 
@@ -290,7 +293,7 @@ Under Fed. R. Crim. P. 59(a), a district judge may refer to a magistrate judge f
 
 ## NONFEASANCE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Nonfeasance is the failure to act or the omission of a duty one is obligated to perform, as distinguished from misfeasance (the improper performance of a lawful act) and malfeasance (the commission of an unlawful act). "Our legal system generally does not impose liability for mere omissions, inactions, or nonfeasance; although inaction can be culpable in the face of some independent duty to act, the law does not impose a generalized duty to rescue." Twitter, Inc. v. Taamneh, 598 U.S. 471, 500 (2023) (citing 1 W. LaFave, Substantive Criminal Law § 6.1 (3d ed. 2018); W. Keeton, D. Dobbs, R. Keeton, & D. Owen, Prosser and Keeton on Law of Torts 373–75 (5th ed. 1984)).
 
@@ -302,7 +305,7 @@ _See also DUTY OF CARE; NEGLIGENCE; PROXIMATE CAUSE._
 
 ## NONFRIVOLOUS ARGUMENT
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The certification standard for legal contentions under Rule 11. Under Fed. R. Civ. P. 11(b)(2), by presenting a pleading, motion, or other paper to the court, an attorney certifies that "the claims, defenses, and other legal contentions are warranted by existing law or by a nonfrivolous argument for extending, modifying, or reversing existing law or for establishing new law." This standard sets the floor for sanctionable conduct: an argument need not be correct or even likely to prevail, but it must be based on a reasonable reading of existing legal principles or a good-faith argument for their development. The rule codifies the principle that lawyers may advocate for changes in the law without risk of sanctions, provided their positions have a reasonable basis. Under Rule 11(b)(3), factual contentions must have "evidentiary support or, if specifically so identified, will likely have evidentiary support after a reasonable opportunity for further investigation or discovery."
 
@@ -314,7 +317,7 @@ _See also SAFE HARBOR (RULE 11); LIMITATIONS ON MONETARY SANCTIONS; NATURE OF A 
 
 ## NONJOINDER DISMISSAL FACTORS
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under Fed. R. Civ. P. 19(b), when a required party cannot be joined, the court must determine whether the action should proceed or be dismissed, considering: the extent of prejudice from proceeding without the absent person, whether relief can be shaped to lessen prejudice, whether a judgment in the person’s absence would be adequate, and whether the plaintiff would have an adequate remedy if the action were dismissed for nonjoinder.
 
@@ -322,7 +325,7 @@ Under Fed. R. Civ. P. 19(b), when a required party cannot be joined, the court m
 
 ## NONSUIT
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “A nonsuit at common law was a dismissal of the plaintiff’s action without an adjudication, other than the imposition of costs, and constituted no bar to another action for the same cause.” Slocum v. New York Life Insurance Co., 228 U.S. 364, 395 (1913). “Originally granted where the plaintiff made default when his presence was required, or otherwise failed to proceed in due course, it came to be applied on the trial when, although actually present, he chose, in view of the state of his evidence, not to risk an adverse verdict.” Id.
 
@@ -332,7 +335,7 @@ _AI-verified ✓ — All quoted language verified against the cited primary sour
 
 ## NOSCITUR A SOCIIS
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The canon of noscitur a sociis “counsels that a word is given more precise content by the neighboring words with which it is associated.” United States v. Williams, 553 U.S. 285, 294 (2008) (citing Jarecki v. G.D. Searle & Co., 367 U.S. 303, 307 (1961)).
 
@@ -342,7 +345,7 @@ The canon of noscitur a sociis “counsels that a word is given more precise con
 
 ## NOTICE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “An elementary and fundamental requirement of due process in any proceeding which is to be accorded finality is notice reasonably calculated, under all the circumstances, to apprise interested parties of the pendency of the action and afford them an opportunity to present their objections.” Mullane v. Central Hanover Bank & Trust Co., 339 U.S. 306, 314 (1950).
 
@@ -352,7 +355,7 @@ _See also DUE PROCESS; SERVICE OF PROCESS._
 
 ## NOTICE (DUE PROCESS)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 “An elementary and fundamental requirement of due process in any proceeding which is to be accorded finality is notice reasonably calculated, under all the circumstances, to apprise interested parties of the pendency of the action and afford them an opportunity to present their objections.” Mullane v. Central Hanover Bank & Trust Co., 339 U.S. 306, 314 (1950).
 
@@ -364,7 +367,7 @@ _AI-verified ✓ — All quoted language verified against the cited primary sour
 
 ## NOTICE AND COMMENT
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under the Administrative Procedure Act, "[g]eneral notice of proposed rule making shall be published in the Federal Register" and "[a]fter notice required by this section, the agency shall give interested persons an opportunity to participate in the rule making through submission of written data, views, or arguments with or without opportunity for oral presentation." 5 U.S.C. § 553(b)-(c).
 
@@ -374,7 +377,7 @@ _See also RULEMAKING; ADMINISTRATIVE PROCEDURE ACT; AGENCY ACTION._
 
 ## NOTICE-AND-COMMENT RULEMAKING
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under 5 U.S.C. § 553, “[g]eneral notice of proposed rule making shall be published in the Federal Register.” 5 U.S.C. § 553(b). “After notice required by this section, the agency shall give interested persons an opportunity to participate in the rule making through submission of written data, views, or arguments with or without opportunity for oral presentation. After consideration of the relevant matter presented, the agency shall incorporate in the rules adopted a concise general statement of their basis and purpose.” 5 U.S.C. § 553(c).
 
@@ -384,7 +387,7 @@ _See also RULEMAKING; AGENCY ACTION; ARBITRARY AND CAPRICIOUS._
 
 ## NOTICE OF APPEAL
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The notice of appeal in a civil case generally must be filed within 30 days after entry of the judgment or order appealed from. Fed. R. App. P. 4(a)(1)(A). The timely filing of a notice of appeal is a jurisdictional prerequisite to appellate review. See also APPEAL; APPELLATE JURISDICTION.
 
@@ -392,7 +395,7 @@ The notice of appeal in a civil case generally must be filed within 30 days afte
 
 ## NOTICE OF CLAIM
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A notice of claim is a formal notification, required by statute, that must be served on a governmental entity before a tort suit may be filed against it. Failure to timely file a notice of claim may bar the action. See also TORT CLAIMS ACT; GOVERNMENTAL IMMUNITY.
 
@@ -400,7 +403,7 @@ A notice of claim is a formal notification, required by statute, that must be se
 
 ## NOTICE OF REMOVAL
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under 28 U.S.C. § 1446(a), “a defendant or defendants desiring to remove any civil action from a State court shall file in the district court of the United States for the district and division within which such action is pending a notice of removal signed pursuant to Rule 11 of the Federal Rules of Civil Procedure and containing a short and plain statement of the grounds for removal.” 28 U.S.C. § 1446(a). The notice must be filed “within 30 days after the receipt by the defendant, through service or otherwise, of a copy of the initial pleading setting forth the claim for relief.” 28 U.S.C. § 1446(b)(1).
 
@@ -410,7 +413,7 @@ _See also REMOVAL; REMAND; DIVERSITY JURISDICTION._
 
 ## NOTICE PLEADING
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under the regime established by Conley v. Gibson, 355 U.S. 41 (1957), a complaint survived a motion to dismiss unless “it appear[ed] beyond doubt that the plaintiff can prove no set of facts in support of his claim which would entitle him to relief.” Id. at 45–46. In Bell Atlantic Corp. v. Twombly, 550 U.S. 544, 563 (2007), the Court “retired” that “no set of facts” formulation and replaced it with a plausibility standard, holding that a complaint must contain “enough facts to state a claim to relief that is plausible on its face.” Id. at 570.
 
@@ -420,7 +423,7 @@ Under the regime established by Conley v. Gibson, 355 U.S. 41 (1957), a complain
 
 ## NOVATION
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A novation is the substitution of a new obligation for an existing one, thereby extinguishing the original debt. “A novation takes place in three ways: 1st. When a debtor contracts a new debt to his creditor, which new debt is substituted to the old one, which is extinguished. 2d. When a new debtor is substituted to the old one, who is discharged by the creditor. 3d. When, by the effect of a new engagement, a new creditor is substituted to the old, with regard to whom the debtor is discharged.” Union Bank of Louisiana v. Stafford, 53 U.S. (12 How.) 327, 338 (1852) (quoting Louisiana Code art. 2185).
 
@@ -430,7 +433,7 @@ A novation is the substitution of a new obligation for an existing one, thereby 
 
 ## NOVELTY (PATENT)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under 35 U.S.C. § 102(a)(1), “a person shall be entitled to a patent unless . . . the claimed invention was patented, described in a printed publication, or in public use, on sale, or otherwise available to the public before the effective filing date of the claimed invention.” 35 U.S.C. § 102(a)(1). A disclosure made within one year before the effective filing date is not prior art if “the disclosure was made by the inventor or joint inventor or by another who obtained the subject matter disclosed directly or indirectly from the inventor or a joint inventor.” 35 U.S.C. § 102(b)(1)(A).
 
@@ -440,7 +443,7 @@ _See also OBVIOUSNESS; PATENTABLE SUBJECT MATTER; PRIOR ART._
 
 ## NUISANCE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 The law of nuisance encompasses both private and public nuisance. A law that “prohibits all economically beneficial use of land” constitutes a categorical taking under the Fifth Amendment unless the prohibited use was already barred by “background principles of the State’s law of property and nuisance.” Lucas v. South Carolina Coastal Council, 505 U.S. 1003, 1029 (1992). Under this framework, a regulation “must . . . do no more than duplicate the result that could have been achieved in the courts—by adjacent landowners (or other uniquely affected persons) under the State’s law of private nuisance, or by the State under its complementary power to abate nuisances that affect the public generally.” Id. at 1029.
 
@@ -450,7 +453,7 @@ The law of nuisance encompasses both private and public nuisance. A law that “
 
 ## NUISANCE PER SE
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A nuisance per se is an activity or condition that constitutes a nuisance at all times and under all circumstances, regardless of location or manner of operation. In contrast, whether a particular thing constitutes a nuisance in fact “is to be determined, not by an abstract consideration of the building or of the thing considered apart, but by considering it in connection with the circumstances and the locality.” Village of Euclid v. Ambler Realty Co., 272 U.S. 365, 388 (1926). “A nuisance may be merely a right thing in the wrong place,—like a pig in the parlor instead of the barnyard.” Id.
 
@@ -460,7 +463,7 @@ A nuisance per se is an activity or condition that constitutes a nuisance at all
 
 ## NULL AND VOID
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A contract or act that is null and void is one that has no legal force or effect from its inception. A void contract is distinguishable from a voidable contract, which is valid until avoided by the aggrieved party. See also VOID; VOIDABLE.
 
@@ -468,7 +471,7 @@ A contract or act that is null and void is one that has no legal force or effect
 
 ## NUMEROSITY
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Under Federal Rule of Civil Procedure 23(a)(1), a class action may be maintained only if “the class is so numerous that joinder of all members is impracticable.” Fed. R. Civ. P. 23(a)(1).
 
@@ -478,7 +481,7 @@ _See also CLASS ACTION; COMMONALITY; TYPICALITY; ADEQUACY._
 
 ## NUMEROSITY (CLASS ACTION)
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 Rule 23(a)(1) requires that the class be “so numerous that joinder of all members is impracticable.” Fed. R. Civ. P. 23(a)(1). The requirement does not demand that joinder be impossible—only impracticable. See Amchem Products, Inc. v. Windsor, 521 U.S. 591, 613 (1997) (describing the requirement as “a ‘class [so large] that joinder of all members is impracticable’”).
 
@@ -488,7 +491,7 @@ Rule 23(a)(1) requires that the class be “so numerous that joinder of all memb
 
 ## NUNC PRO TUNC
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A nunc pro tunc order is an order entered retrospectively, as of a date earlier than when it was actually rendered. The power applies “where the delay in rendering a judgment or a decree arises from the act of the court”—that is, “where the delay has been caused either for its convenience, or by the multiplicity or press of business, either the intricacy of the questions involved, or of any other cause not attributable to the laches of the parties.” Mitchell v. Overman, 103 U.S. 62, 65 (1881). In such cases, “upon the maxim actus curiae neminem gravabit . . . it is the duty of the court to see that the parties shall not suffer by the delay.” Id.
 
@@ -498,7 +501,7 @@ A nunc pro tunc order is an order entered retrospectively, as of a date earlier 
 
 ## NUNCUPATIVE WILL
 
-_AI-verified ✓ — All quoted language verified against the cited primary source._
+_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
 A nuncupative will is an oral testament “which means a declaration openly made before seven witnesses, by which the testator makes known by words or in writing who the persons are whom he institutes as his heirs.” Adams v. Norris, 64 U.S. (23 How.) 353, 361 (1860) (quoting testamentum nuncupativum under the civil law).
 
