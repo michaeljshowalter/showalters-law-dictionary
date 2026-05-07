@@ -84,7 +84,7 @@ Always confirm the underlying authority before relying on a pending entry in a c
 
 This dictionary was assembled with the help of:
 
-- **[DingDuff](https://dingduff.com)** — for opinion search and retrieval. The AI extraction pipeline relied on DingDuff's tooling to surface definitional passages from federal and state court opinions and to retrieve the verbatim text of those opinions. Without it, building this corpus would not have been feasible at scale.
+- **[DingDuff](https://dingduff.com)** — for opinion search and retrieval.
 - **[CourtListener](https://www.courtlistener.com/)** (Free Law Project) — for the public corpus of court opinions that underlies much of the source material.
 - **[Claude](https://www.anthropic.com/claude)** (Anthropic) — for AI-assisted extraction of definitional language from court opinions and primary statutes.
 
