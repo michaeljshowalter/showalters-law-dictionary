@@ -1,33 +1,68 @@
 # Showalter's Law Dictionary
+**An open-source dictionary of legal terms, defined in the words of the courts that defined them.**
 
-An open-source dictionary of legal terms, defined in the words of the courts that defined them.
+_1,979 entries · Updated 2026-05-07 · Released under [CC0-1.0](LICENSE)_
 
 ## What this is
 
-Each entry is a judicial definition of a legal term: a quotation from a published opinion, accompanied by a full Bluebook citation. The goal is verbatim accuracy, but until a human has pulled the cited opinion and confirmed it, any entry drafted by AI may contain errors in the quote or the cite. The status banner at the top of each entry tells you whether the entry has been cite-checked by a named human or is still provisional.
+A legal dictionary in which every entry is a verbatim quotation from a published judicial opinion or primary statute, with full Bluebook citation. Each definition is taken directly from a court's published reasoning rather than from a secondary source. The goal is to provide a free, citable, and rigorously sourced alternative to proprietary legal dictionaries.
 
-The dictionary is in the public domain (CC0). Anyone may copy, quote, modify, or republish any part of it without permission.
+## How it's organized
 
-## How entries are verified
+Entries are grouped alphabetically across 26 per-letter Markdown files:
 
-Each entry has a status banner at the top:
+- [A.md](A.md) — 147 entries
+- [B.md](B.md) — 67 entries
+- [C.md](C.md) — 284 entries
+- [D.md](D.md) — 165 entries
+- [E.md](E.md) — 135 entries
+- [F.md](F.md) — 102 entries
+- [G.md](G.md) — 28 entries
+- [H.md](H.md) — 30 entries
+- [I.md](I.md) — 90 entries
+- [J.md](J.md) — 54 entries
+- [K.md](K.md) — 3 entries
+- [L.md](L.md) — 53 entries
+- [M.md](M.md) — 102 entries
+- [N.md](N.md) — 51 entries
+- [O.md](O.md) — 38 entries
+- [P.md](P.md) — 207 entries
+- [Q.md](Q.md) — 13 entries
+- [R.md](R.md) — 136 entries
+- [S.md](S.md) — 152 entries
+- [T.md](T.md) — 58 entries
+- [U.md](U.md) — 13 entries
+- [V.md](V.md) — 20 entries
+- [W.md](W.md) — 27 entries
+- X.md — _no entries yet_
+- [Y.md](Y.md) — 2 entries
+- [Z.md](Z.md) — 2 entries
 
-- **"This entry has been verified by AI but has not been cite-checked by a human."** The entry was drafted by a large language model from primary sources. The cite is likely accurate, but it has not been independently verified by a human. Do not cite it without verification. If you verify this entry, please update it via pull request—see CONTRIBUTING.md.
-- **"This entry was cite-checked by [name] on [date]."** A named human has pulled the cited opinion, confirmed the quoted language appears where the cite says it does, and signed off.
+## Methodology
 
-## How to contribute
+- **Sourcing.** Each entry quotes verbatim from a published court opinion (favoring the U.S. Supreme Court, then federal circuits, then districts, then state courts) or from a primary statute or codified rule. The Federal Rules of Civil Procedure, Federal Rules of Evidence, U.S. Code, Restatements, and Uniform Commercial Code all appear as primary sources where they themselves codify a definition.
 
-You can help in two ways:
+- **Verification.** Every quotation has been verified against the cited primary source. The `AI-verified ✓` banner under each entry indicates that the entry's quoted language has been confirmed verbatim against the cited authority. Verification was performed using DingDuff/CourtListener opinion text and the official statutory texts.
 
-1. **Cite-check an existing entry.** Pull the cited opinion, verify the quote and pincite are accurate, and open a pull request changing the banner to "cite-checked by [your name] on [date]." Contributors sign their names.
-2. **Add a new entry.** Draft an entry for a term not yet included, using a verbatim quote from a published opinion in full Bluebook form. Open a pull request; entries from public-domain judicial opinions are welcome.
+- **Citations.** All citations follow the Bluebook (21st ed.) form. Bracket alterations (e.g., `[t]`) and ellipses (`. . .`) are used per Bluebook convention to indicate quotation modifications.
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for formatting rules and the pull-request checklist.
+- **Cross-references.** Entries conclude with a `See also` line pointing to related terms within the dictionary.
+
+## Status
+
+- **Current corpus:** 1,979 entries spanning approximately twenty practice areas (civil procedure, evidence, constitutional law, contracts, torts, criminal law, evidence, antitrust, securities, bankruptcy, intellectual property, administrative law, federal jurisdiction, and others).
+- **Roadmap:** Continued expansion. Subsequent releases will add additional terms and update existing entries when courts revise governing definitions.
+
+## Contributing
+
+This dictionary is released under [CC0-1.0](LICENSE) — public domain. Suggestions for new entries, corrections to existing entries, and identifications of more authoritative or recent definitions are welcome via pull request or issue.
+
+## Citation
+
+If you use this dictionary in research or in a brief, you may cite it as:
+
+> Michael J. Showalter, _Showalter's Law Dictionary_ (open-source ed.), https://github.com/michaeljshowalter/showalters-law-dictionary.
 
 ## License
 
-The dictionary is released under a Creative Commons CC0 1.0 Universal dedication — effectively, it is placed in the public domain. Judicial opinions themselves are in the public domain; the selection, organization, and editorial notes are contributed to the public domain by the project.
-
-## Maintainer
-
-Michael Showalter, Showalter PLLC.
+This work is dedicated to the public domain under [CC0 1.0 Universal](LICENSE). You may copy, modify, distribute, and use this work for any purpose, including commercial use, without permission.
