@@ -3,7 +3,7 @@
 
 _1,979 entries · Updated 2026-05-07 · Released under [CC0-1.0](LICENSE)_
 
-> **Beta — entries are not yet verified.** Every entry in this initial release was extracted by an AI system from a cited published opinion or primary statute. AI extraction is fallible: a quotation may misattribute language, omit material context, or paraphrase what the source actually says. **Until an entry has been confirmed by a human reader against the cited authority, it should be treated as a lead, not as a verified quotation.** Do not cite an entry to a court without independently confirming the quoted language against the underlying source. See [Submitting cite-checks and corrections](#submitting-cite-checks-and-corrections) below.
+> **⚠ Entries are AI-generated and not yet cite-checked.** Every entry in this release was extracted by an AI system from a cited published opinion or primary statute. AI extraction is fallible: a quotation may misattribute language, omit material context, or paraphrase what the source actually says. **Until an entry has been cite-checked by a human reader against the cited authority, it should be treated as a lead, not as a verified quotation.** Do not cite an entry to a court without independently confirming the quoted language against the underlying source. Cite-checking is crowdsourced; see [Submitting cite-checks and corrections](#submitting-cite-checks-and-corrections) below.
 
 ## What this is
 
@@ -67,9 +67,9 @@ The form lets you submit any of the following:
 
 Type whatever you like in the main text box — the quotation, the citation, the source you confirmed it against, your notes, and any other context. The maintainer will review the submission, apply the change to the dictionary, and credit you in the entry's banner if you would like to be credited. See [CONTRIBUTING.md](CONTRIBUTING.md) for the full details on what a cite-check requires and the conventions used in the entry banners.
 
-## Status and roadmap
+## Coverage and roadmap
 
-- **Current corpus.** 1,979 entries spanning approximately twenty practice areas (civil procedure, evidence, constitutional law, contracts, torts, criminal law, antitrust, securities, bankruptcy, intellectual property, administrative law, federal jurisdiction, and others). All entries are in pending status.
+- **Coverage.** 1,979 entries spanning approximately twenty practice areas (civil procedure, evidence, constitutional law, contracts, torts, criminal law, antitrust, securities, bankruptcy, intellectual property, administrative law, federal jurisdiction, and others). Every entry is awaiting human cite-check.
 - **Roadmap.** Crowdsourced cite-checking; continued expansion of the corpus; periodic refreshes when courts revise governing definitions.
 
 ## Citation
