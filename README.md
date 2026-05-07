@@ -76,7 +76,7 @@ Type whatever you like in the main text box — the quotation, the citation, the
 
 If you use this dictionary in research or in a brief, you may cite it as:
 
-> Michael J. Showalter, _Showalter's Law Dictionary_ (open-source ed.), https://github.com/michaeljshowalter/showalters-law-dictionary.
+> Michael J. Showalter, _Showalter's Law Dictionary_ (open-source ed.), showalterslawdictionary.com.
 
 Always confirm the underlying authority before relying on a pending entry in a court filing.
 
