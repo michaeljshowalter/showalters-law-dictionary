@@ -80,6 +80,14 @@ If you use this dictionary in research or in a brief, you may cite it as:
 
 Always confirm the underlying authority before relying on a pending entry in a court filing.
 
+## Acknowledgments
+
+This dictionary was assembled with the help of:
+
+- **[DingDuff](https://dingduff.com)** — for opinion search and retrieval. The AI extraction pipeline relied on DingDuff's tooling to surface definitional passages from federal and state court opinions and to retrieve the verbatim text of those opinions. Without it, building this corpus would not have been feasible at scale.
+- **[CourtListener](https://www.courtlistener.com/)** (Free Law Project) — for the public corpus of court opinions that underlies much of the source material.
+- **[Claude](https://www.anthropic.com/claude)** (Anthropic) — for AI-assisted extraction of definitional language from court opinions and primary statutes.
+
 ## License
 
 This work is dedicated to the public domain under [CC0 1.0 Universal](LICENSE). You may copy, modify, distribute, and use this work for any purpose, including commercial use, without permission.
