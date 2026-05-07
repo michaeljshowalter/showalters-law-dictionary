@@ -3,7 +3,7 @@
 
 _1,979 entries · Updated 2026-05-07 · Released under [CC0-1.0](LICENSE)_
 
-> **Beta — entries are not yet verified.** Every entry in this initial release was extracted by an AI system from a cited published opinion or primary statute. AI extraction is fallible: a quotation may misattribute language, omit material context, or paraphrase what the source actually says. **Until an entry has been cite-checked by a human reader against the cited authority, it should be treated as a lead, not as a verified quotation.** Do not cite an entry to a court without independently confirming the quoted language against the underlying source. Cite-checks are crowdsourced; see [Contributing](#contributing).
+> **Beta — entries are not yet verified.** Every entry in this initial release was extracted by an AI system from a cited published opinion or primary statute. AI extraction is fallible: a quotation may misattribute language, omit material context, or paraphrase what the source actually says. **Until an entry has been confirmed by a human reader against the cited authority, it should be treated as a lead, not as a verified quotation.** Do not cite an entry to a court without independently confirming the quoted language against the underlying source. See [Submitting cite-checks and corrections](#submitting-cite-checks-and-corrections) below.
 
 ## What this is
 
@@ -44,7 +44,7 @@ Entries are grouped alphabetically across 26 per-letter Markdown files:
 
 - **Sourcing.** Each entry is drawn from a published court opinion (favoring the U.S. Supreme Court, then federal circuits, then districts, then state courts) or from a primary statute or codified rule. The Federal Rules of Civil Procedure, Federal Rules of Evidence, U.S. Code, Restatements, and Uniform Commercial Code all appear as primary sources where they themselves codify a definition.
 
-- **Extraction.** AI tooling (DingDuff/CourtListener for opinions, official codifications for statutes and rules) was used to locate definitional passages and pull the quoted language. AI was also used in the initial verification pass against the underlying text. AI extraction and AI self-verification are not substitutes for a human cite-check.
+- **Extraction.** AI tooling was used to locate definitional passages and pull the quoted language. AI was also used in the initial check against the underlying text. AI extraction and AI self-checking are not substitutes for human cite-checking.
 
 - **Status by entry.** Each entry carries a status banner immediately under its headword indicating whether it has been cite-checked by a human reader, and if so, by whom. In this initial release, every entry is in the **pending** status.
 
@@ -52,20 +52,20 @@ Entries are grouped alphabetically across 26 per-letter Markdown files:
 
 - **Cross-references.** Entries conclude with a `See also` line pointing to related terms within the dictionary.
 
-## How to cite-check an entry
+## Submitting cite-checks and corrections
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the full cite-check workflow, banner templates, and PR conventions. In short: pull the cited source, confirm the quoted language and citation, and replace the pending banner with `_Cite-checked ✓ by [name or handle], [YYYY-MM-DD]._`
+Contributing does **not** require any familiarity with Git, GitHub, or programming. Just fill out the submission form. No account creation is required.
 
-## Contributing
+> **[➡ Submission form](https://docs.google.com/forms/d/e/1FAIpQLSfpILOlLK9PvfRz8__q3v4Oe4dLmTzYCXqvmCD-1DdPzcd9ew/viewform)**
 
-This dictionary is released under [CC0-1.0](LICENSE) — public domain. Contributions are welcome:
+The form lets you submit any of the following:
 
-- **Cite-checks** of pending entries (the highest-value contribution at this stage).
-- **Corrections** to existing entries — quotation, citation, or cross-reference errors.
-- **New entries** for terms not yet covered, in the same format as existing entries.
-- **More authoritative substitutions** — for example, replacing a circuit-court definition with a Supreme Court definition where one exists.
+- **Cite-check of an existing entry** — confirm an entry's quotation and citation, or flag a problem with it.
+- **Correction to an existing entry** — report a typo, wrong reporter volume, stale cross-reference, or similar.
+- **New entry** — propose a term that isn't yet in the dictionary.
+- **More authoritative source for an existing entry** — propose replacing a current entry's source with a higher-court or more on-point one.
 
-Please submit contributions via pull request or issue against the `main` branch.
+Type whatever you like in the main text box — the quotation, the citation, the source you confirmed it against, your notes, and any other context. The maintainer will review the submission, apply the change to the dictionary, and credit you in the entry's banner if you would like to be credited. See [CONTRIBUTING.md](CONTRIBUTING.md) for the full details on what a cite-check requires and the conventions used in the entry banners.
 
 ## Status and roadmap
 

@@ -1,26 +1,40 @@
 # Contributing
 
-Thank you for considering a contribution to Showalter's Law Dictionary. This document covers the four kinds of contributions the project currently needs:
+Thank you for considering a contribution. **You do not need any technical knowledge to contribute** — no Git, no GitHub account configuration beyond a free login, no code. You fill out a form on the project's website and click submit. The maintainer applies the change to the dictionary.
 
-1. **Cite-checks** of pending entries (highest priority).
-2. **Corrections** to existing entries.
-3. **New entries** for terms not yet covered.
-4. **More authoritative substitutions** — replacing a lower-court definition with a higher-court one when one exists.
+This document explains the four kinds of contributions, what each one requires you to do, and how credit and banners work.
 
 All contributions are made under the project's [CC0-1.0](LICENSE) dedication, which means you agree that your contribution is dedicated to the public domain.
 
 ---
 
-## Pull request workflow
+## How to submit a contribution
 
-If you have not used GitHub before:
+1. Go to the project's submission form:
 
-1. Click **Fork** at the top right of the repository page. This creates your own copy.
-2. Edit the file(s) directly in GitHub's web interface (click the pencil icon on a file) or clone your fork locally with Git.
-3. When done, click **Pull request** to propose your changes back to this repository.
-4. The maintainer will review, comment if needed, and merge.
+   **https://docs.google.com/forms/d/e/1FAIpQLSfpILOlLK9PvfRz8__q3v4Oe4dLmTzYCXqvmCD-1DdPzcd9ew/viewform**
 
-You can also open an **issue** instead of a pull request if you want to flag a problem without fixing it yourself.
+2. The first question asks what kind of submission this is. Pick one:
+
+   - **Cite-check of an existing entry** — confirm or flag an existing entry.
+   - **Correction to an existing entry** — report an error.
+   - **New entry to add** — propose a term not yet covered.
+   - **More authoritative source for an existing entry** — propose replacing a lower-authority source with a higher one.
+   - **Other** — anything else.
+
+3. Enter the entry's headword (if applicable).
+
+4. In the main text box, type whatever you need to convey: the quotation as it should appear, the Bluebook citation, the source you confirmed it against (e.g., Westlaw, CourtListener), and any notes or context. Don't worry about the format — just include the information.
+
+5. (Optional) Tell us how you would like to be credited if your submission is accepted: your full name, a handle, "Anonymous," or leave blank to skip.
+
+6. Check the box agreeing to dedicate your contribution to the public domain under CC0-1.0.
+
+7. Click **Submit**.
+
+That is the entire workflow. No GitHub account, no Git knowledge, no markdown. The maintainer will read the submission, apply the change to the dictionary, and reply to confirm.
+
+If you would prefer not to use the form, you may instead email submissions to the maintainer; see the bottom of this document.
 
 ---
 
@@ -48,119 +62,67 @@ A cite-check means a human reader has independently confirmed the entry against 
 - For statutes: title, code, section, and (if applicable) year.
 - For rules: rule number, with current edition's date if helpful.
 
-**(c) That the source actually says what the entry implies.** Read enough of the surrounding paragraph to confirm the quotation is not stripped of qualifying language that changes its meaning. If the surrounding context materially qualifies the quotation, treat the entry as needing correction (see § 2 below).
+**(c) That the source actually supports the entry.** Read enough of the surrounding paragraph to confirm the quotation is not stripped of qualifying language that changes its meaning. If the surrounding context materially qualifies the quotation, treat the entry as needing correction.
 
-### If the entry checks out
+Then submit the cite-check form. If the entry checked out, select "the entry is correct as written — verify it." If you found a problem, select the matching option and describe it in the notes field.
 
-Replace the pending banner with a verified banner of this form:
+### Banners
 
-```
-_Cite-checked ✓ by [name or handle], [YYYY-MM-DD]._
-```
-
-Examples:
+When the maintainer applies a verified cite-check to an entry, the pending banner is replaced with one of these:
 
 ```
 _Cite-checked ✓ by Jane Doe, 2026-06-15._
 _Cite-checked ✓ by @jdoe, 2026-06-15._
+_Cite-checked ✓ by Anonymous, 2026-06-15._
 ```
 
-If you would prefer not to include your name, you may use `Anonymous` or any handle.
-
-If the entry was previously cite-checked and you are confirming it again (for example, after a correction), append your check after the existing one, separated by a semicolon:
+If an entry is later corrected after a verified cite-check, the banner records both:
 
 ```
-_Cite-checked ✓ by Jane Doe, 2026-06-15; reconfirmed by John Roe, 2026-08-02._
+_Cite-checked ✓ by Jane Doe, 2026-06-15; corrected by John Roe, 2026-09-01._
 ```
 
-### If the entry has problems
-
-You have three options:
-
-- **Fix it in the same PR.** Correct the quotation, citation, or both, and use the verified banner. Note in the PR description what you changed and why.
-- **Open a separate issue.** Title it `[ENTRY: HEADWORD] short description of problem`. Quote the current entry, identify what is wrong, and propose a fix if you have one.
-- **Flag it in place.** If you cannot resolve the issue but want to warn readers, replace the pending banner with:
-
-  ```
-  _⚠ Flagged by [name or handle], [YYYY-MM-DD]: [short description of issue]._
-  ```
-
-  Then open an accompanying issue with details.
-
-### Volume conventions
-
-A single PR may cite-check any number of entries — one is fine, fifty is fine. For larger PRs, group cite-checks by file (e.g., one PR per letter) so reviewers can work through them efficiently. The PR description should list the entries checked, e.g.:
+If an entry is flagged but cannot be immediately corrected, the maintainer may apply a flagged banner:
 
 ```
-Cite-checked 14 entries in M.md:
-- MAGNUSON-MOSS WARRANTY ACT
-- MAILBOX RULE
-- MALICE
-…
+_⚠ Flagged by Jane Doe, 2026-06-15: see Issue #42._
 ```
 
 ---
 
-## 2. Correcting an existing entry
+## 2. Corrections
 
-If you find a quotation, citation, or cross-reference error in an entry that has already been cite-checked, open a PR that:
+For typographical errors, wrong reporter volumes, stale cross-references, misattributed case names, and similar — use the **Suggest a correction** form. Quote the existing language and explain what is wrong. Propose a fix if you have one.
 
-1. Corrects the entry.
-2. Updates the verified banner to record the correction:
-
-   ```
-   _Cite-checked ✓ by Jane Doe, 2026-06-15; corrected by John Roe, 2026-09-01._
-   ```
-
-3. Briefly describes the correction in the PR description.
-
-For substantive disagreements about which definition to use (e.g., you think a different opinion is more authoritative), see § 4 below.
+If the existing entry has already been cite-checked, the corrected entry will reflect both the original cite-checker and your correction (see the banner format above).
 
 ---
 
-## 3. Adding a new entry
+## 3. New entries
 
-New entries are welcome for any legal term not currently covered. The entry must follow the project's sourcing rules:
+Use the **Suggest a new entry** form for any legal term not yet covered. The defining language must come from one of the project's accepted source types:
 
-- The defining language must be a verbatim quotation from a published judicial opinion or a primary statute, regulation, or rule.
-- Secondary sources (treatises, Restatements where they merely summarize, law review articles, dictionaries) are **not** acceptable as the source of the definition. The Restatements are acceptable only where the cited section codifies a definition that courts have adopted.
-- Federal authority is preferred where available, in the order: U.S. Supreme Court > federal circuits > federal districts > state supreme courts > intermediate state courts.
+- A published judicial opinion.
+- A primary statute, regulation, or codified rule.
+- A Restatement section that itself codifies a definition courts have adopted.
 
-### Entry format
+Secondary sources (treatises, law review articles, dictionaries) are **not** acceptable as the source of the definition.
 
-Place the new entry in the correct alphabetical position within the appropriate per-letter file. Use this template:
+Federal authority is preferred where available, in the order: U.S. Supreme Court > federal circuits > federal districts > state supreme courts > intermediate state courts.
 
-```markdown
-## HEADWORD
-
-_Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
-
-> "Verbatim quotation from the source, with proper bracket alterations and ellipses where needed."
-
-— *Case Name v. Other Party*, 123 U.S. 456, 462 (2020).
-
-**See also:** RELATED TERM ONE; RELATED TERM TWO.
-```
-
-If you (the contributor) have already cite-checked the entry against the source as you create it, you may use the verified banner instead of the pending banner.
-
-If multiple authorities are useful (for example, the Supreme Court coined the term and a circuit court refined it), you may include up to three quoted definitions, each with its own citation, in order of authority. Separate them with a blank line.
+The form will ask for the headword, the verbatim quotation, the Bluebook citation, the source you used to confirm the quotation, suggested cross-references, and how you would like to be credited.
 
 ---
 
-## 4. Substituting a more authoritative definition
+## 4. Better-authority substitutions
 
-If an existing entry is sourced to (say) a circuit court, but a Supreme Court case defines the same term, you may submit a substitution PR. The PR should:
+If an entry is sourced to a circuit court but a Supreme Court opinion defines the same term, or if a more recent or on-point authority should replace the current one, use the **Suggest a more authoritative source** form.
 
-1. Replace the existing quotation and citation with the higher-authority version.
-2. Reset the banner to pending status (since a new quotation needs a new cite-check) — unless you cite-checked the new quotation yourself, in which case use the verified banner.
-3. Briefly explain in the PR description why the new authority is preferable (typically: it is from a higher court, more recent, and on point).
-
-Do **not** silently delete the prior authority if reasonable people might disagree about which is more authoritative. If unsure, open an issue first.
+The form will ask you to quote both the current source and your proposed replacement, give the Bluebook citation for the replacement, briefly explain why the new source is preferable, and confirm you have personally checked the proposed quotation against its source.
 
 ---
 
-## Style points
+## Style points (for reference)
 
 - **Headwords** are in `## ALL CAPS` and are listed alphabetically within each letter file.
 - **Bluebook 21st ed.** governs citation form.
@@ -172,12 +134,12 @@ Do **not** silently delete the prior authority if reasonable people might disagr
 
 ---
 
-## Code of conduct
+## If you would rather not use GitHub
 
-Please be civil. Disagreements about citation form, choice of authority, or quotation accuracy are normal; ad hominem comments are not. The maintainer will close threads that get personal.
+Email submissions to **michaeljshowalter@gmail.com** with subject line beginning `[Dictionary] ` and one of: `Cite-check`, `Correction`, `New entry`, or `Better authority`. Provide the same information the form would ask for. Email submissions are reviewed and applied on the same basis as form submissions.
 
 ---
 
-## Questions
+## Code of conduct
 
-If you are unsure how to proceed, open an issue with the `question` label and ask. Better to ask than to spend an hour formatting a PR that needed a different approach.
+Please be civil. Disagreements about citation form, choice of authority, or quotation accuracy are normal; ad hominem comments are not. The maintainer will close threads that get personal.
