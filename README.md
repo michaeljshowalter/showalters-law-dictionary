@@ -3,6 +3,15 @@
 
 _1,979 entries · Updated 2026-05-07 · Released under [CC0-1.0](LICENSE)_
 
+<div id="search-container">
+  <label id="search-label" for="dictionary-search">Search the dictionary</label>
+  <input type="text" id="dictionary-search" placeholder="Type a term — e.g., RES JUDICATA, MENS REA, FAIR USE…" autocomplete="off" spellcheck="false">
+  <span id="search-counter"></span>
+  <div id="search-results"></div>
+</div>
+
+<script src="assets/js/search.js" defer></script>
+
 > **⚠ Entries are AI-generated and not yet cite-checked.** Every entry in this release was extracted by an AI system from a cited published opinion or primary statute. AI extraction is fallible: a quotation may misattribute language, omit material context, or paraphrase what the source actually says. **Until an entry has been cite-checked by a human reader against the cited authority, it should be treated as a lead, not as a verified quotation.** Do not cite an entry to a court without independently confirming the quoted language against the underlying source. Cite-checking is crowdsourced; see [Submitting cite-checks and corrections](#submitting-cite-checks-and-corrections) below.
 
 ## What this is
@@ -65,7 +74,7 @@ The form lets you submit any of the following:
 - **New entry** — propose a term that isn't yet in the dictionary.
 - **More authoritative source for an existing entry** — propose replacing a current entry's source with a higher-court or more on-point one.
 
-Type whatever you like in the main text box — the quotation, the citation, the source you confirmed it against, your notes, and any other context. The maintainer will review the submission, apply the change to the dictionary, and credit you in the entry's banner if you would like to be credited. See [CONTRIBUTING.md](CONTRIBUTING.md) for the full details on what a cite-check requires and the conventions used in the entry banners.
+Type whatever you like in the main text box — the quotation, the citation, the source you confirmed it against, your notes, and any other context. The maintainer will review the submission, apply the change to the dictionary, and credit you in the entry's banner if you would like to be credited. See [the contributing guide](CONTRIBUTING.html) for the full details on what a cite-check requires and the conventions used in the entry banners.
 
 ## Coverage and roadmap
 
@@ -76,7 +85,7 @@ Type whatever you like in the main text box — the quotation, the citation, the
 
 If you use this dictionary in research or in a brief, you may cite it as:
 
-> Michael J. Showalter, _Showalter's Law Dictionary_ (open-source ed.), showalterslawdictionary.com.
+> Michael J. Showalter, _Showalter's Law Dictionary_ (open-source ed.), https://github.com/michaeljshowalter/showalters-law-dictionary.
 
 Always confirm the underlying authority before relying on a pending entry in a court filing.
 
