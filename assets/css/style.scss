@@ -1,0 +1,79 @@
+---
+---
+
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+@import "{{ site.theme }}";
+
+/* Page header — deeper navy gradient, more reference-work feel */
+.page-header {
+  background-color: #1a365d;
+  background-image: linear-gradient(120deg, #1a365d, #2d3748);
+}
+
+/* Body type — serif, larger, more readable for reference work */
+.main-content {
+  font-family: 'Crimson Pro', Georgia, 'Times New Roman', serif;
+  font-size: 18px;
+  line-height: 1.65;
+}
+
+/* Headings stay sans-serif for contrast */
+.main-content h1,
+.main-content h2,
+.main-content h3,
+.main-content h4,
+.main-content h5,
+.main-content h6 {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  font-weight: 600;
+}
+
+/* Entry headwords (## in markdown) — distinctive, with subtle separator */
+.main-content h2 {
+  margin-top: 2.5rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid #e1e4e8;
+  font-size: 1.4rem;
+  letter-spacing: 0.01em;
+}
+
+/* Tighter, refined paragraph spacing */
+.main-content p {
+  margin-bottom: 1rem;
+}
+
+/* Lists inherit serif body */
+.main-content ul li,
+.main-content ol li {
+  margin-bottom: 0.25rem;
+}
+
+/* Blockquotes — warnings and disclaimers stand out */
+.main-content blockquote {
+  background: #fffbe6;
+  border-left: 4px solid #d97706;
+  padding: 0.85rem 1.25rem;
+  color: #57452b;
+  font-style: normal;
+}
+
+/* Italic status banners under headwords — quieter */
+.main-content h2 + p > em:only-child {
+  display: block;
+  color: #6a737d;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Code blocks (citations occasionally use these) */
+.main-content code {
+  font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+  font-size: 0.9em;
+}
+
+/* Footer */
+.site-footer {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  font-size: 0.875rem;
+}
