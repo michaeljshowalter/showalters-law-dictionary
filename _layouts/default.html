@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang | default: 'en-US' }}">
+  <head>
+    <meta charset='utf-8'>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,maximum-scale=2">
+    <link rel="stylesheet" type="text/css" media="screen" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+    {% seo %}
+    {% include head-custom.html %}
+  </head>
+
+  <body>
+    <a id="skip-to-content" href="#content">Skip to the content.</a>
+
+    <nav class="site-nav" role="navigation" aria-label="Main navigation">
+      <div class="site-nav-inner">
+        <a href="{{ '/' | relative_url }}" class="site-nav-brand">Showalter's Law Dictionary</a>
+        <button class="site-nav-toggle" aria-expanded="false" aria-controls="site-nav-links" aria-label="Toggle menu">Menu</button>
+        <ul class="site-nav-links" id="site-nav-links">
+          <li><a href="{{ '/' | relative_url }}">Home</a></li>
+          <li><a href="{{ '/#how-its-organized' | relative_url }}">A&ndash;Z</a></li>
+          <li><a href="{{ '/contributing.html' | relative_url }}">Contribute</a></li>
+          <li><a href="{{ '/about.html' | relative_url }}">About</a></li>
+          <li><a href="https://github.com/michaeljshowalter/showalters-law-dictionary" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <header class="page-header" role="banner">
+      <h1 class="project-name">{{ page.title | default: site.title | default: site.github.repository_name }}</h1>
+      <h2 class="project-tagline">{{ page.description | default: site.description | default: site.github.project_tagline }}</h2>
+    </header>
+
+    <main id="content" class="main-content" role="main">
+      {{ content }}
+
+      <footer class="site-footer">
+        <span class="site-footer-owner">By <a href="https://showalterpllc.com">Michael Showalter, Showalter PLLC</a>. Released under <a href="https://github.com/michaeljshowalter/showalters-law-dictionary/blob/main/LICENSE">CC0-1.0</a>.</span>
+        <span class="site-footer-credits"><a href="https://github.com/michaeljshowalter/showalters-law-dictionary">View source on GitHub</a></span>
+      </footer>
+    </main>
+
+    <script>
+      (function() {
+        var btn = document.querySelector('.site-nav-toggle');
+        var links = document.getElementById('site-nav-links');
+        if (!btn || !links) return;
+        btn.addEventListener('click', function() {
+          var open = links.classList.toggle('open');
+          btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+      })();
+    </script>
+  </body>
+</html>
