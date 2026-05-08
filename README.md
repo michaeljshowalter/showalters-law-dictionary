@@ -1,5 +1,5 @@
 # Showalter's Law Dictionary
-**An open-source dictionary of legal terms, defined in the words of the courts that defined them.**
+**An open-source dictionary of legal terms, in the words of the courts that defined them.**
 
 _1,979 entries · Updated 2026-05-07 · Released under [CC0-1.0](LICENSE)_
 
