@@ -1,3 +1,8 @@
+---
+title: Contributing
+permalink: /contributing.html
+---
+
 # Contributing
 
 Thank you for considering a contribution. **You do not need any technical knowledge to contribute** — no Git, no GitHub account configuration beyond a free login, no code. You fill out a form on the project's website and click submit. The maintainer applies the change to the dictionary.

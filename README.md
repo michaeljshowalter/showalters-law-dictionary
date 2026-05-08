@@ -1,5 +1,5 @@
 # Showalter's Law Dictionary
-**An open-source dictionary of legal terms, in the words of the courts that defined them.**
+**An open-source dictionary of legal terms, defined in the words of the courts that defined them.**
 
 _1,979 entries · Updated 2026-05-07 · Released under [CC0-1.0](LICENSE)_
 
@@ -74,7 +74,7 @@ The form lets you submit any of the following:
 - **New entry** — propose a term that isn't yet in the dictionary.
 - **More authoritative source for an existing entry** — propose replacing a current entry's source with a higher-court or more on-point one.
 
-Type whatever you like in the main text box — the quotation, the citation, the source you confirmed it against, your notes, and any other context. The maintainer will review the submission, apply the change to the dictionary, and credit you in the entry's banner if you would like to be credited. See [the contributing guide](CONTRIBUTING.html) for the full details on what a cite-check requires and the conventions used in the entry banners.
+Type whatever you like in the main text box — the quotation, the citation, the source you confirmed it against, your notes, and any other context. The maintainer will review the submission, apply the change to the dictionary, and credit you in the entry's banner if you would like to be credited. See [the contributing guide](contributing.html) for the full details on what a cite-check requires and the conventions used in the entry banners.
 
 ## Coverage and roadmap
 
