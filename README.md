@@ -16,7 +16,7 @@ _By [Michael Showalter, Showalter PLLC](https://showalterpllc.com). 1,979 entrie
 
 ## What this is
 
-A legal dictionary in which every entry aims to be a verbatim quotation from a published judicial opinion or primary statute, with full Bluebook citation. Each definition is drawn directly from a court's published reasoning rather than from a secondary source. The goal is to provide a free, citable, and rigorously sourced alternative to proprietary legal dictionaries — once the corpus has been cite-checked.
+A legal dictionary in which every entry is a verbatim quotation from a publicly accessible legal-research source with editorial or institutional review — a court opinion, statute, regulation, codified rule, Restatement, or peer-reviewed law journal article — with full Bluebook citation. The goal is to provide a free, citable, and rigorously sourced alternative to proprietary legal dictionaries — once the corpus has been cite-checked.
 
 ## How it's organized
 
@@ -51,7 +51,7 @@ Entries are grouped alphabetically across 26 per-letter Markdown files:
 
 ## Methodology
 
-- **Sourcing.** Each entry is drawn from a published court opinion (favoring the U.S. Supreme Court, then federal circuits, then districts, then state courts) or from a primary statute or codified rule. The Federal Rules of Civil Procedure, Federal Rules of Evidence, U.S. Code, Restatements, and Uniform Commercial Code all appear as primary sources where they themselves codify a definition.
+- **Sourcing.** Each entry is drawn from a publicly accessible legal-research source with editorial or institutional review: a published judicial opinion (any court, federal or state); a primary statute, regulation, or codified rule; a Restatement, Uniform Act, or similar codification; a peer-reviewed law review or law journal article (including SSRN-posted articles); or a practitioner publication with editorial review (ABA Journal, state bar publications, ALI-CLE materials). Random blog posts, news articles, and Wikipedia are excluded. Modern commercial treatises are excluded because they are paywalled and not publicly accessible. If a qualifying source is itself quoting a legal dictionary or treatise, that quotation is eligible — the citation runs to the qualifying source, with the underlying material noted parenthetically per Bluebook.
 
 - **Extraction.** AI tooling was used to locate definitional passages and pull the quoted language. AI was also used in the initial check against the underlying text. AI extraction and AI self-checking are not substitutes for human cite-checking.
 

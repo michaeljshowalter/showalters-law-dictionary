@@ -8,7 +8,7 @@ permalink: /about.html
 
 ## What this is
 
-Showalter's Law Dictionary is an open-source legal dictionary in which every entry is a verbatim quotation from a published judicial opinion or primary statute, regulation, or rule, with full Bluebook citation. Each definition is drawn directly from a court's published reasoning rather than from a secondary source. The current corpus contains 1,979 entries spanning approximately twenty practice areas: civil procedure, evidence, constitutional law, contracts, torts, criminal law, antitrust, securities, bankruptcy, intellectual property, administrative law, federal jurisdiction, and others.
+Showalter's Law Dictionary is an open-source legal dictionary in which every entry is a verbatim quotation from a publicly accessible legal-research source with editorial or institutional review — a court opinion, statute, regulation, codified rule, Restatement, or peer-reviewed law journal article — with full Bluebook citation. The current corpus contains 1,979 entries spanning approximately twenty practice areas: civil procedure, evidence, constitutional law, contracts, torts, criminal law, antitrust, securities, bankruptcy, intellectual property, administrative law, federal jurisdiction, and others.
 
 The dictionary is released under [CC0-1.0](https://github.com/michaeljshowalter/showalters-law-dictionary/blob/main/LICENSE) — public domain. You may copy, modify, distribute, and use it for any purpose, including commercial use, without permission.
 

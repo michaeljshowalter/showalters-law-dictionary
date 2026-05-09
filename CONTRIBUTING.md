@@ -5,8 +5,6 @@ permalink: /contributing.html
 
 # Contributing
 
-Thank you for considering a contribution. **You do not need any technical knowledge to contribute** — no Git, no GitHub account configuration beyond a free login, no code. You fill out a form on the project's website and click submit. The maintainer applies the change to the dictionary.
-
 This document explains the four kinds of contributions, what each one requires you to do, and how credit and banners work.
 
 All contributions are made under the project's [CC0-1.0](LICENSE) dedication, which means you agree that your contribution is dedicated to the public domain.
@@ -15,31 +13,23 @@ All contributions are made under the project's [CC0-1.0](LICENSE) dedication, wh
 
 ## How to submit a contribution
 
-1. Go to the project's submission form:
-
-   **https://docs.google.com/forms/d/e/1FAIpQLSfpILOlLK9PvfRz8__q3v4Oe4dLmTzYCXqvmCD-1DdPzcd9ew/viewform**
+1. Go to the project's [submission form](https://docs.google.com/forms/d/e/1FAIpQLSfpILOlLK9PvfRz8__q3v4Oe4dLmTzYCXqvmCD-1DdPzcd9ew/viewform).
 
 2. The first question asks what kind of submission this is. Pick one:
 
    - **Cite-check of an existing entry** — confirm or flag an existing entry.
    - **Correction to an existing entry** — report an error.
    - **New entry to add** — propose a term not yet covered.
-   - **More authoritative source for an existing entry** — propose replacing a lower-authority source with a higher one.
+   - **More authoritative source for an existing entry** — propose replacing the current source with a better one.
    - **Other** — anything else.
 
 3. Enter the entry's headword (if applicable).
 
 4. In the main text box, type whatever you need to convey: the quotation as it should appear, the Bluebook citation, the source you confirmed it against (e.g., Westlaw, CourtListener), and any notes or context. Don't worry about the format — just include the information.
 
-5. (Optional) Tell us how you would like to be credited if your submission is accepted: your full name, a handle, "Anonymous," or leave blank to skip.
+5. Check the box agreeing to dedicate your contribution to the public domain under CC0-1.0.
 
-6. Check the box agreeing to dedicate your contribution to the public domain under CC0-1.0.
-
-7. Click **Submit**.
-
-That is the entire workflow. No GitHub account, no Git knowledge, no markdown. The maintainer will read the submission, apply the change to the dictionary, and reply to confirm.
-
-If you would prefer not to use the form, you may instead email submissions to the maintainer; see the bottom of this document.
+6. Click **Submit**.
 
 ---
 
@@ -105,15 +95,17 @@ If the existing entry has already been cite-checked, the corrected entry will re
 
 ## 3. New entries
 
-Use the **Suggest a new entry** form for any legal term not yet covered. The defining language must come from one of the project's accepted source types:
+Use the **Suggest a new entry** form for any legal term not yet covered. The defining language must come from a publicly accessible source with editorial or institutional review. Acceptable sources are:
 
-- A published judicial opinion.
+- A published judicial opinion (any court, federal or state).
 - A primary statute, regulation, or codified rule.
-- A Restatement section that itself codifies a definition courts have adopted.
+- A Restatement, Uniform Act, or similar codification.
+- A peer-reviewed law review or law journal article, including articles posted on SSRN or other open repositories.
+- A practitioner publication with editorial review — ABA Journal, state bar publications, ALI-CLE materials, and similar.
 
-Secondary sources (treatises, law review articles, dictionaries) are **not** acceptable as the source of the definition.
+If the source is itself quoting a credible dictionary or treatise — for example, a court or article quoting Black's Law Dictionary — that's fine. The entry's citation runs to the qualifying source, with a parenthetical noting the underlying material per Bluebook (e.g., _quoting Black's Law Dictionary 11th ed._).
 
-Federal authority is preferred where available, in the order: U.S. Supreme Court > federal circuits > federal districts > state supreme courts > intermediate state courts.
+Treatises (Wright & Miller, Corbin, Prosser, etc.) are not direct sources because they are paywalled commercial works most readers cannot freely access. Random blog posts, news articles, Wikipedia, and similar lack the editorial review this project requires.
 
 The form will ask for the headword, the verbatim quotation, the Bluebook citation, the source you used to confirm the quotation, suggested cross-references, and how you would like to be credited.
 
@@ -121,30 +113,6 @@ The form will ask for the headword, the verbatim quotation, the Bluebook citatio
 
 ## 4. Better-authority substitutions
 
-If an entry is sourced to a circuit court but a Supreme Court opinion defines the same term, or if a more recent or on-point authority should replace the current one, use the **Suggest a more authoritative source** form.
+If a more recent or more on-point authority should replace the source currently cited for an existing entry, use the **Suggest a more authoritative source** form.
 
 The form will ask you to quote both the current source and your proposed replacement, give the Bluebook citation for the replacement, briefly explain why the new source is preferable, and confirm you have personally checked the proposed quotation against its source.
-
----
-
-## Style points (for reference)
-
-- **Headwords** are in `## ALL CAPS` and are listed alphabetically within each letter file.
-- **Bluebook 21st ed.** governs citation form.
-- **Quotation marks.** Use straight double quotes (`"`) around quoted language, not curly quotes.
-- **Ellipses.** Use three spaced periods (`. . .`) between sentences as Bluebook requires; use four (`. . . .`) at the end of a sentence.
-- **Bracket alterations.** Use square brackets (`[ ]`) to indicate any alteration to the quoted language.
-- **Cross-references.** End each entry with a `**See also:**` line listing related entries in `ALL CAPS`, separated by semicolons.
-- **No editorial commentary** within entries. The dictionary's job is to surface the courts' own language; analysis belongs elsewhere.
-
----
-
-## If you would rather not use GitHub
-
-Email submissions to **michaeljshowalter@gmail.com** with subject line beginning `[Dictionary] ` and one of: `Cite-check`, `Correction`, `New entry`, or `Better authority`. Provide the same information the form would ask for. Email submissions are reviewed and applied on the same basis as form submissions.
-
----
-
-## Code of conduct
-
-Please be civil. Disagreements about citation form, choice of authority, or quotation accuracy are normal; ad hominem comments are not. The maintainer will close threads that get personal.
