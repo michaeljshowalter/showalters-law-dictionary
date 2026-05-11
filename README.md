@@ -16,7 +16,7 @@ _By [Michael Showalter, Showalter PLLC](https://showalterpllc.com). 1,979 entrie
 
 ## What this is
 
-A legal dictionary in which every entry is a verbatim quotation from a publicly accessible legal-research source with editorial or institutional review — a court opinion, statute, regulation, codified rule, Restatement, or peer-reviewed law journal article — with full Bluebook citation. The goal is to provide a free, citable, and rigorously sourced alternative to proprietary legal dictionaries — once the corpus has been cite-checked.
+A legal dictionary in which every entry is a verbatim quotation from a publicly accessible legal-research source with editorial or institutional review — a court opinion, statute, regulation, codified rule, Restatement, or peer-reviewed law journal article. The goal is to provide a free, citable, and rigorously sourced alternative to proprietary legal dictionaries.
 
 ## How it's organized
 
