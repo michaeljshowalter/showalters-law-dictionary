@@ -63,15 +63,9 @@ HABITUAL OFFENDER. “States have a valid interest in deterring and segregating 
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-“Before a federal constitutional error can be held harmless, the court must be able to declare a belief that it was harmless beyond a reasonable doubt.” Chapman v. California, 386 U.S. 18, 24 (1967).
+“[B]efore a federal constitutional error can be held harmless, the court must be able to declare a belief that it was harmless beyond a reasonable doubt.” Chapman v. California, 386 U.S. 18, 24 (1967).
 
-“There may be some constitutional errors which in the setting of a particular case are so unimportant and insignificant that they may, consistent with the Federal Constitution, be deemed harmless, not requiring the automatic reversal of the conviction.” Id.
-
-[NOTE: On collateral review, a less demanding standard applies. The question is whether the error “‘had substantial and injurious effect or influence in determining the jury’s verdict.’” Brecht v. Abrahamson, 507 U.S. 619, 631 (1993) (quoting Kotteakos v. United States, 328 U.S. 750, 776 (1946)). This distinction reflects the difference between direct review (Chapman) and habeas corpus proceedings (Brecht). Additionally, certain “structural defects in the constitution of the trial mechanism”—such as deprivation of the right to counsel—“defy analysis by ‘harmless-error’ standards” and require automatic reversal. Arizona v. Fulminante, 499 U.S. 279, 309 (1991).]
-
-HARMLESS ERROR. “Before a federal constitutional error can be held harmless, the court must be able to declare a belief that it was harmless beyond a reasonable doubt.” Chapman v. California, 386 U.S. 18, 24 (1967).
-
-“There may be some constitutional errors which in the setting of a particular case are so unimportant and insignificant that they may, consistent with the Federal Constitution, be deemed harmless, not requiring the automatic reversal of the conviction.” Id.
+“[T]here may be some constitutional errors which in the setting of a particular case are so unimportant and insignificant that they may, consistent with the Federal Constitution, be deemed harmless, not requiring the automatic reversal of the conviction.” Id. at 22.
 
 [NOTE: On collateral review, a less demanding standard applies. The question is whether the error “‘had substantial and injurious effect or influence in determining the jury’s verdict.’” Brecht v. Abrahamson, 507 U.S. 619, 631 (1993) (quoting Kotteakos v. United States, 328 U.S. 750, 776 (1946)). This distinction reflects the difference between direct review (Chapman) and habeas corpus proceedings (Brecht). Additionally, certain “structural defects in the constitution of the trial mechanism”—such as deprivation of the right to counsel—“defy analysis by ‘harmless-error’ standards” and require automatic reversal. Arizona v. Fulminante, 499 U.S. 279, 309 (1991).]
 

@@ -579,7 +579,7 @@ _Status: pending cite-check. AI-extracted; quotation, citation, and source not i
 
 "As a general matter, defendants may remove to the appropriate federal district court 'any civil action brought in a State court of which the district courts of the United States have original jurisdiction.'" City of Chicago v. International College of Surgeons, 522 U.S. 156, 163 (1997) (quoting 28 U.S.C. § 1441(a)).
 
-The removal statute is "strictly construed" and removal jurisdiction must be "rigorously observed." Shamrock Oil & Gas Co. v. Sheets, 313 U.S. 100, 108–09 (1941). Only "the defendant or the defendants" may remove. 28 U.S.C. § 1441(a). The notice of removal must contain "a short and plain statement of the grounds for removal." 28 U.S.C. § 1446(a); Dart Cherokee Basin Operating Co. v. Owens, 574 U.S. 81, 83–84 (2014). If federal jurisdiction is lacking, the action must be remanded. 28 U.S.C. § 1447(c).
+Removal statutes call for "the strict construction of such legislation," and federal courts must "scrupulously confine their own jurisdiction to the precise limits which the statute has defined." Shamrock Oil & Gas Corp. v. Sheets, 313 U.S. 100, 108–09 (1941) (second quotation quoting Healy v. Ratta, 292 U.S. 263, 270 (1934)). Only "the defendant or the defendants" may remove. 28 U.S.C. § 1441(a). The notice of removal must contain "a short and plain statement of the grounds for removal." 28 U.S.C. § 1446(a); Dart Cherokee Basin Operating Co. v. Owens, 574 U.S. 81, 83 (2014). If federal jurisdiction is lacking, the action must be remanded. 28 U.S.C. § 1447(c).
 
 _See also SUBJECT MATTER JURISDICTION; SUPPLEMENTAL JURISDICTION; REMAND._
 

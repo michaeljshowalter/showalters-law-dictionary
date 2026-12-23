@@ -455,7 +455,7 @@ _See also FIGHTING WORDS; FREE SPEECH; TRUE THREATS._
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-A breach occurs when a party fails to perform a contractual duty without legal excuse. Anticipatory repudiation—where one party absolutely refuses to perform before the time for performance arrives—is itself a breach giving the nonbreaching party an immediate right to sue for damages. See Roehm v. Horst, 178 U.S. 1, 18 (1900) (adopting Hochster v. De la Tour’s anticipatory-repudiation rule for executory commercial contracts). The standard remedy is the expectation interest, which seeks to place the nonbreaching party “in as good a position as he would have been in had the contract been performed.” Restatement (Second) of Contracts § 344(a) (1981).
+A breach occurs when a party fails to perform a contractual duty without legal excuse. Anticipatory repudiation—where one party absolutely refuses to perform before the time for performance arrives—is itself a breach giving the nonbreaching party an immediate right to sue for damages. See Roehm v. Horst, 178 U.S. 1, 18–20 (1900) (adopting Hochster v. De la Tour’s anticipatory-repudiation rule for executory commercial contracts). The standard remedy is the expectation interest, which seeks to place the nonbreaching party “in as good a position as he would have been in had the contract been performed.” Restatement (Second) of Contracts § 344(a) (Am. L. Inst. 1981).
 
 _See also ANTICIPATORY REPUDIATION; MATERIAL BREACH; SPECIFIC PERFORMANCE._
 
@@ -631,7 +631,9 @@ _See also ARSON; CATEGORICAL APPROACH; FELONY._
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-See FIDUCIARY DUTY; DUTY OF CARE (CORPORATE). [NOTE: The Supreme Court has not provided a standalone definition of the business judgment rule. The doctrine is primarily a creature of state corporate law, particularly Delaware, where it operates as a presumption that directors acted on an informed basis, in good faith, and in the honest belief that their actions were in the best interests of the company.]
+Under Delaware law, the business judgment rule “is a presumption that in making a business decision the directors of a corporation acted on an informed basis, in good faith and in the honest belief that the action taken was in the best interests of the company.” Aronson v. Lewis, 473 A.2d 805, 812 (Del. 1984), overruled on other grounds by Brehm v. Eisner, 746 A.2d 244 (Del. 2000).
+
+_See also FIDUCIARY DUTY; DUTY OF CARE (CORPORATE)._
 
 ---
 

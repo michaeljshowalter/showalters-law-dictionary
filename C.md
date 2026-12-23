@@ -509,7 +509,7 @@ A check is, in relevant part, “a draft, other than a documentary draft, payabl
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-[OVERRULED] “The Administrative Procedure Act requires courts to exercise their independent judgment in deciding whether an agency has acted within its statutory authority, and courts may not defer to an agency interpretation of the law simply because a statute is ambiguous; Chevron is overruled.” Loper Bright Enterprises v. Raimondo, 603 U.S. 369, 413 (2024).
+[OVERRULED] “Chevron is overruled. Courts must exercise their independent judgment in deciding whether an agency has acted within its statutory authority, as the APA requires.” Loper Bright Enterprises v. Raimondo, 603 U.S. 369, 412 (2024).
 
 [NOTE: Chevron U.S.A., Inc. v. Natural Resources Defense Council, Inc., 467 U.S. 837 (1984), previously held that courts should defer to an agency’s reasonable interpretation of an ambiguous statute it administers. That framework was overruled by Loper Bright.]
 
@@ -725,7 +725,7 @@ _Status: pending cite-check. AI-extracted; quotation, citation, and source not i
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-A class waiver is a contractual provision by which a party waives the right to participate in a class action. AT&T Mobility LLC v. Concepcion, 563 U.S. 333, 344 (2011) (holding that the FAA preempts state rules invalidating class waivers in arbitration agreements). See also CLASS ACTION; ARBITRATION.
+A class waiver is a contractual provision by which a party waives the right to participate in a class action. See AT&T Mobility LLC v. Concepcion, 563 U.S. 333, 340, 352 (2011) (holding that the FAA preempts California’s rule “classifying most collective-arbitration waivers in consumer contracts as unconscionable”). See also CLASS ACTION; ARBITRATION.
 
 ---
 
@@ -987,7 +987,7 @@ _Status: pending cite-check. AI-extracted; quotation, citation, and source not i
 
 “‘Collateral estoppel’ is an awkward phrase, but it stands for an extremely important principle in our adversary system of justice. It means simply that when an issue of ultimate fact has once been determined by a valid and final judgment, that issue cannot again be litigated between the same parties in any future lawsuit.” Ashe v. Swenson, 397 U.S. 436, 443 (1970).
 
-[NOTE: Collateral estoppel has been “an established rule of federal criminal law at least since this Court’s decision more than 50 years ago in United States v. Oppenheimer, 242 U.S. 85” (1916). Id. The Court in Ashe held that collateral estoppel “is embodied in the Fifth Amendment guarantee against double jeopardy.” Id. at 445. The rule “is not to be applied with the hypertechnical and archaic approach of a 19th century pleading book, but with realism and rationality.” Id. at 444. Where a prior acquittal rested on a general verdict, the reviewing court must “examine the record of a prior proceeding, taking into account the pleadings, evidence, charge, and other relevant matter, and conclude whether a rational jury could have grounded its verdict upon an issue other than that which the defendant seeks to foreclose from consideration.” Id. (quoting Mayers & Yarbrough, Bis Vexari: New Trials and Successive Prosecutions, 74 Harv. L. Rev. 1, 38–39 (1960)). The doctrine is now more commonly referred to as “issue preclusion” in civil litigation. See also DOUBLE JEOPARDY; RES JUDICATA; CLAIM PRECLUSION.]
+[NOTE: Collateral estoppel has been “an established rule of federal criminal law at least since this Court’s decision more than 50 years ago in United States v. Oppenheimer, 242 U.S. 85” (1916). Id. The Court in Ashe held that collateral estoppel “is embodied in the Fifth Amendment guarantee against double jeopardy.” Id. at 445. The rule “is not to be applied with the hypertechnical and archaic approach of a 19th century pleading book, but with realism and rationality.” Id. at 444. Where a prior acquittal rested on a general verdict, the reviewing court must “examine the record of a prior proceeding, taking into account the pleadings, evidence, charge, and other relevant matter, and conclude whether a rational jury could have grounded its verdict upon an issue other than that which the defendant seeks to foreclose from consideration.” Id. (quoting Mayers & Yarbrough, Bis Vexari: New Trials and Successive Prosecutions, 74 Harv. L. Rev. 1, 38–39 (1960)). “Issue preclusion” is the current term; it “encompasses the doctrines once known as ‘collateral estoppel’ and ‘direct estoppel.’” Taylor v. Sturgell, 553 U.S. 880, 892 n.5 (2008). See also DOUBLE JEOPARDY; RES JUDICATA; CLAIM PRECLUSION.]
 
 ---
 
