@@ -1353,7 +1353,7 @@ Under Fed. R. Crim. P. 49.1(a), unless the court orders otherwise, in a filing t
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-See PRIVATE RIGHT OF ACTION.
+A private cause of action is the right of a private party to sue to enforce a law. For federal statutes, “private rights of action to enforce federal law must be created by Congress.” Alexander v. Sandoval, 532 U.S. 275, 286 (2001). See also CAUSE OF ACTION.
 
 ---
 
