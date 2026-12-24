@@ -509,7 +509,7 @@ A check is, in relevant part, “a draft, other than a documentary draft, payabl
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-[OVERRULED] “The Administrative Procedure Act requires courts to exercise their independent judgment in deciding whether an agency has acted within its statutory authority, and courts may not defer to an agency interpretation of the law simply because a statute is ambiguous; Chevron is overruled.” Loper Bright Enterprises v. Raimondo, 603 U.S. 369, 413 (2024).
+[OVERRULED] “Chevron is overruled. Courts must exercise their independent judgment in deciding whether an agency has acted within its statutory authority, as the APA requires.” Loper Bright Enterprises v. Raimondo, 603 U.S. 369, 412 (2024).
 
 [NOTE: Chevron U.S.A., Inc. v. Natural Resources Defense Council, Inc., 467 U.S. 837 (1984), previously held that courts should defer to an agency’s reasonable interpretation of an ambiguous statute it administers. That framework was overruled by Loper Bright.]
 
@@ -717,7 +717,7 @@ _Status: pending cite-check. AI-extracted; quotation, citation, and source not i
 
 “To qualify for certification under Rule 23(b)(3), a class must meet two requirements beyond the Rule 23(a) prerequisites: Common questions must ‘predominate over any questions affecting only individual members’; and class resolution must be ‘superior to other available methods for the fair and efficient adjudication of the controversy.’” Id. at 615.
 
-[NOTE: The Rule 23(b)(3) predominance inquiry “tests whether proposed classes are sufficiently cohesive to warrant adjudication by representation.” Id. at 623. As to settlement, certain Rule 23 specifications “demand undiluted, even heightened, attention in the settlement context.” Id. at 620. As to commonality, the Court has clarified that plaintiffs’ “claims must depend upon a common contention . . . of such a nature that it is capable of classwide resolution—which means that determination of its truth or falsity will resolve an issue that is central to the validity of each one of the claims in one stroke.” Wal-Mart Stores, Inc. v. Dukes, 564 U.S. 338, 350 (2011). “Commonality requires the plaintiff to demonstrate that the class members ‘have suffered the same injury.’ . . . This does not mean merely that they have all suffered a violation of the same provision of law.” Id. (quoting General Telephone Co. of Southwest v. Falcon, 457 U.S. 147, 157 (1982)). “A party seeking class certification must affirmatively demonstrate his compliance with the Rule . . . [and] certification is proper only if the trial court is satisfied, after a rigorous analysis, that the prerequisites of Rule 23(a) have been satisfied.” Id. at 350-51 (quoting Falcon, 457 U.S. at 161).]
+[NOTE: The Rule 23(b)(3) predominance inquiry “tests whether proposed classes are sufficiently cohesive to warrant adjudication by representation.” Id. at 623. As to settlement, certain Rule 23 specifications “demand undiluted, even heightened, attention in the settlement context.” Id. at 620. As to commonality, the Court has clarified that plaintiffs’ “claims must depend upon a common contention . . . of such a nature that it is capable of classwide resolution—which means that determination of its truth or falsity will resolve an issue that is central to the validity of each one of the claims in one stroke.” Wal-Mart Stores, Inc. v. Dukes, 564 U.S. 338, 350 (2011). “Commonality requires the plaintiff to demonstrate that the class members ‘have suffered the same injury.’ . . . This does not mean merely that they have all suffered a violation of the same provision of law.” Id. (quoting General Telephone Co. of Southwest v. Falcon, 457 U.S. 147, 157 (1982)). A party seeking class certification “must affirmatively demonstrate his compliance with the Rule,” and “certification is proper only if ‘the trial court is satisfied, after a rigorous analysis, that the prerequisites of Rule 23(a) have been satisfied.’” Id. at 350–51 (second quotation quoting Falcon, 457 U.S. at 161).]
 
 ---
 
@@ -725,7 +725,7 @@ _Status: pending cite-check. AI-extracted; quotation, citation, and source not i
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-A class waiver is a contractual provision by which a party waives the right to participate in a class action. AT&T Mobility LLC v. Concepcion, 563 U.S. 333, 344 (2011) (holding that the FAA preempts state rules invalidating class waivers in arbitration agreements). See also CLASS ACTION; ARBITRATION.
+A class waiver is a contractual provision by which a party waives the right to participate in a class action. See AT&T Mobility LLC v. Concepcion, 563 U.S. 333, 340, 352 (2011) (holding that the FAA preempts California’s rule “classifying most collective-arbitration waivers in consumer contracts as unconscionable”). See also CLASS ACTION; ARBITRATION.
 
 ---
 
@@ -987,7 +987,7 @@ _Status: pending cite-check. AI-extracted; quotation, citation, and source not i
 
 “‘Collateral estoppel’ is an awkward phrase, but it stands for an extremely important principle in our adversary system of justice. It means simply that when an issue of ultimate fact has once been determined by a valid and final judgment, that issue cannot again be litigated between the same parties in any future lawsuit.” Ashe v. Swenson, 397 U.S. 436, 443 (1970).
 
-[NOTE: Collateral estoppel has been “an established rule of federal criminal law at least since this Court’s decision more than 50 years ago in United States v. Oppenheimer, 242 U.S. 85” (1916). Id. The Court in Ashe held that collateral estoppel “is embodied in the Fifth Amendment guarantee against double jeopardy.” Id. at 445. The rule “is not to be applied with the hypertechnical and archaic approach of a 19th century pleading book, but with realism and rationality.” Id. at 444. Where a prior acquittal rested on a general verdict, the reviewing court must “examine the record of a prior proceeding, taking into account the pleadings, evidence, charge, and other relevant matter, and conclude whether a rational jury could have grounded its verdict upon an issue other than that which the defendant seeks to foreclose from consideration.” Id. (quoting Mayers & Yarbrough, Bis Vexari: New Trials and Successive Prosecutions, 74 Harv. L. Rev. 1, 38–39 (1960)). The doctrine is now more commonly referred to as “issue preclusion” in civil litigation. See also DOUBLE JEOPARDY; RES JUDICATA; CLAIM PRECLUSION.]
+[NOTE: Collateral estoppel has been “an established rule of federal criminal law at least since this Court’s decision more than 50 years ago in United States v. Oppenheimer, 242 U.S. 85” (1916). Id. The Court in Ashe held that collateral estoppel “is embodied in the Fifth Amendment guarantee against double jeopardy.” Id. at 445. The rule “is not to be applied with the hypertechnical and archaic approach of a 19th century pleading book, but with realism and rationality.” Id. at 444. Where a prior acquittal rested on a general verdict, the reviewing court must “examine the record of a prior proceeding, taking into account the pleadings, evidence, charge, and other relevant matter, and conclude whether a rational jury could have grounded its verdict upon an issue other than that which the defendant seeks to foreclose from consideration.” Id. (quoting Mayers & Yarbrough, Bis Vexari: New Trials and Successive Prosecutions, 74 Harv. L. Rev. 1, 38–39 (1960)). “Issue preclusion” is the current term; it “encompasses the doctrines once known as ‘collateral estoppel’ and ‘direct estoppel.’” Taylor v. Sturgell, 553 U.S. 880, 892 n.5 (2008). See also DOUBLE JEOPARDY; RES JUDICATA; CLAIM PRECLUSION.]
 
 ---
 
@@ -1757,7 +1757,7 @@ _See also FOURTH AMENDMENT SEARCH; AUTOMOBILE EXCEPTION; EXCLUSIONARY RULE._
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-Consequential damages are those “such as may fairly and reasonably be considered either arising naturally, i.e. according to the usual course of things, from such breach of contract itself, or such as may reasonably be supposed to have been in the contemplation of both parties, at the time they made the contract, as the probable result of the breach of it.” Howard v. Stillwell & Bierce Mfg. Co., 139 U.S. 199, 207 (1891) (quoting Hadley v. Baxendale, 9 Ex. 341, 354 (1854)). The Hadley v. Baxendale rule distinguishes between “general” damages (those flowing naturally from the breach) and “special” or “consequential” damages (those within the parties’ contemplation at the time of contracting); the latter require foreseeability. Under the Uniform Commercial Code, consequential damages include “any loss resulting from general or particular requirements and needs of which the seller at the time of contracting had reason to know.” U.C.C. § 2-715(2)(a).
+Consequential damages are those “such as may fairly and reasonably be considered either arising naturally, i.e. according to the usual course of things, from such breach of contract itself, or such as may reasonably be supposed to have been in the contemplation of both parties, at the time they made the contract, as the probable result of the breach of it.” Howard v. Stillwell & Bierce Mfg. Co., 139 U.S. 199, 207 (1891) (quoting Hadley v. Baxendale, 9 Ex. 341, 354 (1854)). The Hadley v. Baxendale rule distinguishes between “general” damages (those flowing naturally from the breach) and “special” or “consequential” damages (those within the parties’ contemplation at the time of contracting); the latter require foreseeability. Under the Uniform Commercial Code, consequential damages resulting from the seller’s breach include “any loss resulting from general or particular requirements and needs of which the seller at the time of contracting had reason to know and which could not reasonably be prevented by cover or otherwise” and “injury to person or property proximately resulting from any breach of warranty.” U.C.C. § 2-715(2).
 
 _See also COMPENSATORY DAMAGES; TREBLE DAMAGES._
 
@@ -2493,7 +2493,7 @@ _See also RESTRAINT OF TRADE; EMPLOYMENT._
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-“Every contract imposes upon each party a duty of good faith and fair dealing in its performance and its enforcement.” Restatement (Second) of Contracts § 205 (1981). See also GOOD FAITH; CONTRACT.
+“Every contract imposes upon each party a duty of good faith and fair dealing in its performance and its enforcement.” Restatement (Second) of Contracts § 205 (Am. L. Inst. 1981). See also GOOD FAITH; CONTRACT.
 
 ---
 

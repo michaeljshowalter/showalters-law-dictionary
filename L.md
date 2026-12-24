@@ -451,7 +451,7 @@ _Status: pending cite-check. AI-extracted; quotation, citation, and source not i
 
 "They serve a particularly useful function when damages are uncertain in nature or amount or are unmeasurable." Id.
 
-"The fact that the damages suffered are shown to be less than the damages contracted for is not fatal. These provisions are to be judged as of the time of making the contract." Id. at 411-12.
+"[T]he fact that the damages suffered are shown to be less than the damages contracted for is not fatal. These provisions are to be judged as of the time of making the contract." Id. at 412.
 
 ---
 

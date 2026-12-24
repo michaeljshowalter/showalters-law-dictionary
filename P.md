@@ -51,11 +51,11 @@ _Status: pending cite-check. AI-extracted; quotation, citation, and source not i
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-“It is a fundamental rule, in courts both of law and equity, that parol contemporaneous evidence is inadmissible to contradict or vary the terms of a valid written instrument.” Northern Assurance Co. v. Grand View Building Ass’n, 183 U.S. 308, 317 (1902).
+“It is a fundamental rule, in courts both of law and equity, that parol contemporaneous evidence is inadmissible to contradict or vary the terms of a valid written instrument.” Northern Assurance Co. v. Grand View Building Ass’n, 183 U.S. 308, 318 (1902).
 
-“When parties have deliberately put their engagements into writing, in such terms as import a legal obligation, without any uncertainty as to the object or extent of such engagement, it is conclusively presumed that the whole engagement of the parties, and the extent and manner of their undertaking was reduced to writing.” Id.
+“When parties have deliberately put their engagements into writing, in such terms as import a legal obligation, without any uncertainty as to the object or extent of such engagement, it is conclusively presumed that the whole engagement of the parties, and the extent and manner of their undertaking was reduced to writing . . . .” Id. (quoting 1 Greenleaf on Evidence § 275 (12th ed.)).
 
-[NOTE: The rule applies to evidence of “a previous colloquium between the parties, or of conversation or declarations at the time when [the writing] was completed, or afterwards, as it would tend in many instances to substitute a new and different contract for the one which was really agreed upon.” Id. Recognized exceptions include fraud, mutual mistake of fact, and latent ambiguity. The parol evidence rule is primarily a rule of substantive law, not evidence. Many states follow the Restatement (Second) of Contracts §§ 213–16 (1981), which permits extrinsic evidence to determine whether a writing was intended as a complete integration of the parties’ agreement.]
+[NOTE: The same passage states that “all oral testimony of a previous colloquium between the parties, or of conversation or declarations at the time when it was completed, or afterwards, as it would tend in many instances to substitute a new and different contract for the one which was really agreed upon, to the prejudice, possibly, of one of the parties, is rejected.” Id. (quoting 1 Greenleaf on Evidence § 275 (12th ed.)). Recognized exceptions include fraud and mistake, see Restatement (Second) of Contracts § 214(d) (Am. L. Inst. 1981), and latent ambiguity, as to which “parol evidence is admissible for the purpose of ascertaining the true intention of the parties as expressed in the agreement.” Nat’l Union Fire Ins. Co. of Pittsburgh v. CBI Indus., Inc., 907 S.W.2d 517, 520 (Tex. 1995) (per curiam). The parol evidence rule “is not a rule of evidence but is one of substantive law.” Casa Herrera, Inc. v. Beydoun, 32 Cal. 4th 336, 343 (2004) (emphasis omitted) (quoting Estate of Gaines, 15 Cal. 2d 255, 264 (1940)). Under Restatement (Second) of Contracts § 214(a)–(b), prior or contemporaneous agreements and negotiations are admissible to establish “that the writing is or is not an integrated agreement” and “that the integrated agreement, if any, is completely or partially integrated.” Genevieve J. Parmely Revocable Tr. v. Magness, 2023 S.D. 49, ¶ 17, 996 N.W.2d 362 (quoting Restatement (Second) of Contracts § 214 (Am. L. Inst. 1981)).]
 
 ---
 
@@ -73,7 +73,7 @@ _Status: pending cite-check. AI-extracted; quotation, citation, and source not i
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-Under Federal Rule of Civil Procedure 54(b), "when an action presents more than one claim for relief—whether as a claim, counterclaim, crossclaim, or third-party claim—or when multiple parties are involved, the court may direct entry of a final judgment as to one or more, but fewer than all, claims or parties only if the court expressly determines that there is no just reason for delay." Fed. R. Civ. P. 54(b).
+Under Federal Rule of Civil Procedure 54(b), "[w]hen an action presents more than one claim for relief—whether as a claim, counterclaim, crossclaim, or third-party claim—or when multiple parties are involved, the court may direct entry of a final judgment as to one or more, but fewer than all, claims or parties only if the court expressly determines that there is no just reason for delay." Fed. R. Civ. P. 54(b).
 
 _See also FINAL JUDGMENT; INTERLOCUTORY APPEAL; COLLATERAL ORDER._
 
@@ -243,9 +243,9 @@ _Status: pending cite-check. AI-extracted; quotation, citation, and source not i
 
 “Pendent jurisdiction, in the sense of judicial power, exists whenever there is a claim ‘arising under [the] Constitution, the Laws of the United States, and Treaties made, or which shall be made, under their Authority,’ and the relationship between that claim and the state claim permits the conclusion that the entire action before the court comprises but one constitutional ‘case.’” United Mine Workers of America v. Gibbs, 383 U.S. 715, 725 (1966). “The state and federal claims must derive from a common nucleus of operative fact.” Id.
 
-“If, considered without regard to their federal or state character, a plaintiff’s claims are such that he would ordinarily be expected to try them all in one judicial proceeding, then, assuming substantiality of the federal issues, there is power in federal courts to hear the whole.” Id.
+“[I]f, considered without regard to their federal or state character, a plaintiff’s claims are such that he would ordinarily be expected to try them all in one judicial proceeding, then, assuming substantiality of the federal issues, there is power in federal courts to hear the whole.” Id.
 
-[NOTE: Pendent jurisdiction “is a doctrine of discretion, not of plaintiff’s right. Its justification lies in considerations of judicial economy, convenience and fairness to litigants.” Id. at 726. If the federal claims are dismissed before trial, “the state claims should be dismissed as well.” Id. Similarly, if “the state issues substantially predominate, whether in terms of proof, of the scope of the issues raised, or of the comprehensiveness of the remedy sought, the state claims may be dismissed without prejudice and left for resolution to state tribunals.” Id. The Gibbs doctrine was codified and extended by 28 U.S.C. § 1367, which uses the term “supplemental jurisdiction” to encompass both pendent-claim and pendent-party jurisdiction. See also SUPPLEMENTAL JURISDICTION.]
+[NOTE: Pendent jurisdiction “is a doctrine of discretion, not of plaintiff’s right. Its justification lies in considerations of judicial economy, convenience and fairness to litigants.” Id. at 726. If the federal claims are dismissed before trial, “the state claims should be dismissed as well.” Id. Similarly, if “the state issues substantially predominate, whether in terms of proof, of the scope of the issues raised, or of the comprehensiveness of the remedy sought, the state claims may be dismissed without prejudice and left for resolution to state tribunals.” Id. at 726–27. The Gibbs doctrine was codified and extended by 28 U.S.C. § 1367, which uses the term “supplemental jurisdiction” to encompass both pendent-claim and pendent-party jurisdiction. See also SUPPLEMENTAL JURISDICTION.]
 
 ---
 
@@ -363,7 +363,7 @@ _See also PERJURY; FALSE DECLARATIONS; FALSE STATEMENTS._
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-“A plaintiff seeking a permanent injunction must satisfy a four-factor test before a court may grant such relief. A plaintiff must demonstrate: (1) that it has suffered an irreparable injury; (2) that remedies available at law, such as monetary damages, are inadequate to compensate for that injury; (3) that, considering the balance of hardships between the plaintiff and defendant, a remedy in equity is warranted; and (4) that the public interest would not be disserved by a permanent injunction.” eBay Inc. v. MercExchange, L.L.C., 547 U.S. 388, 391 (2006).
+“[A] plaintiff seeking a permanent injunction must satisfy a four-factor test before a court may grant such relief. A plaintiff must demonstrate: (1) that it has suffered an irreparable injury; (2) that remedies available at law, such as monetary damages, are inadequate to compensate for that injury; (3) that, considering the balance of hardships between the plaintiff and defendant, a remedy in equity is warranted; and (4) that the public interest would not be disserved by a permanent injunction.” eBay Inc. v. MercExchange, L.L.C., 547 U.S. 388, 391 (2006).
 
 “The decision to grant or deny permanent injunctive relief is an act of equitable discretion by the district court, reviewable on appeal for abuse of discretion.” Id.
 
@@ -443,7 +443,7 @@ A personal injury is bodily harm to a person caused by the negligent, reckless, 
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-“Due process requires only that in order to subject a defendant to a judgment in personam, if he be not present within the territory of the forum, he have certain minimum contacts with it such that the maintenance of the suit does not offend ‘traditional notions of fair play and substantial justice.’” International Shoe Co. v. Washington, 326 U.S. 310, 316 (1945).
+“[D]ue process requires only that in order to subject a defendant to a judgment in personam, if he be not present within the territory of the forum, he have certain minimum contacts with it such that the maintenance of the suit does not offend ‘traditional notions of fair play and substantial justice.’” International Shoe Co. v. Washington, 326 U.S. 310, 316 (1945) (quoting Milliken v. Meyer, 311 U.S. 457, 463 (1940)).
 
 ---
 
@@ -505,7 +505,7 @@ _Status: pending cite-check. AI-extracted; quotation, citation, and source not i
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-“There is an equally fundamental principle of corporate law, applicable to the parent-subsidiary relationship as well as generally, that the corporate veil may be pierced and the shareholder held liable for the corporation’s conduct when, inter alia, the corporate form would otherwise be misused to accomplish certain wrongful purposes, most notably fraud, on the shareholder’s behalf.” United States v. Bestfoods, 524 U.S. 51, 62 (1998).
+“[T]here is an equally fundamental principle of corporate law, applicable to the parent-subsidiary relationship as well as generally, that the corporate veil may be pierced and the shareholder held liable for the corporation’s conduct when, inter alia, the corporate form would otherwise be misused to accomplish certain wrongful purposes, most notably fraud, on the shareholder’s behalf.” United States v. Bestfoods, 524 U.S. 51, 62 (1998).
 
 [NOTE: “It is a general principle of corporate law deeply ‘ingrained in our economic and legal systems’ that a parent corporation . . . is not liable for the acts of its subsidiaries.” Id. at 61 (quoting Douglas & Shanks, Insulation from Liability Through Subsidiary Corporations, 39 Yale L.J. 193 (1929)). Veil-piercing is an exception to this rule, available when “the corporate form would otherwise be misused to accomplish certain wrongful purposes.” Id. at 62. The specific elements of veil-piercing vary by jurisdiction; the Supreme Court has not prescribed a uniform federal test.]
 
@@ -515,13 +515,13 @@ _Status: pending cite-check. AI-extracted; quotation, citation, and source not i
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-“There must be an ‘error’ that is ‘plain’ and that ‘affects substantial rights.’” United States v. Olano, 507 U.S. 725, 732 (1993).
+“There must be an ‘error’ that is ‘plain’ and that ‘affect[s] substantial rights.’” United States v. Olano, 507 U.S. 725, 732 (1993).
 
 “‘Plain’ is synonymous with ‘clear’ or, equivalently, ‘obvious.’” Id. at 734.
 
-“The error must have been prejudicial: It must have affected the outcome of the district court proceedings.” Id. at 734.
+As for the requirement that the error affect substantial rights, “in most cases it means that the error must have been prejudicial: It must have affected the outcome of the district court proceedings.” Id. at 734.
 
-“Rule 52(b) is permissive, not mandatory. If the forfeited error is ‘plain’ and ‘affects substantial rights,’ the court of appeals has authority to order correction, but is not required to do so.” Id. at 735.
+“Rule 52(b) is permissive, not mandatory. If the forfeited error is ‘plain’ and ‘affect[s] substantial rights,’ the court of appeals has authority to order correction, but is not required to do so.” Id. at 735.
 
 ---
 
@@ -593,7 +593,7 @@ _See also CRAMDOWN; ABSOLUTE PRIORITY; BEST INTERESTS TEST; BANKRUPTCY._
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-“To survive a motion to dismiss, a complaint must contain sufficient factual matter, accepted as true, to ‘state a claim to relief that is plausible on its face.’” Ashcroft v. Iqbal, 556 U.S. 662, 678 (2009) (quoting Bell Atlantic Corp. v. Twombly, 550 U.S. 544, 570 (2007)). “We do not require heightened fact pleading of specifics, but only enough facts to state a claim to relief that is plausible on its face.” Twombly, 550 U.S. at 570.
+“To survive a motion to dismiss, a complaint must contain sufficient factual matter, accepted as true, to ‘state a claim to relief that is plausible on its face.’” Ashcroft v. Iqbal, 556 U.S. 662, 678 (2009) (quoting Bell Atlantic Corp. v. Twombly, 550 U.S. 544, 570 (2007)). “[W]e do not require heightened fact pleading of specifics, but only enough facts to state a claim to relief that is plausible on its face.” Twombly, 550 U.S. at 570.
 
 _See also FAILURE TO STATE A CLAIM; PLEADING._
 
@@ -605,7 +605,7 @@ _Status: pending cite-check. AI-extracted; quotation, citation, and source not i
 
 “To survive a motion to dismiss, a complaint must contain sufficient factual matter, accepted as true, to ‘state a claim to relief that is plausible on its face.’” Ashcroft v. Iqbal, 556 U.S. 662, 678 (2009) (quoting Bell Atlantic Corp. v. Twombly, 550 U.S. 544, 570 (2007)). “A claim has facial plausibility when the plaintiff pleads factual content that allows the court to draw the reasonable inference that the defendant is liable for the misconduct alleged.” Id.
 
-“The tenet that a court must accept as true all of the allegations contained in a complaint is inapplicable to legal conclusions. Threadbare recitals of the elements of a cause of action, supported by mere conclusory statements, do not suffice.” Id.
+“[T]he tenet that a court must accept as true all of the allegations contained in a complaint is inapplicable to legal conclusions. Threadbare recitals of the elements of a cause of action, supported by mere conclusory statements, do not suffice.” Id.
 
 ---
 
@@ -799,7 +799,7 @@ The treatment of post-removal attempts to join parties whose presence would dest
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-Under 28 U.S.C. § 1961(a), “interest shall be allowed on any money judgment in a civil case recovered in a district court.” 28 U.S.C. § 1961(a). Such interest “shall be calculated from the date of the entry of the judgment, at a rate equal to the weekly average 1-year constant maturity Treasury yield, as published by the Board of Governors of the Federal Reserve System.” 28 U.S.C. § 1961(a). Interest “shall be compounded annually.” 28 U.S.C. § 1961(b).
+Under 28 U.S.C. § 1961(a), “[i]nterest shall be allowed on any money judgment in a civil case recovered in a district court.” 28 U.S.C. § 1961(a). Such interest “shall be calculated from the date of the entry of the judgment, at a rate equal to the weekly average 1-year constant maturity Treasury yield, as published by the Board of Governors of the Federal Reserve System, for the calendar week preceding[] the date of the judgment.” 28 U.S.C. § 1961(a). Interest “shall be compounded annually.” 28 U.S.C. § 1961(b).
 
 _See also DAMAGES; PREJUDGMENT INTEREST; JUDGMENT._
 
@@ -871,7 +871,7 @@ _Status: pending cite-check. AI-extracted; quotation, citation, and source not i
 
 To qualify for certification under Rule 23(b)(3), a class must show that “questions of law or fact common to class members predominate over any questions affecting only individual members.” Fed. R. Civ. P. 23(b)(3). “The Rule 23(b)(3) predominance inquiry tests whether proposed classes are sufficiently cohesive to warrant adjudication by representation.” Amchem Products, Inc. v. Windsor, 521 U.S. 591, 623 (1997).
 
-[NOTE: Predominance “is a more demanding criterion than the commonality inquiry under Rule 23(a).” Comcast Corp. v. Behrend, 569 U.S. 27, 34 (2013). The inquiry “asks whether the common, aggregation-enabling, issues in the case are more prevalent or important than the non-common, aggregation-defeating, individual issues.” Tyson Foods, Inc. v. Bouaphakeo, 577 U.S. 442, 453 (2016) (quoting 2 W. Rubenstein, Newberg on Class Actions § 4:49, at 195–96 (5th ed. 2012)). “When ‘one or more of the central issues in the action are common to the class and can be said to predominate, the action may be considered proper under Rule 23(b)(3) even though other important matters will have to be tried separately, such as damages or some affirmative defenses peculiar to some individual class members.’” Id. (quoting 7AA C. Wright, A. Miller, & M. Kane, Federal Practice and Procedure § 1778, at 123–24 (3d ed. 2005)). In addition to predominance, Rule 23(b)(3) requires a finding that “a class action is superior to other available methods for fairly and efficiently adjudicating the controversy.” Fed. R. Civ. P. 23(b)(3). See also CLASS CERTIFICATION; COMMONALITY (CLASS ACTION).]
+[NOTE: “Rule 23(b)(3)’s predominance criterion is even more demanding than Rule 23(a).” Comcast Corp. v. Behrend, 569 U.S. 27, 34 (2013). The inquiry “asks whether the common, aggregation-enabling, issues in the case are more prevalent or important than the non-common, aggregation-defeating, individual issues.” Tyson Foods, Inc. v. Bouaphakeo, 577 U.S. 442, 453 (2016) (quoting 2 W. Rubenstein, Newberg on Class Actions § 4:49, at 195–96 (5th ed. 2012)). “When ‘one or more of the central issues in the action are common to the class and can be said to predominate, the action may be considered proper under Rule 23(b)(3) even though other important matters will have to be tried separately, such as damages or some affirmative defenses peculiar to some individual class members.’” Id. at 453–54 (quoting 7AA C. Wright, A. Miller, & M. Kane, Federal Practice and Procedure § 1778, at 123–24 (3d ed. 2005)). In addition to predominance, Rule 23(b)(3) requires a finding that “a class action is superior to other available methods for fairly and efficiently adjudicating the controversy.” Fed. R. Civ. P. 23(b)(3). See also CLASS CERTIFICATION; COMMONALITY (CLASS ACTION).]
 
 ---
 
@@ -879,11 +879,11 @@ To qualify for certification under Rule 23(b)(3), a class must show that “ques
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-“Pre-emption may be either expressed or implied, and ‘is compelled whether Congress’ command is explicitly stated in the statute’s language or implicitly contained in its structure and purpose.’” Gade v. National Solid Wastes Management Ass’n, 505 U.S. 88, 98 (1992) (quoting Jones v. Rath Packing Co., 430 U.S. 519, 525 (1977)).
+“Pre-emption may be either expressed or implied, and ‘is compelled whether Congress’ command is explicitly stated in the statute’s language or implicitly contained in its structure and purpose.’” Gade v. National Solid Wastes Management Ass’n, 505 U.S. 88, 98 (1992) (plurality opinion) (quoting Jones v. Rath Packing Co., 430 U.S. 519, 525 (1977)).
 
-“Absent explicit pre-emptive language, we have recognized at least two types of implied preemption: field pre-emption, where the scheme of federal regulation is ‘so pervasive as to make reasonable the inference that Congress left no room for the States to supplement it,’ and conflict pre-emption, where ‘compliance with both federal and state regulations is a physical impossibility,’ or where state law ‘stands as an obstacle to the accomplishment and execution of the full purposes and objectives of Congress.’” Id. (citations omitted).
+“Absent explicit pre-emptive language, we have recognized at least two types of implied preemption: field pre-emption, where the scheme of federal regulation is ‘so pervasive as to make reasonable the inference that Congress left no room for the States to supplement it,’ and conflict pre-emption, where ‘compliance with both federal and state regulations is a physical impossibility,’ or where state law ‘stands as an obstacle to the accomplishment and execution of the full purposes and objectives of Congress.’” Id. (plurality opinion) (citations and internal quotation marks omitted).
 
-“We start with the assumption that the historic police powers of the States were not to be superseded by the Federal Act unless that was the clear and manifest purpose of Congress.” Rice v. Santa Fe Elevator Corp., 331 U.S. 218, 230 (1947).
+“[W]e start with the assumption that the historic police powers of the States were not to be superseded by the Federal Act unless that was the clear and manifest purpose of Congress.” Rice v. Santa Fe Elevator Corp., 331 U.S. 218, 230 (1947).
 
 ---
 
@@ -953,9 +953,9 @@ _See also CONDITIONAL RELEVANCE; FOUNDATION; VOIR DIRE (EVIDENTIARY)._
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-“In a typical civil case involving a monetary dispute between private parties,” where “society has a minimal concern with the outcome of such private suits, plaintiff’s burden of proof is a mere preponderance of the evidence. The litigants thus share the risk of error in roughly equal fashion.” Addington v. Texas, 441 U.S. 418, 423 (1979).
+In “the typical civil case involving a monetary dispute between private parties,” “society has a minimal concern with the outcome of such private suits,” and the “plaintiff’s burden of proof is a mere preponderance of the evidence. The litigants thus share the risk of error in roughly equal fashion.” Addington v. Texas, 441 U.S. 418, 423 (1979).
 
-[NOTE: The preponderance standard represents the lowest of the three traditional burdens of proof. The Court has described it as the baseline for civil cases where “the interests at stake” do not rise above “mere loss of money.” Id. at 424. Higher standards—clear and convincing evidence and beyond a reasonable doubt—apply where more substantial individual interests are at stake.]
+[NOTE: The preponderance standard represents the lowest of the three traditional burdens of proof. The Court has contrasted it with the clear-and-convincing standard, which some courts apply where “[t]he interests at stake . . . are deemed to be more substantial than mere loss of money.” Id. at 424. Higher standards—clear and convincing evidence and beyond a reasonable doubt—apply where more substantial individual interests are at stake.]
 
 _See also CLEAR AND CONVINCING EVIDENCE; BEYOND A REASONABLE DOUBT._
 
@@ -1019,7 +1019,7 @@ _Status: pending cite-check. AI-extracted; quotation, citation, and source not i
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-Under Federal Rule of Evidence 103(a), “a party may claim error in a ruling to admit or exclude evidence only if the error affects a substantial right of the party” and the party either “timely objects or moves to strike” and “states the specific ground, unless it was apparent from the context” (if evidence is admitted) or “informs the court of its substance by an offer of proof” (if evidence is excluded). Fed. R. Evid. 103(a). “Once the court rules definitively on the record—either before or at trial—a party need not renew an objection or offer of proof to preserve a claim of error for appeal.” Fed. R. Evid. 103(b).
+Under Federal Rule of Evidence 103(a), “[a] party may claim error in a ruling to admit or exclude evidence only if the error affects a substantial right of the party” and the party either “timely objects or moves to strike” and “states the specific ground, unless it was apparent from the context” (if evidence is admitted) or “informs the court of its substance by an offer of proof” (if evidence is excluded). Fed. R. Evid. 103(a). “Once the court rules definitively on the record—either before or at trial—a party need not renew an objection or offer of proof to preserve a claim of error for appeal.” Fed. R. Evid. 103(b).
 
 _See also PLAIN ERROR; OBJECTION; OFFER OF PROOF._
 
@@ -1141,9 +1141,9 @@ The court’s authority to sanction noncompliance with pretrial orders. Under Fe
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-“In designating those parties eligible for an award of litigation costs, Congress employed the term ‘prevailing party,’ a legal term of art.” Buckhannon Bd. & Care Home, Inc. v. W. Va. Dep’t of Health & Human Res., 532 U.S. 598, 603 (2001). “Enforceable judgments on the merits and court-ordered consent decrees create the ‘material alteration of the legal relationship of the parties’ necessary to permit an award of attorney’s fees.” Id. at 604.
+“In designating those parties eligible for an award of litigation costs, Congress employed the term ‘prevailing party,’ a legal term of art.” Buckhannon Bd. & Care Home, Inc. v. W. Va. Dep’t of Health & Human Res., 532 U.S. 598, 603 (2001). “[E]nforceable judgments on the merits and court-ordered consent decrees create the ‘material alteration of the legal relationship of the parties’ necessary to permit an award of attorney’s fees.” Id. at 604.
 
-[NOTE: The Court rejected the “catalyst theory,” under which “a plaintiff is a ‘prevailing party’ if it achieves the desired result because the lawsuit brought about a voluntary change in the defendant’s conduct.” Id. at 601. “‘Respect for ordinary language requires that a plaintiff receive at least some relief on the merits of his claim before he can be said to prevail.’” Id. at 603 (quoting Hewitt v. Helms, 482 U.S. 755, 760 (1987)). Even nominal damages suffice: the Court has “held that even an award of nominal damages suffices under this test.” Id. at 604 (citing Farrar v. Hobby, 506 U.S. 108 (1992)). See also AMERICAN RULE (ATTORNEY FEES); NOMINAL DAMAGES.]
+[NOTE: The Court rejected the “catalyst theory,” under which “a plaintiff is a ‘prevailing party’ if it achieves the desired result because the lawsuit brought about a voluntary change in the defendant’s conduct.” Id. at 601. “‘Respect for ordinary language requires that a plaintiff receive at least some relief on the merits of his claim before he can be said to prevail.’” Id. at 603 (quoting Hewitt v. Helms, 482 U.S. 755, 760 (1987)). Even nominal damages suffice: the Court has “held that even an award of nominal damages suffices under this test.” Id. at 604 (citing Farrar v. Hobby, 506 U.S. 103, 112 (1992)). See also AMERICAN RULE (ATTORNEY FEES); NOMINAL DAMAGES.]
 
 ---
 
@@ -1173,9 +1173,9 @@ _Status: pending cite-check. AI-extracted; quotation, citation, and source not i
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-“The doctrine of primary jurisdiction . . . applies where a claim is originally cognizable in the courts, and comes into play whenever enforcement of the claim requires the resolution of issues which, under a regulatory scheme, have been placed within the special competence of an administrative body; in such a case the judicial process is suspended pending referral of such issues to the administrative body for its views.” United States v. Western Pacific Railroad, 352 U.S. 59, 64 (1956).
+“‘Primary jurisdiction’ . . . applies where a claim is originally cognizable in the courts, and comes into play whenever enforcement of the claim requires the resolution of issues which, under a regulatory scheme, have been placed within the special competence of an administrative body; in such a case the judicial process is suspended pending referral of such issues to the administrative body for its views.” United States v. Western Pacific Railroad Co., 352 U.S. 59, 63–64 (1956).
 
-“In cases raising issues of fact not within the conventional experience of judges or cases requiring the exercise of administrative discretion, agencies created by Congress for regulating the subject matter should not be passed over.” Id. at 64–65.
+“[I]n cases raising issues of fact not within the conventional experience of judges or cases requiring the exercise of administrative discretion, agencies created by Congress for regulating the subject matter should not be passed over.” Id. at 64 (quoting Far East Conference v. United States, 342 U.S. 570, 574 (1952)).
 
 [NOTE: Primary jurisdiction is distinct from the exhaustion doctrine. Exhaustion applies where a claim is cognizable only in the first instance by an administrative agency; primary jurisdiction applies where the claim is originally cognizable in court but involves issues the agency is specially equipped to resolve. Id. at 63–64.]
 
@@ -1201,7 +1201,7 @@ _Status: pending cite-check. AI-extracted; quotation, citation, and source not i
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-The place where a corporation’s high-level officers direct, control, and coordinate its activities, used to determine corporate citizenship under 28 U.S.C. § 1332(c)(1). In Hertz Corp. v. Friend, 559 U.S. 77, 92–93 (2010), the Supreme Court resolved a circuit split by adopting the “nerve center” test, holding that a corporation’s principal place of business is “the place where a corporation’s officers direct, control, and coordinate the corporation’s activities.” The Court rejected competing tests, including the “total activity” and “place of operations” tests used by some circuits, reasoning that “[a] ‘nerve center’ test offers greater predictability” and is “relatively easier to apply.” Id. at 94–95. NOTE: The Court acknowledged that the nerve center test “may produce results that seem to cut against the ‘underlying statutory objectives’” in rare cases, but concluded that administrative simplicity justified the bright-line approach. Id. at 96. The Court also cautioned that “if the record reveals attempts at manipulation—for example, ‘weights’ added to the scales because of the desire to manipulate jurisdiction”—courts should look beyond the superficial and seek to identify the actual nerve center. Id. at 97. See also CORPORATE CITIZENSHIP (JURISDICTION); DIVERSITY JURISDICTION (STATUTE).
+The place where a corporation’s high-level officers direct, control, and coordinate its activities, used to determine corporate citizenship under 28 U.S.C. § 1332(c)(1). In Hertz Corp. v. Friend, 559 U.S. 77, 92–93 (2010), the Supreme Court resolved a circuit split by adopting the “nerve center” test, holding that a corporation’s principal place of business is “the place where a corporation’s officers direct, control, and coordinate the corporation’s activities.” The Court rejected competing tests, including the “total activity” and “place of operations” tests used by some circuits, reasoning that a “nerve center” approach “is simple to apply comparatively speaking,” id. at 95, and is “a sensible test that is relatively easier to apply,” id. at 96. NOTE: The Court acknowledged that the nerve center test “may in some cases produce results that seem to cut against the basic rationale for” 28 U.S.C. § 1332, but accepted those results “in view of the necessity of having a clearer rule.” Id. at 96. The Court also cautioned that “if the record reveals attempts at manipulation—for example, that the alleged ‘nerve center’ is nothing more than a mail drop box, a bare office with a computer, or the location of an annual executive retreat—the courts should instead take as the ‘nerve center’ the place of actual direction, control, and coordination, in the absence of such manipulation.” Id. at 97. See also CORPORATE CITIZENSHIP (JURISDICTION); DIVERSITY JURISDICTION (STATUTE).
 
 ---
 
@@ -1353,7 +1353,7 @@ Under Fed. R. Crim. P. 49.1(a), unless the court orders otherwise, in a filing t
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-See PRIVATE RIGHT OF ACTION.
+A private cause of action is the right of a private party to sue to enforce a law. For federal statutes, “private rights of action to enforce federal law must be created by Congress.” Alexander v. Sandoval, 532 U.S. 275, 286 (2001). See also CAUSE OF ACTION.
 
 ---
 
@@ -1439,7 +1439,7 @@ The obligation to identify withheld privileged materials. Under Fed. R. Civ. P. 
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-Under Federal Rule of Evidence 502(a), "when the disclosure is made in a federal proceeding or to a federal office or agency and waives the attorney-client privilege or work-product protection, the waiver extends to an undisclosed communication or information in a federal or state proceeding only if: (1) the waiver is intentional; (2) the disclosed and undisclosed communications or information concern the same subject matter; and (3) they ought in fairness to be considered together." Fed. R. Evid. 502(a). A federal court may also "order that the privilege or protection is not waived by disclosure connected with the litigation pending before the court." Fed. R. Evid. 502(d).
+Under Federal Rule of Evidence 502(a), "[w]hen the disclosure is made in a federal proceeding or to a federal office or agency and waives the attorney-client privilege or work-product protection, the waiver extends to an undisclosed communication or information in a federal or state proceeding only if: (1) the waiver is intentional; (2) the disclosed and undisclosed communications or information concern the same subject matter; and (3) they ought in fairness to be considered together." Fed. R. Evid. 502(a). A federal court may also "order that the privilege or protection is not waived by disclosure connected with the litigation pending before the court." Fed. R. Evid. 502(d).
 
 _See also PRIVILEGE (RULE); INADVERTENT DISCLOSURE; ATTORNEY-CLIENT PRIVILEGE._
 
@@ -1475,9 +1475,9 @@ Privity is the connection or relationship between parties to a contract or trans
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-“No doubt the general rule is that . . . privity [of contract] must exist” between the plaintiff and defendant to maintain an action of assumpsit. National Bank v. Grand Lodge, 98 U.S. 123, 124 (1878). But “there are confessedly many exceptions to it. One of them, and by far the most frequent one, is the case where, under a contract between two persons, assets have come to the promisor’s hands or under his control which in equity belong to a third person.” Id. “Another exception is where the plaintiff is the beneficiary solely interested in the promise, as where one person contracts with another to pay money or deliver some valuable thing to a third.” Id. at 125.
+“No doubt the general rule is that . . . privity [of contract] must exist” between the plaintiff and defendant to maintain an action of assumpsit. National Bank v. Grand Lodge, 98 U.S. 123, 124 (1878). But “there are confessedly many exceptions to it. One of them, and by far the most frequent one, is the case where, under a contract between two persons, assets have come to the promisor’s hands or under his control which in equity belong to a third person.” Id. “Another exception is where the plaintiff is the beneficiary solely interested in the promise, as where one person contracts with another to pay money or deliver some valuable thing to a third.” Id. at 124.
 
-[NOTE: Privity of contract “refers to the relationship between parties to a contract, that allows them to sue each other but prevents third parties from doing so.” The requirement flows from the principle that only those who are parties to a bargain may enforce its terms. Where a third party’s promise is “primarily for the benefit of the original debtor,” the original creditor “cannot sue” on the contract. Id. at 124–25. In modern practice, the erosion of the privity requirement is most pronounced in products liability, where many jurisdictions allow injured consumers to sue manufacturers despite the absence of a direct contract. See Greenman v. Yuba Power Products, Inc., 59 Cal. 2d 57 (1963). In the intellectual-property context, privity remains relevant to claim preclusion and issue preclusion: “It is also the general rule that one is not bound by a judgment in personam in a litigation in which he is not designated as a party or to which he has not been made a party by service of process.” Hansberry v. Lee, 311 U.S. 32, 40 (1940). See also THIRD-PARTY BENEFICIARY; CLAIM PRECLUSION (RES JUDICATA).]
+[NOTE: Privity of contract is the relationship between the parties to a contract. It allows them to sue each other and generally prevents third parties from doing so. The requirement flows from the principle that only those who are parties to a bargain may enforce its terms. Where a third party’s promise is “primarily for the benefit of the original debtor,” the original creditor “cannot sue” on the contract. Id. at 124. In modern practice, the erosion of the privity requirement is most pronounced in products liability, where many jurisdictions allow injured consumers to sue manufacturers despite the absence of a direct contract. See Greenman v. Yuba Power Products, Inc., 59 Cal. 2d 57 (1963). In the intellectual-property context, privity remains relevant to claim preclusion and issue preclusion: “It is a principle of general application in Anglo-American jurisprudence that one is not bound by a judgment in personam in a litigation in which he is not designated as a party or to which he has not been made a party by service of process.” Hansberry v. Lee, 311 U.S. 32, 40 (1940). See also THIRD-PARTY BENEFICIARY; CLAIM PRECLUSION (RES JUDICATA).]
 
 ---
 
@@ -1553,11 +1553,11 @@ _Status: pending cite-check. AI-extracted; quotation, citation, and source not i
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-“‘Due process,’ unlike some legal rules, is not a technical conception with a fixed content unrelated to time, place and circumstances.” Mathews v. Eldridge, 424 U.S. 319, 334 (1976) (quoting Cafeteria Workers v. McElroy, 367 U.S. 886, 895 (1961)). “The fundamental requirement of due process is the opportunity to be heard ‘at a meaningful time and in a meaningful manner.’” Id. at 333 (quoting Armstrong v. Manzo, 380 U.S. 545, 552 (1965)).
+“‘[D]ue process,’ unlike some legal rules, is not a technical conception with a fixed content unrelated to time, place and circumstances.” Mathews v. Eldridge, 424 U.S. 319, 334 (1976) (quoting Cafeteria Workers v. McElroy, 367 U.S. 886, 895 (1961)). “The fundamental requirement of due process is the opportunity to be heard ‘at a meaningful time and in a meaningful manner.’” Id. at 333 (quoting Armstrong v. Manzo, 380 U.S. 545, 552 (1965)).
 
-“Identification of the specific dictates of due process generally requires consideration of three distinct factors: First, the private interest that will be affected by the official action; second, the risk of an erroneous deprivation of such interest through the procedures used, and the probable value, if any, of additional or substitute procedural safeguards; and finally, the Government’s interest, including the function involved and the fiscal and administrative burdens that the additional or substitute procedural requirement would entail.” Id. at 335.
+“[I]dentification of the specific dictates of due process generally requires consideration of three distinct factors: First, the private interest that will be affected by the official action; second, the risk of an erroneous deprivation of such interest through the procedures used, and the probable value, if any, of additional or substitute procedural safeguards; and finally, the Government’s interest, including the function involved and the fiscal and administrative burdens that the additional or substitute procedural requirement would entail.” Id. at 335.
 
-[NOTE: This three-factor balancing test (the “Mathews test”) is the standard framework for evaluating the sufficiency of governmental procedures. Before reaching the Mathews balancing test, a court must first determine whether the plaintiff has been deprived of a protected liberty or property interest. Board of Regents of State Colleges v. Roth, 408 U.S. 564, 569–70 (1972). The minimum constitutional requirement is “some form of hearing” before a final deprivation. Goldberg v. Kelly, 397 U.S. 254, 267 (1970). But the “timing and content of the hearing” depend on “appropriate accommodation of the competing interests involved.” Mathews, 424 U.S. at 349. See also DUE PROCESS; SUBSTANTIVE DUE PROCESS; PROPERTY INTEREST.]
+[NOTE: This three-factor balancing test (the “Mathews test”) is the standard framework for evaluating the sufficiency of governmental procedures. Before reaching the Mathews balancing test, a court must first determine whether the plaintiff has been deprived of a protected liberty or property interest. Board of Regents of State Colleges v. Roth, 408 U.S. 564, 569–70 (1972). “[S]ome form of hearing is required before an individual is finally deprived of a property interest.” Mathews, 424 U.S. at 333. But “the timing and content of the notice and the nature of the hearing will depend on appropriate accommodation of the competing interests involved.” Goss v. Lopez, 419 U.S. 565, 579 (1975). See also DUE PROCESS; SUBSTANTIVE DUE PROCESS; PROPERTY INTEREST.]
 
 ---
 
@@ -1581,7 +1581,7 @@ Process is the means by which a court compels compliance with its demands. Servi
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-“A manufacturer is strictly liable in tort when an article he places on the market, knowing that it is to be used without inspection for defects, proves to have a defect that causes injury to a human being.” Greenman v. Yuba Power Products, Inc., 59 Cal. 2d 57, 62 (1963) (Traynor, J.). The Supreme Court has recognized that product liability law must balance “the interest in holding manufacturers accountable for injuries caused by defective products” against “the interest in innovation and productive activity.” See Mutual Pharmaceutical Co. v. Bartlett, 570 U.S. 472, 480 (2013) (discussing preemption in the product-liability context).
+“A manufacturer is strictly liable in tort when an article he places on the market, knowing that it is to be used without inspection for defects, proves to have a defect that causes injury to a human being.” Greenman v. Yuba Power Products, Inc., 59 Cal. 2d 57, 62 (1963) (Traynor, J.). Federal law can preempt a state-law product-liability claim. The Supreme Court “has found state law to be impliedly pre-empted where it is ‘impossible for a private party to comply with both state and federal requirements.’” Mutual Pharmaceutical Co. v. Bartlett, 570 U.S. 472, 480 (2013) (quoting English v. General Electric Co., 496 U.S. 72, 79 (1990)).
 
 ---
 
@@ -1641,7 +1641,7 @@ A writ of prohibition is an order from a higher court directing a lower court to
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-The Supreme Court has not provided a standalone definitional quote for promissory estoppel. In Cohen v. Cowles Media Co., 501 U.S. 663, 668 (1991), the Court described promissory estoppel as "a state-law doctrine which, in the absence of a contract, creates obligations never explicitly assumed by the parties." The elements are defined by state law, typically following the Restatement (Second) of Contracts § 90 (1981): a promise which the promisor should reasonably expect to induce action or forbearance, which does induce such action or forbearance, is binding if injustice can be avoided only by enforcement of the promise.
+The Supreme Court has not provided a standalone definitional quote for promissory estoppel. In Cohen v. Cowles Media Co., 501 U.S. 663, 668 (1991), the Court described promissory estoppel as "a state-law doctrine which, in the absence of a contract, creates obligations never explicitly assumed by the parties." The elements are defined by state law, typically following the Restatement (Second) of Contracts § 90(1) (Am. L. Inst. 1981): "A promise which the promisor should reasonably expect to induce action or forbearance on the part of the promisee or a third person and which does induce such action or forbearance is binding if injustice can be avoided only by enforcement of the promise. The remedy granted for breach may be limited as justice requires." LeMaitre v. Mass. Tpk. Auth., 452 Mass. 753, 755 n.2 (2008) (quoting Restatement (Second) of Contracts § 90(1)).
 
 _See also ESTOPPEL._
 
@@ -1747,7 +1747,7 @@ _Status: pending cite-check. AI-extracted; quotation, citation, and source not i
 
 “Rule 26(c) confers broad discretion on the trial court to decide when a protective order is appropriate and what degree of protection is required.” Seattle Times Co. v. Rhinehart, 467 U.S. 20, 36 (1984). “The unique character of the discovery process requires that the trial court have substantial latitude to fashion protective orders.” Id.
 
-[NOTE: A protective order entered on a showing of “good cause” under Rule 26(c), limited to pretrial discovery and not restricting dissemination of information gained from other sources, “does not offend the First Amendment.” Id. at 37. “A litigant has no First Amendment right of access to information made available only for purposes of trying his suit.” Id. at 32. “The prevention of the abuse that can attend the coerced production of information under a State’s discovery rule is sufficient justification for the authorization of protective orders.” Id. at 35. See also WORK PRODUCT DOCTRINE; ATTORNEY-CLIENT PRIVILEGE.]
+[NOTE: A protective order entered on a showing of “good cause” under Rule 26(c), limited to pretrial discovery and not restricting dissemination of information gained from other sources, “does not offend the First Amendment.” Id. at 37. “A litigant has no First Amendment right of access to information made available only for purposes of trying his suit.” Id. at 32. “The prevention of the abuse that can attend the coerced production of information under a State’s discovery rule is sufficient justification for the authorization of protective orders.” Id. at 35–36. See also WORK PRODUCT DOCTRINE; ATTORNEY-CLIENT PRIVILEGE.]
 
 ---
 
@@ -1803,9 +1803,9 @@ Adequate provocation reduces murder to voluntary manslaughter by negating the el
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-“To say one event proximately caused another is a way of making two separate but related assertions. First, it means the former event caused the latter. This is known as actual cause or cause in fact. . . . So to say that one event was a proximate cause of another means that it was not just any cause, but one with a sufficient connection to the result.” Paroline v. United States, 572 U.S. 434, 444 (2014).
+“[T]o say one event proximately caused another is a way of making two separate but related assertions. First, it means the former event caused the latter. This is known as actual cause or cause in fact. . . . So to say that one event was a proximate cause of another means that it was not just any cause, but one with a sufficient connection to the result.” Paroline v. United States, 572 U.S. 434, 444 (2014).
 
-“[Proximate cause] is ‘a flexible concept’ . . . that generally ‘refers to the basic requirement that . . . there must be some direct relation between the injury asserted and the injurious conduct alleged.’” Id. (quoting Bridge v. Phoenix Bond & Indemnity Co., 553 U.S. 639, 654 (2008), and Holmes v. Securities Investor Protection Corp., 503 U.S. 258, 268 (1992)).
+Proximate cause “is ‘a flexible concept,’ that generally ‘refers to the basic requirement that . . . there must be “some direct relation between the injury asserted and the injurious conduct alleged.”’” Id. (quoting Bridge v. Phoenix Bond & Indemnity Co., 553 U.S. 639, 654 (2008), and CSX Transportation, Inc. v. McBride, 564 U.S. 685, 707 (2011) (Roberts, C.J., dissenting) (quoting Holmes v. Securities Investor Protection Corp., 503 U.S. 258, 268 (1992))).
 
 “Proximate cause is often explicated in terms of foreseeability or the scope of the risk created by the predicate conduct.” Id. at 445.
 
@@ -1985,13 +1985,13 @@ _See also BURFORD ABSTENTION; COLORADO RIVER ABSTENTION; YOUNGER ABSTENTION; CER
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-"Punitive damages may properly be imposed to further a State’s legitimate interests in punishing unlawful conduct and deterring its repetition." BMW of North America, Inc. v. Gore, 517 U.S. 559, 568 (1996). "Only when an award can fairly be categorized as 'grossly excessive' in relation to these interests does it enter the zone of arbitrariness that violates the Due Process Clause of the Fourteenth Amendment." Id.
+“Punitive damages may properly be imposed to further a State’s legitimate interests in punishing unlawful conduct and deterring its repetition.” BMW of North America, Inc. v. Gore, 517 U.S. 559, 568 (1996). “Only when an award can fairly be categorized as ‘grossly excessive’ in relation to these interests does it enter the zone of arbitrariness that violates the Due Process Clause of the Fourteenth Amendment.” Id.
 
-"By contrast [to compensatory damages], punitive damages serve a broader function; they are aimed at deterrence and retribution." State Farm Mutual Automobile Insurance Co. v. Campbell, 538 U.S. 408, 416 (2003).
+“By contrast [to compensatory damages], punitive damages serve a broader function; they are aimed at deterrence and retribution.” State Farm Mutual Automobile Insurance Co. v. Campbell, 538 U.S. 408, 416 (2003).
 
-Three guideposts govern the constitutionality of a punitive damages award: "(1) the degree of reprehensibility of the defendant’s misconduct; (2) the disparity between the actual or potential harm suffered by the plaintiff and the punitive damages award; and (3) the difference between the punitive damages awarded by the jury and the civil penalties authorized or imposed in comparable cases." Id. at 418 (citing Gore, 517 U.S. at 575).
+Three guideposts govern the constitutionality of a punitive damages award: “(1) the degree of reprehensibility of the defendant’s misconduct; (2) the disparity between the actual or potential harm suffered by the plaintiff and the punitive damages award; and (3) the difference between the punitive damages awarded by the jury and the civil penalties authorized or imposed in comparable cases.” Id. at 418 (citing Gore, 517 U.S. at 575).
 
-The Court has indicated that "few awards exceeding a single-digit ratio between punitive and compensatory damages, to a significant degree, will satisfy due process," though "there are no rigid benchmarks" and higher ratios "may comport with due process where 'a particularly egregious act has resulted in only a small amount of economic damages.'" Id. at 425 (quoting Gore, 517 U.S. at 582).
+The Court has indicated that “few awards exceeding a single-digit ratio between punitive and compensatory damages, to a significant degree, will satisfy due process,” though “there are no rigid benchmarks” and higher ratios “may comport with due process where ‘a particularly egregious act has resulted in only a small amount of economic damages.’” Id. at 425 (quoting Gore, 517 U.S. at 582).
 
 _See also COMPENSATORY DAMAGES; DUE PROCESS; ACTUAL DAMAGES._
 
@@ -2011,7 +2011,7 @@ _See also SECURITY INTEREST; PERFECTION._
 
 _Status: pending cite-check. AI-extracted; quotation, citation, and source not independently verified._
 
-“It is essential in each case that there be some act by which the defendant purposefully avails itself of the privilege of conducting activities within the forum State, thus invoking the benefits and protections of its laws.” Burger King Corp. v. Rudzewicz, 471 U.S. 462, 475 (1985) (quoting Hanson v. Denckla, 357 U.S. 235, 253 (1958)).
+“[I]t is essential in each case that there be some act by which the defendant purposefully avails itself of the privilege of conducting activities within the forum State, thus invoking the benefits and protections of its laws.” Burger King Corp. v. Rudzewicz, 471 U.S. 462, 475 (1985) (quoting Hanson v. Denckla, 357 U.S. 235, 253 (1958)).
 
 “This ‘purposeful availment’ requirement ensures that a defendant will not be haled into a jurisdiction solely as a result of ‘random,’ ‘fortuitous,’ or ‘attenuated’ contacts . . . or of the ‘unilateral activity of another party or a third person.’” Id.
 
